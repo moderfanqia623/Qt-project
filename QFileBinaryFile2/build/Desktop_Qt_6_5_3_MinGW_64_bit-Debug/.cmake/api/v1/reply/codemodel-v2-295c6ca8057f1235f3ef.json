@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-4ca178a8f8c397213c27.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "QFileBinaryFile2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "QFileBinaryFile2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QFileBinaryFile2-Debug-0671a4a81a643d2ca450.json",
+					"name" : "QFileBinaryFile2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "QFileBinaryFile2_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QFileBinaryFile2_autogen-Debug-9f9e9154f785191ec6e0.json",
+					"name" : "QFileBinaryFile2_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "QFileBinaryFile2_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QFileBinaryFile2_autogen_timestamp_deps-Debug-150be080a0119404ce60.json",
+					"name" : "QFileBinaryFile2_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/Code/Qt/QFileBinaryFile2/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug",
+		"source" : "E:/Code/Qt/QFileBinaryFile2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

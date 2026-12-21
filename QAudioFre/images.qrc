@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>images/play.png</file>
+        <file>images/windowicon.png</file>
+        <file>images/previous.png</file>
+        <file>images/stop.png</file>
+        <file>images/open.png</file>
+        <file>images/next.png</file>
+        <file>images/Volume.png</file>
+        <file>images/pause.png</file>
+        <file>images/mute.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,5073 @@
+﻿
+
+/*注意：滚动条拆分肤色（图片）和尺寸后，箭头不对了，先不拆分*/
+
+
+/**begin**通用类型*************优先使用！！！**********************/
+/**begin**通用类型*************优先使用！！！**********************/
+/**begin**通用类型*************优先使用！！！**********************/
+
+/*（建议优先设置这个通用对象名，或者将你设置的对象名直接加在它后面，便于后期统一维护）*/
+目前有：
+/*通用按钮："primaryButtonEx"         */
+/*通用滚动条: "CommonScrollBar"       */
+/*特殊通用滚动条: "CommonRTLScrollBar"          */
+/*通用下拉框: "commonComboboxEx"                */
+/*通用下拉框: "commonSpinBox"                  */
+/*通用分割线（不可移动）: "vSeparatorLine"  "hSeparatorLine"*/
+/*通用分割线（可移动）: "CommonSplitter"  */
+
+/*begin*通用按钮（高度、宽度等代码中另行按需设置）*/
+QPushButton#primaryButtonEx
+{
+    background:#1A222E;
+    color:#B9CAE5;
+    border:1px solid #354054;
+}
+QPushButton#primaryButtonEx:hover
+{
+    background:#1A222E; 
+    color:#FFFFFF;
+    border:1px solid #008DFF;
+}
+QPushButton#primaryButtonEx:disabled
+{
+    background:#2F3541; 
+    color:#838EA0;
+	border:1px solid #475061;
+}
+
+/*end*通用按钮*/
+
+/*begin 通用分割线（不可移动）*/
+QFrame#vSeparatorLine, QFrame#hSeparatorLine
+{
+    background-color:#526890;
+}
+/*end 通用分割线（不可移动）*/
+
+/*begin 通用分割线（可移动）*/
+QSplitter#CommonSplitter::handle:horizontal
+{
+    background: transparent;
+    border-left: 1px solid #526890;
+    width: 1px;
+}
+
+QSplitter#CommonSplitter::handle:vertical
+{
+    background: transparent;
+    border-top: 1px solid #526890;
+    height: 1px;
+}
+
+/*end 通用分割线（可移动）*/
+
+/*begin*通用滚动条*/
+/*其实滚动条这种组件，都是一样的。可以不用对象名区分，直接用类名QScrollBar也行。这里为了统一管理，叫"CommonScrollBar"*/
+
+QScrollBar#CommonScrollBar:vertical
+{
+    border: none;
+    background: #0F141D;
+    width: 12px;
+	margin-top: 9px;
+    margin-bottom: 9px;
+}
+QScrollBar#CommonScrollBar::handle:vertical
+{
+	background: #212939;
+    border-radius: 0px;
+	margin-left: 2px;
+    margin-right: 2px;
+	min-height: 20px;
+}
+QScrollBar#CommonScrollBar::handle:vertical:hover
+{
+	background: #303D52;
+}
+QScrollBar#CommonScrollBar::handle:vertical:pressed
+{
+	background: #303D52;
+}
+QScrollBar#CommonScrollBar::sub-line:vertical
+{
+	height: 9px;
+	width: 12px;
+    image: url(:/Res/Skin/Res/vscroll_arrow_sub.svg);
+    subcontrol-position: top;
+	subcontrol-origin: margin; /*把箭头放在边距区域margin里面*/
+	background: #0F141D;
+}
+QScrollBar#CommonScrollBar::sub-line:vertical:hover
+{
+    image: url(:/Res/Skin/Res/vscroll_arrow_sub_select.svg);
+}
+QScrollBar#CommonScrollBar::sub-line:vertical:pressed
+{
+    image: url(:/Res/Skin/Res/vscroll_arrow_sub_select.svg);
+}
+
+QScrollBar#CommonScrollBar::add-line:vertical
+{
+	height: 9px;
+	width: 12px;
+    image: url(:/Res/Skin/Res/vscroll_arrow_add.svg);
+    subcontrol-position: bottom;
+	subcontrol-origin: margin;
+	background: #0F141D;
+}
+QScrollBar#CommonScrollBar::add-line:vertical:hover
+{
+    image: url(:/Res/Skin/Res/vscroll_arrow_add_select.svg);
+}
+QScrollBar#CommonScrollBar::add-line:vertical:pressed
+{
+    image: url(:/Res/Skin/Res/vscroll_arrow_add_select.svg);
+}
+
+QScrollBar#CommonScrollBar::add-page:vertical,
+QScrollBar#CommonScrollBar::sub-page:vertical
+{
+    background: transparent;
+}
+
+QScrollBar#CommonScrollBar:horizontal
+{
+    border: none;
+    background: #0F141D;
+    height: 12px;
+	margin-left: 9px;
+    margin-right: 9px;
+}
+#CommonScrollBar::handle:horizontal
+{
+	background: #212939;
+	min-width: 20px;
+    border-radius: 0px;
+	margin-top: 2px;
+    margin-bottom: 2px;
+}
+#CommonScrollBar::handle:horizontal:hover
+{
+	background: #303D52;
+}
+#CommonScrollBar::handle:horizontal:pressed
+{
+	background: #303D52;
+}
+#CommonScrollBar::sub-line:horizontal
+{
+    width: 9px;
+	height: 12px;
+	image: url(:/Res/Skin/Res/hscroll_arrow_sub.svg);
+    subcontrol-position: left;
+	subcontrol-origin: margin;
+    background: #0F141D;
+}
+QScrollBar#CommonScrollBar::sub-line:horizontal:hover
+{
+    image: url(:/Res/Skin/Res/hscroll_arrow_sub_select.svg);
+}
+QScrollBar#CommonScrollBar::sub-line:horizontal:pressed
+{
+    image: url(:/Res/Skin/Res/hscroll_arrow_sub_select.svg);
+}
+QScrollBar#CommonScrollBar::add-line:horizontal
+{
+    width: 9px;
+	height:12px;
+	image: url(:/Res/Skin/Res/hscroll_arrow_add.svg);
+    subcontrol-position: right;
+	subcontrol-origin: margin;
+	background: #0F141D;
+}
+QScrollBar#CommonScrollBar::add-line:horizontal:hover
+{
+    image: url(:/Res/Skin/Res/hscroll_arrow_add_select.svg);
+}
+QScrollBar#CommonScrollBar::add-line:horizontal:pressed
+{
+    image: url(:/Res/Skin/Res/hscroll_arrow_add_select.svg);
+}
+
+QScrollBar#CommonScrollBar::add-page:horizontal,
+QScrollBar#CommonScrollBar::sub-page:horizontal
+{
+    background: transparent;
+}
+
+/*箭头反向的*/
+QScrollBar#CommonRTLScrollBar:horizontal
+{
+    border: none;
+    background: #0F141D;
+    height: 12px;
+	margin-left: 9px;
+    margin-right: 9px;
+}
+QScrollBar#CommonRTLScrollBar::handle:horizontal
+{
+	background: #212939;
+	min-width: 20px;
+    border-radius: 0px;
+	margin-top: 2px;
+    margin-bottom: 2px;
+}
+QScrollBar#CommonRTLScrollBar::handle:horizontal:hover
+{
+	background: #303D52;
+}
+QScrollBar#CommonRTLScrollBar::handle:horizontal:pressed
+{
+	background: #303D52;
+}
+QScrollBar#CommonRTLScrollBar::sub-line:horizontal
+{
+    width: 9px;
+	height: 12px;
+	image: url(:/Res/Skin/Res/hscroll_arrow_add.svg);
+    subcontrol-position: left;
+	subcontrol-origin: margin;
+    background: #0F141D;
+}
+QScrollBar#CommonRTLScrollBar::sub-line:horizontal:hover
+{
+    image: url(:/Res/Skin/Res/hscroll_arrow_add_select.svg);
+}
+QScrollBar#CommonRTLScrollBar::sub-line:horizontal:pressed
+{
+    image: url(:/Res/Skin/Res/hscroll_arrow_add_select.svg);
+}
+QScrollBar#CommonRTLScrollBar::add-line:horizontal
+{
+    width: 9px;
+	height:12px;
+	image: url(:/Res/Skin/Res/hscroll_arrow_sub_select.svg);
+    subcontrol-position: right;
+	subcontrol-origin: margin;
+    background: #0F141D;
+}
+QScrollBar#CommonRTLScrollBar::add-line:horizontal:hover
+{
+    image: url(:/Res/Skin/Res/hscroll_arrow_sub_select.svg);
+}
+QScrollBar#CommonRTLScrollBar::add-line:horizontal:pressed
+{
+    image: url(:/Res/Skin/Res/hscroll_arrow_sub_select.svg);
+}
+
+QScrollBar#CommonRTLScrollBar::add-page:horizontal,
+QScrollBar#CommonRTLScrollBar::sub-page:horizontal
+{
+    background: transparent;
+}
+/*end*通用滚动条*/
+
+
+/*begin*通用下拉框（高度、宽度等代码中另行按需设置）*/
+QComboBox#commonComboboxEx
+{
+    qproperty-alignment: center;
+    background: #161B27;
+    color:#B9CAE5;
+    border: 1px solid #3C4C69;
+    outline: none; /* 添加此行移除焦点边框 */
+}
+QComboBox#commonComboboxEx::down-arrow
+{
+    subcontrol-origin: content;  
+    subcontrol-position: center right; 
+    border: none; /* 确保边框为none */
+    outline: none; /* 移除轮廓 */
+    background: transparent;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+QComboBox#commonComboboxEx::down-arrow:hover
+{
+    subcontrol-origin: content;
+    subcontrol-position: center right;
+    border: none; /* 确保边框为none */
+    outline: none; /* 移除轮廓 */
+    background: transparent;
+}
+/* 添加下拉按钮区域样式，确保整个区域无边框 */
+QComboBox#commonComboboxEx::drop-down 
+{
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    border: none; /* 关键：移除下拉按钮区域的边框 */
+    background: transparent; /* 确保背景透明 */
+}
+QComboBox#commonComboboxEx::drop-down:pressed 
+{
+    border: none;
+    background: transparent;
+}
+QComboBox#commonComboboxEx QAbstractItemView 
+{
+    outline: none;/* 移除焦点虚线框 */
+    color: #B9CAE5;
+    background-color: #0F131C;
+    selection-background-color: #195EA3;
+    selection-color: #FFFFFF;
+	border: 1px solid #2568AB;
+}
+QComboBox#commonComboboxEx QAbstractItemView::item
+{
+    alignment: center;
+}
+QComboBox#commonComboboxEx QAbstractItemView::item:hover
+{
+	background: #195EA3;
+	color: #FFFFFF;
+}
+QComboBox#commonComboboxEx QAbstractItemView::item:selected
+{
+	background: #195EA3;
+	color: #FFFFFF;
+}
+/*end*通用下拉框*/
+
+/*begin*通用SpinBox（高度、宽度等代码中另行按需设置）*/
+#commonSpinBox
+{
+    background-color: #161B27;
+	padding-left: 2px;
+    color: #B9CAE5;
+	border: 1px solid #3C4C69;
+	border-radius: 2px;
+}
+#commonSpinBox:disabled
+{
+	background: #1E232A;
+	color: #676E7C;
+	border: 1px solid #656C79;
+}
+/* 设置数字调节框->上按钮*/
+#commonSpinBox::up-button
+{
+    background-position: center;
+    background-repeat: no-repeat;
+    image: url(:/Res/Skin/Res/spin_arrow_up.svg);
+}
+/* 设置数字调节框->下按钮*/
+#commonSpinBox::down-button
+{
+    image: url(:/Res/Skin/Res/spin_arrow_down.svg);
+}
+
+/*end*通用spinbox*/
+
+
+/*begin*通用"弹窗对话框"（高度、宽度等代码中另行按需设置）*/
+QDialog#commonPopDlg
+{
+    border: 1px solid #2568AB;
+    background-color: #0F131C;
+}
+QDialog#commonPopDlg_rounded /*圆角对话框*/
+{
+	background-color: transparent;
+}
+QDialog#commonPopDlg_rounded #borderFrame
+{
+    background-color: #0F131C;
+    border: 1px solid #2568AB;
+}
+
+#commonPopDlgTitle
+{
+    border-radius: 2px;
+    border: none;
+    background-color: #1B222E;
+}
+#commonPopDlg_TitleLabel
+{
+    color: #B9CAE5;
+    text-transform: none;
+    border: 0px solid;
+    background-color: transparent;
+}
+QFrame#commonPopDlg_vSeparatorLine, QFrame#commonPopDlg_hSeparatorLine
+{
+    background-color:#2568AB;
+}
+/*end*通用"弹窗对话框"（高度、宽度等代码中另行按需设置）*/
+
+/**end**通用类型************************************/
+/**end**通用类型************************************/
+/**end**通用类型************************************/
+
+
+/*T型报价的右下角*/
+#CornerWidget
+{
+    border:0px;
+    margin:0px;
+    padding:0px;
+    background: #0F141D;
+}
+
+/**start*******balloon框************************/
+#balloon
+{
+    background-color:#1E2634;
+	border:1px solid #2568AB;
+}
+#balloonToolWindow
+{
+    background-color:#0F131C;
+	border:1px solid #2568AB;
+	/*border:1px solid #4D5979;*/
+}
+#balloonItem
+{
+    background-color:#151921;
+	border-left: 1px solid #4D5979;
+}
+#balloonTitileWgt
+{
+    background-color:#191F2C;
+    color:#1E2634;
+	border-top: 1px solid #2568AB;
+	border-left: 1px solid #2568AB;
+	border-bottom: 1px solid #292F39;
+}
+#balloonHeaderLab
+{
+    color:#B9CAE5;
+}
+#balloonTitileLab
+{
+    color:#EBF3FF;
+}
+/**end*******balloon框************************/
+
+/**start*******网络状态框************************/
+#connectStatMainWgt,#scrollWidget
+{
+    background-color:#151921;
+    border:none;
+}
+#connectStatDlg
+{
+	background-color:#151921;
+    border: 1px solid #2568AB;
+    border-radius: 2px;
+}
+#ConnectStatDlgTitileLab
+{
+    color:#B9CAE5;
+}
+#ConnectStatDlgTextLab
+{
+    color:#B9CAE5;
+}
+#ConnectStatDlgTableView
+{
+    background-color:#171B25;
+    border-left: 1px solid rgb(215,215,218);
+    border-top: 1px solid rgb(215,215,218);
+    border-right: 1px solid rgb(215,215,218);
+    border-bottom: 1px solid rgb(215,215,218);
+}
+
+#ConnectStatDlgTableView QHeaderView::section {
+    border: none;
+    background-color: #1A1F28; /* 表头背景色 */
+    color: #FFFFFF; /* 表头文字颜色 */
+}
+#ConnectStatDlgCloseBtn
+{
+	border: 0px solid #008DFF;
+	background: #39424F;
+	color: #B9CAE5;
+	text-align: center;
+	text-transform: none;
+}
+#ConnectStatDlgCloseBtn:hover
+{
+	border: 1px solid #008DFF;
+	background: #285883;
+	color: #FFFFFF;
+}
+/**end*******网络状态框************************/
+
+/**begin*******智能键盘************************/
+#SMartKBDialog
+{
+    border: 1px solid #1E2634;
+    border-radius: 2px;
+}
+#SMartKBDialog #titleBar_border_ex
+{
+    background-color: #1E2634;
+    border:1px solid #2568AB;
+    /*border-radius: 2px 2px 0px 0px;*/
+}
+#SMartKBDialog #contentWgt
+{
+    background-color: #0F131C;
+    border-left: 1px solid #2568AB;
+    border-right: 1px solid #2568AB;
+    border-bottom: 1px solid #2568AB;
+    border-top: none;
+    border-radius: 0px 0px 2px 2px;
+}
+#SMartKBDialog #edtHotItem
+{
+    border: 1px solid #2568AB;
+    background-color: #14151C;
+    color: #FFFFFF;
+    border-radius: 2px;
+}
+#SMartKBDialog #lstHotItems
+{
+    background-color: #0F131C;
+    border: none;
+    border-radius: 0px 0px 2px 2px;
+}
+/**end*******智能键盘************************/
+
+/**begin**报表类型的表格***********************************/
+QTableView#StockHqTable{
+	background: #0D0E16;
+    selection-background-color:#195EA3;
+	border: 1px solid #191E29;
+	grid-color: #191E29;
+}
+/**end**报表类型的表格************************************/
+
+
+/**begin**自选股界面****************************************/
+QDialog#SelfSelectStock{
+	background-color:#0D0E16;
+}
+
+QWidget#SelfSelectStock_TitleBar{
+	background-color:#191F2C;
+}
+
+QPushButton#SelfStockBtn{
+	border:none;
+    background:transparent;
+}
+
+QHeaderView#SelfRptHeader{
+	qproperty-defaultAlignment: AlignCenter;
+}
+
+QHeaderView#SelfRptHeader::section{
+    background-color: #111620;
+    color:#70819C;
+    margin: 0;             
+    border-bottom:1px solid #292F39;
+}
+
+QLabel#Label_name{
+	color:#B9CAE5;
+}
+QLabel#EmptyTipLbl{
+	color:#B9CAE5;
+}
+/**end**自选股界面***************************************/
+
+
+/**begin**期权行情T型报价界面************************************/
+QDialog#QLReportTDialog
+{
+	background: #0D0E16;
+}
+
+QWidget#QLReportTDialog_Widget{
+	background: #0D0E16;
+}
+
+QTableView#HqTableView_Call{
+	background: #1E181A;
+	selection-background-color: #195EA3;
+	border-top: 1px solid #191E29;
+	border-bottom: 1px solid #191E29;
+	border-left: 1px solid #191E29;
+	border-right: none;
+}
+
+QTableView#HqTableView_Put{
+	background: #141F1C;
+	selection-background-color: #195EA3;
+	border-top: 1px solid #191E29;
+	border-bottom: 1px solid #191E29;
+	border-right: 1px solid #191E29;
+	border-left: none;
+}
+
+
+QTableView#HqTableView_Call::item, QTableView#HqTableView_Put::item{
+	border: none;
+    margin: 0px;
+}
+
+QTableView#HqTableView_Mid{
+	background: #111C31;
+	border: 1px solid #191E29;
+}
+/**end**期权行情T型报价界面*********************************/
+
+
+/*画线对话框*/
+#CDrawToolManageEditDlg,#CInputTextDlg,#CDrawToolsDlg,#DrawButtonContainer,#CDrawToolManageDlg,#CPopupWebDlg
+{
+    background: #0F131C;
+}
+
+#DrawToolManagerBtnContainer,#DrawButtonBottomArea
+{
+	background: #0F131C;
+}
+
+#InputTextTitleBar
+{
+	background: #1B222E;
+    border-bottom: 1px solid #4D4F79;
+}
+
+#titleLabel
+{
+	background: transparent;
+	color: #B9CAE5;
+}
+
+#DrawEditLabel_1,#DrawEditLabel_2,#DrawEditLabel_3,#DrawEditLabel_4,#DrawEditLabel_DrawType,#DrawEditLabel_Cycle,#DrawEditLabel_Index,#DrawEditLabel_PtV,#DrawEditLabel_PtV_2,#DrawEditLabel_Pt_1,#DrawEditLabel_Pt_2,#DrawEditLabel_Pt_3,#DrawEditLabel_Pt_4,#DrawEditLabel_Pt_5,#DrawEditLabel_Pt_6,#DrawEditLabel_Time_1,#DrawEditLabel_Time_2,#DrawEditLabel_Time_3,#DrawEditLabel_Time_4,#DrawEditLabel_Time_5,#DrawEditLabel_Time_6
+{
+	background: #0F131C;
+	color: #B9CAE5;
+}
+
+#DrawEditLabel_Stock
+{
+	background: #0F131C;
+	color: #DDC73D;
+}
+
+#DrawLineEdit_Pt_1,#DrawLineEdit_Pt_2,#DrawLineEdit_Pt_3,#DrawLineEdit_Pt_4,#DrawLineEdit_Pt_5,#DrawLineEdit_Pt_6
+{
+	background: #5D6878;
+	color: #FFFFFF;
+	border: none;
+}
+
+#DrawLineEdit_Pt_1:disabled,#DrawLineEdit_Pt_2:disabled,#DrawLineEdit_Pt_3:disabled,#DrawLineEdit_Pt_4:disabled,#DrawLineEdit_Pt_5:disabled,#DrawLineEdit_Pt_6:disabled
+{
+    background: #292C32;
+    color: #FFFFFF;
+	border: none;
+}
+
+#DrawLineEdit_Pt_1:read-only,#DrawLineEdit_Pt_2:read-only,#DrawLineEdit_Pt_3:read-only,#DrawLineEdit_Pt_4:read-only,#DrawLineEdit_Pt_5:read-only,#DrawLineEdit_Pt_6:read-only
+{
+    background: #292C32;
+    color: #FFFFFF;
+	border: none;
+}
+
+#DrawEdit_OK,#DrawEdit_CANCEL,#DrawInputTextBtn_Ok,#DrawInputTextBtn_Cancel,#DrawToolManageDel,#DrawToolManageDelAll,#DrawToolManageEdit,#DrawToolManageClose
+{
+    background: #1A222E;
+    color: #B9CAE5;
+    border: 1px solid #354054;
+}
+
+#drawManagerButton
+{
+	background: transparent;
+    color: #008DFF;
+}
+
+#DrawEdit_OK:hover,#DrawEdit_CANCEL:hover,#DrawInputTextBtn_Ok:hover,#DrawInputTextBtn_Cancel:hover,#drawManagerButton:hover,#DrawToolManageDel:hover,#DrawToolManageDelAll:hover,#DrawToolManageEdit:hover,#DrawToolManageClose:hover
+{	
+    background: #1A222E; 
+    color: #FFFFFF;
+    border: 1px solid #008DFF;
+}
+
+#DrawInputTextEdit
+{
+	background: #0F131C;
+	color: #FFFF11;
+}
+
+#DrawToolManagetitleBar
+{
+    background-color: #1B222E;
+    border-bottom:1px solid #1E4D7B;
+}
+
+QTableView#DrawToolManageTableView
+{
+    background: transparent;
+    background: #0F131C;
+    color: #FFFFFF;
+    border:none;
+    border-bottom: 1px solid #191E29; 
+    gridline-color: #191E29;
+    outline: none;
+}
+
+QTableView#DrawToolManageTableView::section 
+{
+    background-color: #1A2028;        
+    color: #FFFFFF;                  
+    border: none;                     
+    border-bottom: 1px solid #191E29; 
+}
+
+QTableView#DrawToolManageTableView::item:selected 
+{
+    background-color: #2F333C; 
+}
+
+/*名为DrawToolManageTableView对象的表格下的所有表头（包括水平和垂直）的每一个 section。*/
+QTableView#DrawToolManageTableView QHeaderView::section 
+{
+    background-color: #111620;       
+    color: #70819C;                  
+    border: none;                    
+    border-right: 1px solid #191E29; 
+    border-bottom: 1px solid #191E29;
+}
+
+#DrawToolBtn_1,#DrawToolBtn_2,#DrawToolBtn_3,#DrawToolBtn_4,#DrawToolBtn_5,#DrawToolBtn_6,#DrawToolBtn_7,#DrawToolBtn_8,
+#DrawToolBtn_9,#DrawToolBtn_10,#DrawToolBtn_11,#DrawToolBtn_12,#DrawToolBtn_13,#DrawToolBtn_14,#DrawToolBtn_15,#DrawToolBtn_16,
+#DrawToolBtn_17,#DrawToolBtn_18,#DrawToolBtn_19,#DrawToolBtn_20,#DrawToolBtn_21,#DrawToolBtn_22,#DrawToolBtn_23,#DrawToolBtn_24,
+#DrawToolBtn_25,#DrawToolBtn_26,#DrawToolBtn_27
+{
+	background-color: transparent;
+    border: none;
+}
+
+#DrawToolBtn_1:hover,#DrawToolBtn_2:hover,#DrawToolBtn_3:hover,#DrawToolBtn_4:hover,#DrawToolBtn_5:hover,#DrawToolBtn_6:hover,#DrawToolBtn_7:hover,#DrawToolBtn_8:hover,
+#DrawToolBtn_9:hover,#DrawToolBtn_10:hover,#DrawToolBtn_11:hover,#DrawToolBtn_12:hover,#DrawToolBtn_13:hover,#DrawToolBtn_14:hover,#DrawToolBtn_15:hover,#DrawToolBtn_16:hover,
+#DrawToolBtn_17:hover,#DrawToolBtn_18:hover,#DrawToolBtn_19:hover,#DrawToolBtn_20:hover,#DrawToolBtn_21:hover,#DrawToolBtn_22:hover,#DrawToolBtn_23:hover,#DrawToolBtn_24:hover,
+#DrawToolBtn_25:hover,#DrawToolBtn_26:hover,#DrawToolBtn_27:hover
+{
+	background-color: rgba(128, 128, 128, 50);
+	border: 1px solid #2F434C;
+}
+
+#DrawToolBtn_1:pressed,#DrawToolBtn_2:pressed,#DrawToolBtn_3:pressed,#DrawToolBtn_4:pressed,#DrawToolBtn_5:pressed,#DrawToolBtn_6:pressed,#DrawToolBtn_7:pressed,#DrawToolBtn_8:pressed,
+#DrawToolBtn_9:pressed,#DrawToolBtn_10:pressed,#DrawToolBtn_11:pressed,#DrawToolBtn_12:pressed,#DrawToolBtn_13:pressed,#DrawToolBtn_14:pressed,#DrawToolBtn_15:pressed,#DrawToolBtn_16:pressed,
+#DrawToolBtn_17:pressed,#DrawToolBtn_18:pressed,#DrawToolBtn_19:pressed,#DrawToolBtn_20:pressed,#DrawToolBtn_21:pressed,#DrawToolBtn_22:pressed,#DrawToolBtn_23:pressed,#DrawToolBtn_24:pressed,
+#DrawToolBtn_25:pressed,#DrawToolBtn_26:pressed,#DrawToolBtn_27:pressed
+{
+	background-color: rgba(128, 128, 128, 100);
+}
+
+#DrawToolBtn_1:checked,#DrawToolBtn_2:checked,#DrawToolBtn_3:checked,#DrawToolBtn_4:checked,#DrawToolBtn_5:checked,#DrawToolBtn_6:checked,#DrawToolBtn_7:checked,#DrawToolBtn_8:checked,
+#DrawToolBtn_9:checked,#DrawToolBtn_10:checked,#DrawToolBtn_11:checked,#DrawToolBtn_12:checked,#DrawToolBtn_13:checked,#DrawToolBtn_14:checked,#DrawToolBtn_15:checked,#DrawToolBtn_16:checked,
+#DrawToolBtn_17:checked,#DrawToolBtn_18:checked,#DrawToolBtn_19:checked,#DrawToolBtn_20:checked,#DrawToolBtn_21:checked,#DrawToolBtn_22:checked,#DrawToolBtn_23:checked,#DrawToolBtn_24:checked,
+#DrawToolBtn_25:checked,#DrawToolBtn_26:checked,#DrawToolBtn_27:checked
+{
+	background-color: rgba(64, 128, 255, 100);
+}
+
+#CPopupWebDlg 
+{
+    background: #171B25;
+    border: 1px solid #2568AB; 
+}
+
+#webtitleBar
+{
+    background-color: #1E2634;
+	border-bottom: 1px solid #1E4D7B;
+}
+
+#webmaxBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/webMaxbtn.png);
+}
+
+#webmaxBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/webMaxbtn_hover.png);
+	background-color:#39424F;
+}
+
+#webmaxBtn:pressed
+{
+    background-image:url(:/Res/Skin/Res/webMaxbtn_hover.png);
+    background-color:#39424F;
+}
+
+#webminBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/webminBtn.png);
+}
+#webminBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/webminBtn_hover.png);
+	background-color:#39424F;
+}
+#webminBtn:pressed
+{
+    background-image:url(:/Res/Skin/Res/webminBtn_hover.png);
+	background-color:#39424F;
+}
+
+#webrestoreBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/webRestorebtn.png);
+}
+
+#webrestoreBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/webRestorebtn_hover.png);
+	background-color:#39424F;
+}
+
+#webrestoreBtn:pressed
+{
+    background-image:url(:/Res/Skin/Res/webRestorebtn_hover.png);
+	background-color:#39424F;
+}
+
+/* 消息中心 */
+#cautionDlg
+{
+	letter-spacing: 0px;
+    background-color:#4D5D79;   /* 分割线 */
+}
+
+#cautionDlgFrameTop
+{
+    background-color: #1B222E;
+}
+
+#cautionDlgLabel
+{
+    letter-spacing: 0%;
+    color: #B9CAE5;
+}
+
+#cautionRightDlg
+{
+    background-color:#0F131C;
+}
+
+#cautionDlgTreeWidget
+{
+	letter-spacing: 0px;
+    boder: none;
+	outline: none; /* 移除焦点虚线框 */
+    background-color:#0F131C;
+}
+
+#cautionDlgTreeWidget::item
+{
+	letter-spacing: 0px;
+    color: #B9CAE5;
+    background-color: #0F131C;
+    text-align: center;
+}
+
+#cautionDlgTreeWidget::item:selected
+{
+    color: #43A9FF;
+}
+
+
+/* 消息中心的期权 */
+#cautionOptionDlgTabBar::tab
+{
+    color: #B9CAE5;
+    background-color: #161B27;
+    border: 1px solid #3C4C69;
+	border-right: none;          /* 去掉右边框，避免重叠 */
+    border-radius: 1px;
+	padding: 0px;
+}
+
+#cautionOptionDlgTabBar::tab:last {
+    border-right: 1px solid #3C4C69;
+}
+/* 当前选中的 tab */
+#cautionOptionDlgTabBar::tab:selected
+{
+    color: #FFFFFF;
+    background-color:#195EA3;
+}
+
+#cautionOptionDlgTextEdit{
+    leading-trim: NONE;
+    letter-spacing: 0%;
+	color: #B9CAE5;
+    background-color: #0F131C;
+	border:none;
+}
+
+#cautionOptionDlgWebEngineView{
+    leading-trim: NONE;
+    letter-spacing: 0%;
+	color: #B9CAE5;
+    background-color: #0F131C;
+	border:none;
+}
+
+/* 消息中心 */
+
+#QLLeftToolBar, #treeWidget{
+    background: #FFFFFF;
+    border-radius: 0px 0px 0px 0px;
+    border: 1px solid #BDBFC2;
+}
+
+#applyBtn,#renameBtn,#deleteBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+    border: 0px solid;
+    background-color: #434448;
+}
+#srvTestListView
+{
+    background-color:#2B3139;
+    box-sizing: border-box;
+    border: 1px solid #2B3139;
+    letter-spacing: 0px;
+    color:#AAAAAA;
+}
+
+
+#srvTestListView QHeaderView
+{
+    background-color:#2B3139;
+    box-sizing: border-box;
+    border: 1px solid #2B3139;
+    letter-spacing: 0px;
+    color:#AAAAAA;
+}
+
+#testBtn
+{
+    background-color:#2B3139;
+    color:#D7D7D7;
+    border: none;
+}
+
+#LoginComBox
+{
+    border: none;
+    background-color:#F0F5F9;
+}
+
+#LoginComBox::down-arrow
+{
+    background: transparent;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+
+/*qcombobox 右侧按钮区域*/
+#LoginComBox::drop-down
+{
+    subcontrol-origin: padding;
+    subcontrol-position: top right; /*下拉箭头区域以右上角为基准布局*/
+
+    /*按钮区域左边线*/
+    border-left-width: 0px;
+    border-left-color: 333333;
+    border-left-style: solid;
+    padding: 0px 0px 0px 0px; /*下拉箭头区域离qcombobox外边框的距离*/
+}
+
+#LoginComBox::down-arrow:on
+{
+    background: transparent;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+
+#LoginSafeComBox
+{
+    background-color:#FFFFFF;
+}
+
+#LoginVerLabel
+{
+        letter-spacing: 0px;
+    color: #B7AAAE;
+}
+
+#LoginQLTitle
+{
+        letter-spacing: 0px;
+    color: #000000;
+}
+
+#LoginClickLabel
+{
+        letter-spacing: 0px;
+    color: #747474;
+}
+
+#LoginClickLabel:hover
+{
+    color: #ED735D;
+}
+
+#LoginEditPass
+{
+	color: #747474;
+	background-color:#FFFFFF;
+    border: none;
+    border-radius: 0px;
+}
+
+#LoginEditAcc
+{
+	color: #747474;
+	background-color:#FFFFFF;
+    border: none;
+}
+
+#LoginEditCheckCode
+{
+	color: #747474;
+	background-color:#FFFFFF;
+    border: none;
+}
+
+#LoginCheckBox
+{
+    color: #747474;
+}
+
+#LoginComboxAccWt
+{
+    color: #747474;
+    background-color:#FFFFFF;
+    border: none;
+    border-bottom: 2px solid #747474;
+}
+
+#LoginComboxAccWt QAbstractItemView
+{
+    background-color:#FFFFFF;
+    selection-background-color: #E1E1E1;
+    selection-color: #AA3F3F;
+    color: #747474;
+    border: 0.5px solid #ACACAC;
+}  
+
+#LoginComboxAccPar QAbstractItemView
+{
+    background-color:#FFFFFF;
+    selection-background-color: #E1E1E1;
+    selection-color: #AA3F3F;
+    color: #747474;
+    border: 0.5px solid #ACACAC;
+}
+
+#LoginComBox QAbstractItemView
+{
+    background-color:#FFFFFF;
+    selection-background-color: #E1E1E1;
+    selection-color: #AA3F3F;
+    color: #747474;
+    border: 0.5px solid #ACACAC;
+}
+
+#LoginComboxAccPar
+{
+    color: #747474;
+    background-color:#FFFFFF;
+    border: none;
+    border-bottom: 2px solid #747474;
+}
+
+#LoginComboxAccWt::down-arrow
+{
+    background: transparent;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+/*qcombobox 右侧按钮区域*/
+#LoginComboxAccWt::drop-down
+{
+    subcontrol-origin: padding;
+    subcontrol-position: top right; /*下拉箭头区域以右上角为基准布局*/
+
+    /*按钮区域左边线*/
+    border-left-width: 0px;
+    border-left-color: 333333;
+    border-left-style: solid;
+    padding: 0px 0px 0px 0px; /*下拉箭头区域离qcombobox外边框的距离*/
+}
+
+#LoginComboxAccWt::down-arrow:on
+{
+    background: transparent;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+
+#LoginComboxAccPar::down-arrow
+{
+    background: transparent;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+/*qcombobox 右侧按钮区域*/
+#LoginComboxAccPar::drop-down
+{
+    subcontrol-origin: padding;
+    subcontrol-position: top right; /*下拉箭头区域以右上角为基准布局*/
+
+    /*按钮区域左边线*/
+    border-left-width: 0px;
+    border-left-color: 333333;
+    border-left-style: solid;
+    padding: 0px 0px 0px 0px; /*下拉箭头区域离qcombobox外边框的距离*/
+}
+
+#LoginComboxAccPar::down-arrow:on
+{
+    background: transparent;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+
+#LoginLabel
+{
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+#HqAndWtBtn
+{
+    text-decoration: none;
+    border: none;
+    color: #747474;
+}
+#HqAndWtBtn:hover
+{
+}
+
+#HqAndWtBtn:checked
+{
+    text-decoration: underline;
+    text-decoration-color: #BC4D43;
+}
+
+#HqWtBtn
+{
+    background-image:url(:/Res/Skin/Res/tab_1h.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+    color: white;
+    text-align: center;
+}
+#HqWtBtn:hover
+{
+    color: blue;
+}
+
+#HqWtBtn:checked
+{
+    color: yellow;
+    background-image:url(:/Res/Skin/Res/tab_1.png);
+}
+
+#okBtn
+{
+background: #266BF3;
+}
+
+#cancelBtn
+{
+border: 1px solid #727274;
+}
+
+#OptionHQBtn{
+    background-image: url(:/Res/Skin/Res/icon_hqHide.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #E0E0E0;
+
+    border: 1px solid gray;
+}
+#OptionHQBtn:hover{
+    border-color: #256BF3;
+}
+
+#mutilScreenBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/mutilScreenBtn.png);
+}
+#mutilScreenBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/mutilScreenBtn_hover.png);
+}
+#mutilScreenBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/mutilScreenBtn_hover.png);
+}
+
+#settingsBtn {
+    border: 0px solid;
+    background-image:url(:/Res/Skin/Res/settingsBtn.png);
+}
+#settingsBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/settingsBtn_hover.png);
+}
+#settingsBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/settingsBtn_hover.png);
+}
+
+#verionBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/versionBtn.png);
+}
+#verionBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/versionBtn_hover.png);
+}
+
+#accountBtn
+{
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/acountBtn.png);
+}
+#accountBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/acountBtn_hover.png);
+}
+
+#warningBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/warningBtn.png);
+}
+#warningBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/warningBtn_hover.png);
+}
+#warningBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/warningBtn_hover.png);
+}
+
+#titleBar
+{
+    background-color: #1B222E;
+    border-bottom: 1px solid #2568AB;
+}
+
+/*标题栏*/
+#titleBar_border
+{
+    background-color: #1B222E;
+	border: 1px solid #2568AB;
+}
+
+#titleBar_btm_border
+{
+    background-color: #1B222E;
+	border-bottom: 1px solid #2568AB;
+}
+
+#titleBar_no_border
+{
+    background-color: #191F2C;
+}
+/*弹窗标题*/
+#titleName
+{
+    color: #B9CAE5;
+}
+/*标题栏*/
+
+#popDlgContentWgt
+{
+    background: transparent;
+}
+
+#infoLabel
+{
+    color: #B9CAE5;
+}
+
+/* 进度条容器 */
+#commonProgressBar {
+    border: 1px solid #008DFF; /* 边框 */
+    text-align: center; /* 文本居中 */
+    background-color: #303847; /* 背景色 */
+	color: #FFFFFF;
+}
+
+/* 进度条填充部分 */
+#commonProgressBar::chunk {
+    background-color: #008DFF; /* 进度颜色 */
+}
+
+#bkfxProgressBar {
+    border: 1px solid #2C7FF5; /* 边框 */
+    text-align: right; /* 文本居中 */
+    background-color: #0C0F14; /* 背景色 */
+	color: #B9CAE5;
+}
+
+/* 进度条填充部分 */
+#bkfxProgressBar::chunk {
+    background-color: #2C7FF5; /* 进度颜色 */
+}
+
+/* 右侧文本标签的样式 */
+#bkfxProgressText {
+    color: #B9CAE5;
+}
+
+#closeBtnHQ,#smartKBCloseBtn,#OptStatisticsSetCloseBtn,#cautionDlgCloseBtn
+{
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    image: url(:/Res/Skin/Res/closeBtn.svg);
+}
+
+#closeBtnHQ:hover,#smartKBCloseBtn:hover,#OptStatisticsSetCloseBtn:hover,#cautionDlgCloseBtn::hover
+{
+    image: url(:/Res/Skin/Res/closeBtn_hover.svg);
+    border-radius:2px;
+}
+
+#loginCloseBtnHQ
+{
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/closeBtn.svg);
+}
+
+#loginCloseBtnHQ:hover::hover
+{
+    background-image:url(:/Res/Skin/Res/loginCloseBtn_hover.svg);
+    border-radius:2px;
+}
+
+#loginCloseBtnHQ
+{
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/closeBtn.svg);
+}
+
+#loginCloseBtnHQ:hover::hover
+{
+    background-image:url(:/Res/Skin/Res/loginCloseBtn_hover.svg);
+    border-radius:2px;
+}
+
+
+#HeaderMenu {
+    border: 1px solid #2568AB;
+    background-color: #0F131C;
+    border-radius:2px;
+}
+
+#HeaderMenu::item {
+    color: #B9CAE5;
+    background-color: #0F131C;
+}
+
+#HeaderMenu::item:selected {
+    color: #FFFFFF;
+    background-color:#195EA3;
+}
+
+#HeaderMenu::item:hover {
+    color: #FFFFFF;
+    background-color:#195EA3;
+}
+
+/* 设置分隔线的样式 */
+#HeaderMenu::separator {
+    height: 1px;                    /* 分隔线的粗细/高度 */
+    background-color: #2568AB;      /* 分隔线的颜色 */
+    margin: 0px 4px;               /* 分隔线的左右边距，根据需要调整 */
+}
+
+#msgCenterBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/msgCenter.svg);
+}
+
+#msgCenterBtn:hover,#msgCenterBtn:pressed
+{
+    background-image:url(:/Res/Skin/Res/msgCenter_hover.svg);
+}
+
+#msgCenterBtnUnread {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 16px 16px;
+    background-image:url(:/Res/Skin/Res/msgCenterUnread.svg);
+}
+
+#msgCenterBtnUnread:hover,#msgCenterBtnUnread:pressed
+{
+    background-image:url(:/Res/Skin/Res/msgCenterUnread_hover.svg);
+}
+
+#hanburgBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/hanburgBtn.svg);
+}
+
+#hanburgBtn::menu-indicator{
+    image: none;
+}
+
+#hanburgBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/hanburgBtn_hover.svg);
+}
+
+#hanburgBtn:pressed
+{
+    background-image:url(:/Res/Skin/Res/hanburgBtn_hover.svg);
+}
+
+#minBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/minBtn.svg);
+}
+#minBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/minBtn_hover.svg);
+	background-color:#195EA3;
+}
+
+#minBtn:pressed
+{
+    background-image:url(:/Res/Skin/Res/minBtn_hover.svg);
+    background-color:#195EA3;
+}
+
+#restoreBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/normal.svg);
+}
+
+#restoreBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/normal_hover.svg);
+    background-color:#39424F;
+}
+
+#restoreBtn:pressed
+{
+    background-image:url(:/Res/Skin/Res/normal_hover.svg);
+    background-color:#39424F;
+}
+
+#TopTitle
+{
+	background: #191F2C;
+	border-radius: 0px 0px 0px 0px;
+	border: 0px solid ;
+}
+
+#pageTab
+{
+	background: #14151C;
+	border-radius: 0px 0px 0px 0px;
+    border: 1px solid #232B39;
+}
+
+#pageTab_no_border
+{
+    background: #191F2C;
+    border-radius: 0px 0px 0px 0px;
+}
+
+#pageTab_top_btm_border
+{
+    background: #191F2C;
+    border-radius: 0px 0px 0px 0px;
+	
+	border-top: 1px solid #526890;
+	border-bottom: 1px solid #526890;
+	border-left: 0px solid #526890;
+	border-right: 0px solid #526890;
+}
+
+#TabBtnPf
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+    background: #161B27;
+	border-left: 0px solid #3C4C69; /*均不画左边框，因为有分割线起效果*/
+    border-top: 0px solid #3C4C69;
+    border-bottom: 1px solid #3C4C69;
+    border-right: none;  /*均不画右边框，因为有pageTab的分割线起效果*/
+}
+
+#TabBtnPf:checked
+{    
+	color: #FFFFFF;
+    background-color: #195EA3;
+}
+
+#TabBtnPf:checked:hover
+{
+	color: #FFFFFF;
+    background-color: #195EA3;
+}
+
+#TabBtnPf:hover
+{
+    color: #FFFFFF;
+    background-color: #123152;
+}
+
+#commodityMix
+{
+	background: #000000;
+	border-radius: 0px 0px 0px 0px;
+	border: 0px solid #B9CAE5;
+}
+
+#webDlg
+{
+	background: #1A1B1C;
+	border-radius: 0px 0px 0px 0px;
+	border: 0px solid #B9CAE5;
+}
+
+#TabBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+    background: #14151C;
+    border: 1px solid #232B39;
+}
+
+#TabBtn:checked
+{    
+	color: #43A9FF;
+}
+
+#TabBtn:hover
+{
+    color: #43A9FF;
+}
+
+#TabBtnOfOne
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+    background: #191F2C;
+	
+	border-top: 0px solid #3C4C69;
+	border-bottom: 1px solid #3C4C69;
+	border-left: none;
+	border-right: none;
+}
+
+#TabBtnOfOne:checked
+{    
+	color: #FFFFFF;
+    background-color:#0A5FA6;
+}
+
+#TabBtnOfOne:checked:hover
+{    
+	color: #FFFFFF;
+    background-color:#0A5FA6;
+}
+
+#TabBtnOfOne:hover
+{
+    color: #B9CAE5;
+	background-color:#123152;
+}
+
+#TabLabel
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+    background: #191F2C;
+    border: 0px solid;
+}
+
+#TabLabel:checked
+{    
+	color: #FFFFFF;
+    background-color:#0A5FA6;
+}
+
+#TabLabel:hover
+{
+    color: #B9CAE5;
+	background-color:#123152;
+}
+
+#TabLabel:checked:hover
+{
+	color: #FFFFFF;
+    background-color:#0A5FA6;
+}
+
+#NewsBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+    background: #191F2C;
+	
+	border-top: 1px solid #526890;
+	border-bottom: 1px solid #526890;
+	border-left: none;
+	border-right: none;
+}
+
+#NewsBtn:checked
+{    
+	color: #43A9FF;
+}
+
+#NewsBtn:hover
+{
+    color: #43A9FF;
+}
+
+#TabBtnEx
+{
+	color: #B9CAE5;
+	text-align: center;
+	text-transform: none;
+	background: #39424F;
+	border: 0px solid;
+}
+
+#TabBtnEx:checked
+{
+	color: #FFFFFF;
+	text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+	background: #285883;
+	text-align: center;
+	text-transform: none;
+}
+#TabBtnEx:hover
+{
+	color: #FFFFFF;
+	text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+	background: #373940;
+	text-align: center;
+	text-transform: none;
+}
+
+#aboutDlg
+{
+	letter-spacing: 0px;
+    background-color: #1B222E;
+}
+
+#aboutDlg_frame
+{
+    border-bottom: 1px solid #2568AB;
+    background-color:#1B222E;
+}
+
+#aboutDlg_frame_2
+{
+    background-color: #0F131C;
+    border-radius: 0 0 2px 2px;
+}
+
+#aboutOkBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+    background: #25262A;
+    border: 0px solid;
+}
+
+#aboutTitle
+{
+    color: #B9CAE5;
+    border: 0px solid;
+    background-color:transparent;
+}
+
+#aboutTitle1
+{
+    color: #FFFFFF;
+	background-color:#1E2634;
+    text-transform: none;
+    border: 0px solid;
+}
+
+#MenuDlg_BoxLabel, #MenuDlg_EditLabel
+{
+    color: #B9CAE5;
+    text-transform: none;
+    border: 0px solid;
+    background-color:transparent;
+}
+
+#MenuDlg_Edit
+{
+    color: #B9CAE5;
+    border: 1px solid #3C4C69;
+	border-radius: 2px;
+	background-color: #14151C;
+}
+#MenuDlg_Edit:focus
+{
+    border: 1px solid #2568AB;
+}
+
+#MenuDlg_BoxWidget
+{
+    color: #B9CAE5;
+    border: 1px solid #212837;
+	border-radius: 2px;
+	background-color: #121722;
+}
+
+QListView#MenuSetListView_Left,
+QListView#MenuSetListView_Right,
+QListView#MenuSetListView_WtLeft,
+QListView#MenuSetListView_WtRight
+{
+    border: none;
+	background-color: #121722;
+	outline: none;
+}
+QListView#MenuSetListView_Left::item,
+QListView#MenuSetListView_Right::item,
+QListView#MenuSetListView_WtLeft::item,
+QListView#MenuSetListView_WtRight::item
+{
+    background-color: #161B27;
+    border: 1px solid #273143;
+    color: #B9CAE5;
+}
+QListView#MenuSetListView_Left::item:hover,
+QListView#MenuSetListView_Right::item:hover,
+QListView#MenuSetListView_WtLeft::item:hover,
+QListView#MenuSetListView_WtRight::item:hover
+{
+    background-color: #161B27;
+	border: 1px solid #2568AB;
+    color: #FFFFFF;
+    outline: none;
+}
+QListView#MenuSetListView_Left::item:selected,
+QListView#MenuSetListView_Right::item:selected,
+QListView#MenuSetListView_WtLeft::item:selected,
+QListView#MenuSetListView_WtRight::item:selected
+{
+    background-color: #113657;
+	border: 1px solid #259DFF;
+    color: #FFFFFF;
+    outline: none;
+}
+QListView#MenuSetListView_Left::item:selected:focus,
+QListView#MenuSetListView_Right::item:selected:focus,
+QListView#MenuSetListView_WtLeft::item:selected:focus,
+QListView#MenuSetListView_WtRight::item:selected:focus
+{
+    background-color: #113657;
+	border: 1px solid #259DFF;
+    color: #FFFFFF;
+    outline: none;
+}
+
+
+#qsTitleLabel
+{
+    color: #FFFFFF;
+    text-transform: none;
+    border: 0px solid;
+}
+#copyRightLabel,#versionLabel
+{
+    color: #B9CAE5;
+    text-transform: none;
+    border: 0px solid;
+}
+
+#TopTitleFdBtn
+{
+    /*background-image:url(:/Res/Skin/Res/TopTitleFd.svg);*/
+    background-repeat: no-repeat;          /* 防止图片平铺 */
+    background-position: center;           /* 图片居中 */
+    background-color: transparent;         /* 背景透明 */
+    border: none;                          /* 移除边框 */
+    padding: 0px;                          /* 移除内边距 */
+}
+#TopTitleFdBtn:hover
+{
+    /*background-image:url(:/Res/Skin/Res/TitleAdd.svg);*/
+    background-repeat: no-repeat;          /* 防止图片平铺 */
+    background-position: center;           /* 图片居中 */
+    background-color: transparent;         /* 背景透明 */
+    border: none;                          /* 移除边框 */
+    padding: 0px;                          /* 移除内边距 */
+}
+
+#TopTitleSxBtn
+{
+    /*background-image:url(:/Res/Skin/Res/TopTitleSx.svg);*/
+    background-repeat: no-repeat;          /* 防止图片平铺 */
+    background-position: center;           /* 图片居中 */
+    background-color: transparent;         /* 背景透明 */
+    border: none;                          /* 移除边框 */
+    padding: 0px;                          /* 移除内边距 */
+}
+#TopTitleSxBtn:hover
+{
+    /*background-image:url(:/Res/Skin/Res/TitleDel.svg);*/
+    background-repeat: no-repeat;          /* 防止图片平铺 */
+    background-position: center;           /* 图片居中 */
+    background-color: transparent;         /* 背景透明 */
+    border: none;                          /* 移除边框 */
+    padding: 0px;                          /* 移除内边距 */
+}
+
+QPushButton#TopTitleSwitchBtn
+{
+    background-image:url(:/Res/Skin/Res/right.svg);
+    background-repeat: no-repeat;          /* 防止图片平铺 */
+    background-position: center;           /* 图片居中 */
+    background-color: transparent;         /* 背景透明 */
+    border: none;                          /* 移除边框 */
+    padding: 0px;                          /* 移除内边距 */
+}
+QPushButton#TopTitleSwitchBtn[state="normal"] {
+    background-image: url(:/Res/Skin/Res/left.svg);
+}
+QPushButton#TopTitleSwitchBtn[state="showrightview"] {
+    background-image: url(:/Res/Skin/Res/right.svg);
+}
+QPushButton#TopTitleSwitchBtn[state="normal"]:hover {
+    background-image: url(:/Res/Skin/Res/left_hover.svg);
+}
+QPushButton#TopTitleSwitchBtn[state="showrightview"]:hover {
+    background-image: url(:/Res/Skin/Res/right_hover.svg);
+}
+
+#TopTitleSwitchBtnRight
+{
+    background-image:url(:/Res/Skin/Res/left.svg);
+    background-repeat: no-repeat;          /* 防止图片平铺 */
+    background-position: center;           /* 图片居中 */
+    background-color: transparent;         /* 背景透明 */
+    border: none;                          /* 移除边框 */
+    padding: 0px;                          /* 移除内边距 */
+}
+
+#TopTitleRightBtn
+{
+    color: #B9CAE5;
+    border: none;
+    qproperty-alignment: AlignVCenter;   /* 垂直居中 */  
+    padding-bottom: 1px; 
+}
+#TopTitleRightBtn:hover
+{
+	color: #008DFF;
+    qproperty-alignment: AlignVCenter;
+    padding-bottom: 1px;
+}
+#TopTitleRightBtn:checked
+{
+	color: #008DFF;
+    qproperty-alignment: AlignVCenter;
+    padding-bottom: 1px; 
+}
+
+#TopTitleBtn,#moreTitleBtn
+{
+    color: #B9CAE5;
+    text-transform: none;
+	background: #1A222E;
+    border: 1px solid #354054;
+	border-radius: 2px;
+}
+#TopTitleBtn:checked,#moreTitleBtn:checked
+{
+	color: #FFFFFF;
+	background: #16436B;
+    /* 设置边框：1像素、实线、蓝色 */
+    border: 1px solid #008DFF;
+}
+#TopTitleBtn:hover,#moreTitleBtn:hover
+{
+	color: #FFFFFF;
+	background: #1A222E;
+    border: 1px solid #008DFF;
+}
+#TopTitleBtn:checked:hover,#moreTitleBtn:checked:hover
+{
+	color: #FFFFFF;
+	background: #16436B;
+    /* 设置边框：1像素、实线、蓝色 */
+    border: 1px solid #008DFF;
+}
+#TopTitleBtn:disabled,#moreTitleBtn:disabled
+{
+	color: #838EA0;
+	background: #2F3541;
+    border: 1px solid #475061;
+}
+#moreTitleBtn:menu-indicator
+{
+    image: url(:/Res/Skin/Res/Vector.svg);
+	subcontrol-position: right center;
+	right: 4px;
+}
+#moreTitleBtn:menu-indicator:pressed
+{
+    image: url(:/Res/Skin/Res/Vector_Sel.svg);
+	subcontrol-position: right center;
+	right: 4px;
+}
+#moreTitleBtn:menu-indicator:hover
+{
+    image: url(:/Res/Skin/Res/Vector_Sel.svg);
+	subcontrol-position: right center;
+	right: 4px;
+}
+
+/**end*******标题栏区域************************/
+
+#rptBtn_first
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	background: #161B27;
+
+	border-left: 1px solid #3C4C69;
+	border-top: 1px solid #3C4C69;
+	border-right: 0px solid #3C4C69;
+	border-bottom: 1px solid #3C4C69;
+}
+#rptBtn_first:checked
+{
+	 color: #FFFFFF; 
+	 background: #153F65; 
+     border: 1px solid #259DFF; 
+}
+#rptBtn_first:hover
+{
+	color: #FFFFFF; 
+	background: #161B27; 
+    border: 1px solid #259DFF;
+}
+#rptBtn_first:checked:hover
+{
+	 color: #FFFFFF; 
+	 background: #153F65; 
+     border: 1px solid #259DFF; 
+}
+
+#rptBtn_end
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	background: #161B27;
+
+	border-left: 0px solid #3C4C69;
+	border-top: 1px solid #3C4C69;
+	border-right: 1px solid #3C4C69;
+	border-bottom: 1px solid #3C4C69;
+}
+#rptBtn_end:checked
+{
+	 color: #FFFFFF; 
+	 background: #153F65; 
+     border: 1px solid #259DFF; 
+}
+#rptBtn_end:hover
+{
+	color: #FFFFFF; 
+	background: #161B27; 
+    border: 1px solid #259DFF;
+}
+#rptBtn_end:checked:hover
+{
+	 color: #FFFFFF; 
+	 background: #153F65; 
+     border: 1px solid #259DFF; 
+}
+
+#rptBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	background: #161B27;
+
+	border-left: 0px solid #3C4C69;
+	border-top: 1px solid #3C4C69;
+	border-right: 0px solid #3C4C69;
+	border-bottom: 1px solid #3C4C69;
+	border-radius: 0px;
+}
+#rptBtn:checked
+{
+	 color: #FFFFFF; 
+	 background: #153F65; 
+     border: 1px solid #259DFF; 
+}
+#rptBtn:hover
+{
+	color: #FFFFFF; 
+	background: #161B27; 
+    border: 1px solid #259DFF;
+}
+#rptBtn:checked:hover
+{
+	 color: #FFFFFF; 
+	 background: #153F65; 
+     border: 1px solid #259DFF; 
+}
+
+#profitBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	background: #161B27;
+
+	border: 1px solid #3C4C69;
+}
+#profitBtn:checked
+{
+	 color: #FFFFFF; 
+	 background: #153F65; 
+     border: 1px solid #259DFF; 
+}
+#profitBtn:hover
+{
+	color: #FFFFFF; 
+	background: #161B27; 
+    border: 1px solid #259DFF;
+}
+#profitBtn:checked:hover
+{
+	 color: #FFFFFF; 
+	 background: #153F65; 
+     border: 1px solid #259DFF; 
+}
+
+#monthBtn
+{
+    color: #B9CAE5;
+    text-align: left;
+    text-transform: none;
+	background: #39424F;
+    border: 0px solid;
+}
+#monthBtn:checked
+{
+}
+#monthBtn:hover
+{
+	color: #FFFFFF; 
+	background: #285883; 
+    border: 1px solid #008DFF; 
+}
+
+#rptFontBtn
+{
+    color: #B9CAE5;
+    text-align: left;
+    text-transform: none;
+	border: 0px solid;
+    qproperty-alignment: AlignVCenter;
+    padding-bottom: 2px;
+}
+#rptFontBtn:checked
+{
+	color: #008DFF;
+    border: none; /* 可选：移除边框 */
+    qproperty-alignment: AlignVCenter;
+    padding-bottom: 2px;
+}
+#rptFontBtn:hover
+{
+	color: #FFFFFF;
+    border: none; /* 可选：移除边框 */
+    qproperty-alignment: AlignVCenter;
+    padding-bottom: 2px;
+}
+
+#vixMonLabel
+{
+	color: #B9CAE5;
+	text-align: right;
+	text-transform: none;
+}
+
+#vixMonLabel2
+{
+	color: #70819C;
+	text-align: right;
+	text-transform: none;
+}
+
+/**begin*******标题栏区域************************/
+/*标题栏区域背景色*/
+#header
+{
+    background: #191F2C;
+}
+
+#contentStack
+{
+	background: #191F2C;
+}
+
+QPushButton#LogoButton
+{
+    padding: 0px;
+	border: 0px solid;
+	background-position: center;
+}
+
+/*标题栏区域：顶层菜单区域背景色*/
+#TopTitleBar
+{
+	background: #1F2839;
+}
+
+/*标题栏区域的父视图 StackWidget*/
+#SubTitleBarParent
+{
+	background: #191F2C;
+}
+/*标题栏区域：子级菜单区域背景色*/
+#SubTitleBar
+{
+	background: #191F2C;
+}
+
+/*标题栏区域：顶层菜单区域的按键*/
+#firstTitleBtn
+{
+    color: #EBF3FF;
+    text-align: center;
+    text-transform: none;
+	background: transparent;
+	border-left: none;
+	border-top: none;
+	border-right: none;
+	border-bottom: 2px solid #1F2839;
+}
+#firstTitleBtn:hover
+{
+	color: #43A9FF;
+}
+#firstTitleBtn:checked
+{
+    color: #43A9FF;
+	border-bottom: 2px solid #43A9FF;
+}
+/*标题栏区域：二级菜单区域的按键*/
+#secondTitleBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	background: transparent;
+	border: none;
+}
+#secondTitleBtn:hover
+{
+	 color: #43A9FF;
+}
+#secondTitleBtn:checked
+{
+    color: #43A9FF;
+}
+/*标题栏区域：三级菜单区域的按键*/
+#thirdTitleBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	/*background: #161B27;*/
+	background: transparent;
+	border: 1px solid #354054;
+}
+#thirdTitleBtn:hover
+{
+    color: #FFFFFF;
+	border: 1px solid #259DFF;
+	background: #161B27;
+}
+#thirdTitleBtn:checked
+{
+    color: #FFFFFF;
+	border: 1px solid #259DFF;
+	background: #113657;
+}
+
+/**end*******标题栏区域************************/
+
+#rptMenu
+{
+	background: #161A24;
+	border-radius: 0px 0px 0px 0px;
+	border: 0px solid #B9CAE5;
+}
+
+#commodityTitle
+{
+    background: #191F2C;
+	border-radius: 0px 0px 0px 0px;
+	border: 1px solid #526890;
+	
+	border-left: 0px solid #526890;
+	border-top: 1px solid #526890;
+	border-right: 0px solid #526890;
+	border-bottom: 0px solid #526890;
+}
+
+/**begin*******指数栏区域************************/
+CQLStatusBar#StatusBar{
+   background: #11161F;
+}
+
+CQLIndexBar#StatusIndexBar
+{
+        background: #11161F;
+}
+#StatusBar #StatusBarHseparator{
+		border: none;
+		background: #526890;
+		margin: 0;
+		padding: 0;
+}
+#StatusBar #StatusBarVseparator{
+		border: none;
+		background: #526890;
+		margin: 0;
+		padding: 0;
+}
+QDilaog#TrayBar{
+        background: #11161F;
+}
+QLabel#trayitem_label{
+        background: #11161F;
+}
+QLabel#TimeShowLabel{
+   color: #B9CAE5;
+   background: #11161F;
+}
+QLabel#IndexBarNameLabel
+{
+    color: #B9CAE5;
+    background: #11161F;
+}
+QLabel#IndexBarDynamicColorLabel
+{
+    background: #11161F;
+}
+QLabel#IndexBarTriangleLabel
+{
+    background: #11161F;
+}
+/**end*******指数栏区域************************/
+
+#exchComboBoxList
+{
+    background: #0F131C;
+	border-radius: 0px 0px 0px 0px;
+	border: 1px solid #4D5D79;
+}
+
+#exchComboBoxList::item
+{
+	text-align: left;
+	text-transform: none;
+}
+#exchComboBoxList::item:selected
+{
+	color: #008DFF;
+	text-align: left;
+	text-transform: none;
+	border: none;
+}
+#exchComboBoxList::item:hover
+{
+	color: #FFFFFF;
+	text-align: left;
+	text-transform: none;
+	border: none;
+}
+
+#vixStatisticsPanel
+{
+	background: #0D0E16;
+	border-radius: 0px 0px 0px 0px;
+	border: 1px solid #526890;
+}
+
+#profitChartView,#profitChartList,#statisticsGraph,#statisticsList,#statisticsGraphPanel,#portfolioHedgingView,#portfolioHedgingList,#portfolioHedgingCondition,#portfolioHedgingGraph,#portfolioHedgingTradeWnd
+{
+	background: #0D0E16;
+	border-radius: 0px 0px 0px 0px;
+}
+
+#portfolioHedgingTradeWndTitleBar
+{
+	color: #FCFC54; 
+	background-color: #292F39; 
+}
+
+#commonDivider_v
+{
+	background-color: #526890; 
+	border: 1px solid #526890;
+}
+#commonDivider_h
+{
+	background-color: #526890; 
+	border: 1px solid #526890;
+}
+#pageTabDivider_h
+{
+	background-color: #000000; 
+	border: 2px solid #000000;
+}
+#blackDivider
+{
+	background-color: #000000; 
+	border: 1px solid #000000;
+}
+
+#vixStatisticsPanel_ViewUp
+{
+	background: #181A20;
+	border-radius: 0px 0px 0px 0px;
+	border-right: 1px solid #B9CAE5;
+}
+
+#objectComboxLine
+{
+	color: #B9CAE5;
+	text-align: left;
+	text-transform: none;
+	background: #161B27;
+	border: 1px solid #3C4C69;
+}
+
+#defaultDateEditHQ
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	border: none;
+	background: #161B27;
+}
+
+#leftYearBtn {
+    border: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/leftYearBtn.svg);
+}
+#leftYearBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/leftYearBtn_hover.svg);
+}
+#leftYearBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/leftYearBtn_hover.svg);
+}
+
+#leftMonthBtn {
+    border: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/leftMonthBtn.svg);
+}
+#leftMonthBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/leftMonthBtn_hover.svg);
+}
+#leftMonthBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/leftMonthBtn_hover.svg);
+}
+
+#rightYearBtn {
+    border: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/rightYearBtn.svg);
+}
+#rightYearBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/rightYearBtn_hover.svg);
+}
+#rightYearBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/rightYearBtn_hover.svg);
+}
+
+#rightMonthBtn {
+    border: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/rightMonthBtn.svg);
+}
+#rightMonthBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/rightMonthBtn_hover.svg);
+}
+#rightMonthBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/rightMonthBtn_hover.svg);
+}
+
+#calendarBtn {
+    border: none;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image:url(:/Res/Skin/Res/calendar.svg);
+}
+#calendarBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/calendar_hover.svg);
+}
+#calendarBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/calendar_hover.svg);
+}
+
+#calendarCtrlHQ
+{
+	background: #161B27;
+	border: 1px solid #3C4C69;
+}
+
+#calendarCombinationDlgHQ
+{
+    background-color: #0F131C;
+    box-shadow: 0px 0px 40px 0px rgba(0,0,0,0.3);
+    border: 1px solid #2568AB;
+}
+
+#calendarWidget
+{
+    background-color: #0F131C;
+	border: 1px solid #2568AB;
+}
+
+/*对象名为calendarWidget的内部所有 QTableView 的 所有 QHeaderView（包括水平表头 :horizontal 和垂直表头 :vertical）的每一个 section。*/
+#calendarWidget QTableView QHeaderView::section {
+    background-color: #0F131C; 
+	color: #535C6D;
+	text-align: center;
+	text-transform: none;
+}
+
+#calendarWidget QHeaderView::section {
+    background-color: #0F131C; 
+	color: #535C6D;
+	text-align: center;
+	text-transform: none;
+}
+
+#calendarDateEdit
+{
+	border: none;
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	background-color: #0F131C;
+}
+
+#commonBtnHQ
+{
+	border: 1px solid #3C4C69;
+	background: #161B27;
+	color: #B9CAE5;
+	text-align: center;
+	text-transform: none;
+}
+#commonBtnHQ:hover
+{
+	border: 1px solid #259DFF;
+	background: #113657;
+	color: #FFFFFF;
+	opacity: 1;
+}
+#commonBtnOKHQ
+{
+	border: 1px solid #008DFF;
+	background: #285883;
+	color: #FFFFFF;
+	text-align: center;
+	text-transform: none;
+}
+#commonBtnCancelHQ
+{
+	border: 0px solid #008DFF;
+	background: #39424F;
+	color: #B9CAE5;
+	text-align: center;
+	text-transform: none;
+}
+
+#commonCheckBox
+{
+    color: #B9CAE5;
+}
+#commonRBtn
+{
+    color: #B9CAE5;
+}
+/*未选中时按钮的图片*/
+#commonRBtn::indicator:unchecked
+{
+    image:url(:/Res/Skin/Res/radiobtn_unselect.svg);
+}
+/*选中时按钮的图片*/
+#commonRBtn::indicator:checked
+{
+    image:url(:/Res/Skin/Res/radiobtn_select.svg);
+}
+
+#commonlbl
+{
+	border: 0px solid #008DFF;
+	color: #B9CAE5;
+	text-transform: none;
+}
+#commonlbl_white
+{
+	border: 0px solid #008DFF;
+	color: #FFFFFF;
+	text-transform: none;
+}
+
+
+#calendartopWidget
+{
+    background-color: #0F131C;
+	border-bottom: 1px solid #2568AB;
+}
+
+#detailContent 
+{
+    background: #0D0E16;
+}
+		
+#commodityMmp,#commodityInfo,#commodityDetail,#commodityOptPrice,
+#commodityOptIndex,#commodityFina,#commoditySmallPrice,#commoditySmallTrend
+{
+	letter-spacing: 0px;
+    background: #0D0E16;
+	border:0px solid #526890;
+}
+
+#staticTitle
+{
+	letter-spacing: 0px;
+    background: #0D0E16;
+	border-bottom: 0px solid #292F39; 
+}
+#staticTitleWithBorder
+{
+	letter-spacing: 0px;
+    background: #111620;
+	border-top: 1px solid #292F39; 
+	border-bottom: 1px solid #292F39; 
+}
+
+#commodityIndexDetail
+{
+	letter-spacing: 0px;
+    background: #111219;
+	border-bottom:0px solid #E5E6EB;
+	border:0px solid #E5E6EB;
+}
+
+#multiScreen
+{
+	background: #323337;
+}
+#multiScreen_titleLabel
+{
+    color: white; 
+}
+#planLineEidt
+{
+    color: #FFFFFF;
+    text-transform: none;
+	background-color: #434448;
+	border:none;
+}
+#vixStatisticsPanel #staticTitleWithBorder
+{
+	background: #191F2C;
+	border-top: 1px solid #526890;
+	border-left: none;
+	border-right: none;
+	border-bottom: none;
+}
+
+#vixStatisticsPanel #staticTitleWithBorder QLabel#stockInfoTitle,
+#vixStatisticsPanel #staticTitleWithBorder QLabel#stockInfoTitleName,
+#vixStatisticsPanel #staticTitleWithBorder QLabel#stockInfoTitleName_1,
+#vixStatisticsPanel #staticTitleWithBorder QLabel#stockInfoTitleCode,
+#vixStatisticsPanel #staticTitleWithBorder QLabel#stockInfoTitleCode_1
+{
+	font-weight: normal;
+	color: #FFCC8E;
+	background: transparent;
+}
+
+QTreeWidget#planTreeWidget {
+    border: none; /* 移除整个 QTreeWidget 的边框 */
+    color: white; /* 设置 QTreeWidget 文本颜色为白色 */
+    background-color: #323337; /* 设置 QTreeWidget 背景颜色 */
+}
+
+/* 设置 QTreeWidget 的表头样式 */
+QTreeWidget#planTreeWidget QHeaderView::section {
+    border: none; /* 移除表头部分的边框 */
+    color: white; /* 设置表头文本颜色为白色 */
+    background-color: rgb(50, 50, 50); /* 设置表头背景颜色 */
+}
+/* 设置 QTreeWidget 的项样式 */
+QTreeWidget#planTreeWidge::item {
+    border: none;
+}
+QTreeWidget#pPlanTreeWidget::item:selected {
+    background-color: rgb(80, 80, 80);
+}
+QTreeWidget#pPlanTreeWidget::branch:open
+{
+	image: url(:/Res/Skin/Res/open_arrow.png);
+}
+QTreeWidget#pPlanTreeWidget::branch:closed
+{
+	image: url(:/Res/Skin/Res/closed_arrow.png);
+}
+
+QCheckBox#AutoEnableCheckBox
+{
+	color: white; 
+}
+
+#optStatisticsSetDlg
+{
+    background: #0F131C;
+	border: 1px solid #1E4D7B;
+}
+
+#moreInfoBtn {
+    border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:url(:/Res/Skin/Res/moreinfoBtn.png);
+}
+#moreInfoBtn:hover
+{
+    background-image:url(:/Res/Skin/Res/moreinfoBtn_hover.png);
+}
+#moreInfoBtn:checked
+{
+    background-image:url(:/Res/Skin/Res/moreinfoBtn_hover.png);
+}
+
+#rightViewLabel
+{
+	letter-spacing: 0px;
+	color: #B9CAE5;
+}
+
+#stockInfoTitle
+{
+	letter-spacing: 0px;
+	color: #FFCC8E;
+}
+
+#stockInfoTitle2
+{
+	letter-spacing: 0px;
+	color: #B9CAE5;
+	font-size: 16px;
+	font-weight:normal;	
+}
+
+
+#biddingLabel
+{
+	letter-spacing: 0px;
+	color: #B9CAE5;
+}
+
+#rightViewNow
+{
+	letter-spacing: 0px;
+	/* 数字红 */
+	color: #FF3232;
+}
+#rightViewDelta
+{
+	letter-spacing: 0px;
+	/* 数字红 */
+	color: #FF3232;
+}
+
+#addUserSelect
+{
+	letter-spacing: 0px;
+	/* 菜单栏1图标色 */
+	color: #B9CAE5;
+	background: #323337;
+}
+
+#lstHotItems
+{
+    background-color: #151921;
+	border: none;
+}
+#lstHotItems::item {
+    color: #B9CAE5;
+    background-color: #151921;
+	border: 1px solid #2C7FF5;
+}
+#lstHotItems::item:selected {
+	color: #FFFFFF;
+    background-color: #195EA3;  /* 选中项的背景颜色 */
+}
+#lstHotItems::item:hover {
+	color: #FFFFFF;
+    background-color: #2B3139;  /* 选中项的背景颜色 */
+}
+
+#edtHotItem
+{
+    border: 1px solid #2C7FF5;
+	background: #141A25;
+	color: #FFFFFF;
+}
+
+#optPriceMode
+{
+    color: #333333;
+    text-align: left;
+    text-transform: none;
+}
+
+#OptStatisticsSetTitle
+{
+    color: #FFFFFF;
+}
+#OptStatisticsSetGroup
+{
+    color: #B9CAE5;
+    border: 0px solid #1A1F28;
+}
+    
+#statisticsSetRadioBtn
+{
+    color: #B9CAE5;
+}
+
+#orderPanel
+{
+	opacity: 1;
+	background: #1C2129;
+}
+
+/* 设置分组框*/
+#quoteComboBox
+{
+    background: #434448;
+    color: #D7D7D7;
+}
+/* 设置分组框->禁用状态*/
+#quoteComboBox:!enabled
+{
+    background: #434448;
+    color: #747474;
+}
+/* 设置分组框->下拉按钮*/
+#quoteComboBox::drop-down
+{
+    subcontrol-position: center right;
+    image: url(:/Res/Skin/Res/spinboxdown.png);
+}
+/* 设置分组框->下拉框*/
+#quoteComboBox QAbstractItemView
+{
+    background: #323337;
+    color: #B9CAE5;
+	opacity: 1;
+}
+/* 设置分组框->下拉框->选中状态*/
+#quoteComboBox QAbstractItemView::item:selected
+{
+    background: #434448;
+    color: #FFFFFF;
+	outline: none;
+}
+/* 设置分组框->下拉框->选中状态*/
+#quoteComboBox QAbstractItemView::item:hover
+{
+    background: #434448;
+    color: #FFFFFF;
+	outline: none;
+}
+
+#buyOpenBtn
+{
+    color: #D7D7D7;
+    text-align: center;
+	background: #A30014;
+}
+#sellOpenBtn
+{
+    color: #D7D7D7;
+    text-align: center;
+	background: #4B7902;
+}
+#buyCloseBtn
+{
+    color: #D7D7D7;
+    text-align: center;
+	background: #333333;
+}
+#sellCloseBtn
+{
+    color: #D7D7D7;
+    text-align: center;
+	background: #027DB4;
+}
+
+#MmpTableView
+{
+	background-color: #0D0E16; 
+	border: 0px solid;
+}
+
+#QLVixReportDialog
+{
+	background:#0D0E16;
+}
+/***************自选股相关*****************/
+QTableView#SelfStockTable {
+        background: #0D0E16;
+        selection-background-color:#195EA3;
+		border:none;
+}
+
+QTableView#SelfStockTable::item{
+        border:none;
+        color:#FFFFFF;
+}
+QTableView#SearchTable {
+    background-color:#0F131C;
+    border:none;
+    outline:0;
+}
+
+QTableView#SearchTable::item {
+    border:none;
+}
+
+QMenu#SelfStkMenu, QMenu#ReportTViewMenu, QMenu#moreMenu
+{
+    background-color: #0F131C;
+    border:1px solid #2568AB;
+    border-radius:2px;
+}
+QMenu#SelfStkMenu::item, QMenu#ReportTViewMenu::item, QMenu#moreMenu::item
+{
+    background-color: transparent;
+    color: #B9CAE5;
+    margin:2px;
+    padding:2px 8px;
+    padding-right:20px;
+}
+QMenu#SelfStkMenu::item:selected, QMenu#ReportTViewMenu::item:selected, QMenu#moreMenu::item:selected
+{
+    background-color: #195EA3;
+    color: white;
+    border:1px sloid #195EA3;
+    border-radius: 2px;
+}
+QMenu#SelfStkMenu::separator, QMenu#ReportTViewMenu::separator, QMenu#moreMenu::separator
+{
+    background: #1E4D7B;
+    margin: 0px;     /* 上右下左间距 */
+}
+
+QMenu#SelfStkMenu::right-arrow, QMenu#ReportTViewMenu::right-arrow,QMenu#moreMenu::right-arrow
+{
+    width:  10px;
+    height: 10px;
+    margin-right:5px;
+    margin-top:2px;
+    image: url(:/Res/Skin/Res/menu_arrow_right_grey.svg);
+}
+QMenu#SelfStkMenu::right-arrow:selected, QMenu#ReportTViewMenu::right-arrow:selected,QMenu#moreMenu::right-arrow:selected
+{
+    margin-top:2px;
+    margin-right:5px;
+    image: url(:/Res/Skin/Res/menu_arrow_right.svg);
+}
+QMenu#SelfStkMenu::indicator, QMenu#ReportTViewMenu::indicator, QMenu#moreMenu::indicator
+{
+    width: 14px;
+    height: 14px;
+    left: 6px;
+}
+QMenu#SelfStkMenu::indicator:checked,QMenu#ReportTViewMenu::indicator:checked,QMenu#moreMenu::indicator:checked
+{
+    image: url(:/Res/Skin/Res/check_gou_normal.svg);
+}
+
+QMenu#SelfStkMenu::indicator:checked:selected, QMenu#ReportTViewMenu::indicator:checked:selected, QMenu#moreMenu::indicator:checked:selected
+{
+    image: url(:/Res/Skin/Res/check_gou_white.svg);  /* hover 时的图片 */
+}
+
+#QLMsgBoxDlg,#QBasePopDlg
+{
+	border: 1px solid #2568AB;
+	background-color: #0F131C;
+}
+QDialog#QLMsgBoxDlg QLabel#mainText
+{
+	color: #B9CAE5;
+}
+QDialog#QLMsgBoxDlg QLabel#subText
+{
+	color: #B9CAE5;
+}
+
+/*begin**************超级策略相关***************/
+#AdvSavTacLabel1
+{
+	background: #0F131C;
+	color: #B9CAE5;
+}
+
+#AdvSavTacLabel2
+{
+	background: #0F131C;
+	color: #FF3D3D;
+}
+
+
+#AdvancedStrategyPanel
+{
+	background: #191F2C;
+}
+
+/* 整个 QTabWidget 的内容区域（即 tab 内容页） */
+#AdvancedTabWidget::pane
+{
+    border: none;
+    background: #1E232C; /* 内容区域背景 */
+}
+
+/* 单个 tab 的默认状态 */
+#AdvancedTabWidget QTabBar::tab
+{
+    background: #161B27;
+    color: #B9CAE5;
+	border-left: 1px solid #3C4C69;
+    border-top: 1px solid #3C4C69;
+	border-right: none;
+    border-bottom: none;
+}
+/* 当前选中的 tab */
+#AdvancedTabWidget QTabBar::tab:selected
+{
+    background: #195EA3;
+    color: #FFFFFF;
+	border-left: 1px solid #3C4C69;
+    border-top: 1px solid #3C4C69;
+    border-right: none;
+    border-bottom: none;
+}
+
+QScrollArea#AdvancedStrategy_ScrollArea, QScrollArea#ReportTDialog_ScrollArea
+{
+	background: #0F141D;
+	border:none;
+}
+
+#AdvancedStrategyContentWidget
+{
+    background-color: #0D0E16;
+}
+/*系统策略子按键*/
+QPushButton#AdvancedStrategyButton
+{
+	background-color: transparent;
+	border: none;
+    color: #B9CAE5;
+	text-align: center;
+}
+QPushButton#AdvancedStrategyButton:pressed
+{
+    color: #43A9FF;
+}
+QPushButton#AdvancedStrategyButton:checked
+{
+    color: #43A9FF;
+}
+QPushButton#AdvancedStrategyButton:hover
+{
+    color: #43A9FF;
+}
+QPushButton#AdvancedStrategyButton:hover:pressed
+{
+    color: #43A9FF;
+}
+QPushButton#AdvancedStrategyButton:checked:hover
+{
+    color: #43A9FF;
+}
+
+/*系统策略组标签*/
+#AdvancedStrategyCategoryLabel
+{
+	background-color: #161A24;
+    color: #FFFFFF;
+}
+	
+#OptReportTDialog
+{
+	background: #0D0E16;;
+}
+#OptAdvancedReportTDialog
+{
+	background: #000000;
+}
+
+#TViewTopMonthCombox
+{
+    qproperty-alignment: center;
+	border-radius: 2px;
+	border: 0px solid #2568AB;
+	color: #292F39;
+	outline: none; /* 添加此行移除焦点边框 */
+}
+
+#TViewTopMonthCombox QAbstractItemView
+{
+    border-radius: 2px;
+	border: 1px solid #2568AB;
+	outline: none; /*移除焦点虚线 */
+	background: #FFFFFF;
+    padding: 2px;
+}
+
+#TViewTopMonthCombox::drop-down
+{
+	subcontrol-origin: content;
+    subcontrol-position: center right;
+    image: url(:/Res/Skin/Res/icon_comboBox_arrow_1.svg);
+}
+
+#TViewTopMonthCombox QAbstractItemView::item
+{
+	color: #292F39;
+    border-radius: 2px;
+}
+
+#TViewTopMonthCombox QAbstractItemView::item:hover,
+#TViewTopMonthCombox QAbstractItemView::item:selected,
+#TViewTopMonthCombox QAbstractItemView::item:selected:active,
+#TViewTopMonthCombox QAbstractItemView::item:selected:!active
+{
+	color: #FFFFFF;
+	background: #195EA3;
+    border-radius: 2px;
+}
+
+/*注意：*/
+/*表格内容部分样式体现在代码中的 BaseItemDelegate::paint()函数，改这里没用*/
+/*表头部分样式体现在代码中的TViewHeaderView::paintSection()函数，改这里没用*/
+#CallHqTableView
+{
+    background: #1E181A;
+    selection-background-color: #195EA3;
+}
+#PutHqTableView
+{
+    background: #1E181A;
+    selection-background-color: #195EA3;
+}
+
+#MidHqTableView
+{
+	background: #111C31;
+}
+
+#TViewLHeader,#TViewRHeader,#AdvancedTViewLHeader,#AdvancedTViewRHeader
+{
+	background: #111620;
+	color:#70819C;
+	border:none;
+}
+#TViewLHeader::section,#TViewRHeader::section
+{
+    background: #111620;;
+    border-left:none;
+    border-bottom:1px solid #191E29;
+    border-top:none;
+    border-right:none;
+    color:#70819C;
+    outline: none;
+}
+#AdvancedTViewLHeader::section,#AdvancedTViewRHeader::section
+{
+    background: #111620;
+    border: 1px solid #191E29;
+    color: #70819C;
+    outline: none;
+}
+
+#TViewMHeader
+{
+	background: #131922;
+	border: none;
+	color: #B9CAE5;
+}
+#TViewMHeader::section
+{
+    background: #131922;
+	border: none;
+    color: #B9CAE5;
+}
+
+#AdvancedTViewMHeader
+{
+	background: #113657;
+	color: #FFFFFF;
+}
+#AdvancedTViewMHeader::section
+{
+    background: #113657;
+	border-left:none;
+    border-right: 1px solid #191E29;
+	border-bottom: 1px solid #191E29;
+    border-top: 1px solid #191E29;
+    color: #FFFFFF;
+    outline: none;
+}
+/* 最后一个 section 不显示右边框 */
+#AdvancedTViewMHeader::section:last
+{
+    border-right: none;
+}
+/*end注意：*/
+
+
+#CallTopMenu
+{
+	background: #972424;
+}
+#CallTopLabel
+{
+	background: transparent;
+	color: #FFFFFF;
+}
+#PutTopMenu
+{
+	background: #057B36;
+}
+#PutTopLabel
+{
+	background: transparent;
+	color: #FFFFFF;
+}
+
+#AdvancedPreOpenList
+{
+	background: #0D0E16;
+}
+
+/*组合走势的走势标题栏区域*/
+#ComboTrendTitle 
+{
+	background: #0D0E16;
+	border: none;
+}
+/*end**************超级策略相关***************/
+
+
+#TestDlgFont
+{
+    color: #B9CAE5;
+    letter-spacing: 0px;
+    text-transform: none;
+}
+
+#titleWidget
+{
+	background-color: #1E2634;
+}
+
+#primaryDlg
+{
+    border: 1px solid #1E4D7B;
+    background-color: #0F131C;
+}
+
+#BtnOk
+{
+    background-color: #4C008DFF;
+	color: #FFFFFF;
+}
+#BtnCancel
+{   background-color: #39424F;
+	color: #FFFFFF;
+}
+
+#TradelblFont
+{
+	color: #FFFFFF;
+}
+#TradeLblTitle
+{
+	color: #FFFFFF;
+}
+#TradelblTip
+{
+	color: #bac9e5;
+	border-bottom:1px solid #FF0000;
+}
+#TradeDialog
+{
+	background-color: #171B25;
+}
+
+
+/**begin********T型报价中间列先档位价combobox下拉列表的本体样式****************/
+QComboBox#TReportCombobox{
+    qproperty-alignment: AlignCenter; 
+    background-color: #2E3849;
+    color: #B9CAE5;
+    border: 1px solid #2E3849;
+}
+QComboBox#TReportCombobox::drop-down{
+    width: 0;
+    border: none;
+    background: transparent;
+}
+QComboBox#TReportCombobox::down-arrow {
+    image: none;
+    width: 0;
+    height: 0;
+}
+
+/**end********T型报价中间列先档位价combobox下拉列表的本体样式****************/
+
+
+/**begin********T型报价中间列先档位价combobox下拉列表的下拉视图****************/
+QListView#TReportPopupView {
+    background-color: #0F131C;
+    color: #B9CAE5;
+    border: 1px solid #2568AB;
+    outline: none;
+}
+QListView#TReportPopupView::item {
+    color: #B9CAE5;
+    background: transparent;
+}
+QListView#TReportPopupView::item:selected,
+QListView#TReportPopupView::item:hover,
+QListView#TReportPopupView::item:focus {
+    background-color:#195EA3;
+    border: 1px solid #195EA3;
+    border-radius:2px;
+    color: #FFFFFF;
+}
+/**end********T型报价中间列先档位价combobox下拉列表的下拉视图****************/
+
+/**begin********T型报价中间列先档位价combobox下拉列表的滚动条样式****************/
+QScrollBar#ComboVScroll:vertical{
+	width: 10px;
+    background: #1A1F28;
+    border: none;
+}
+QScrollBar#ComboVScroll::add-line:vertical,
+QScrollBar#ComboVScroll::sub-line:vertical {
+    height: 0px;
+    width: 10px;
+    subcontrol-origin: margin;
+    background: transparent;
+    border: none;
+}
+QScrollBar#ComboVScroll::add-page:vertical,
+QScrollBar#ComboVScroll::sub-page:vertical{
+    background: transparent;
+    border: none;
+}
+/* 轨道（groove）——垂直方向 */
+QScrollBar#ComboVScroll::groove:vertical {
+    background-color: #17191D;
+    width: 10px;            /* 与 QScrollBar#TinyVScrollBar width 保持一致 */
+    border-radius: 5px;
+    margin: 0px;
+}
+QScrollBar#ComboVScroll::handle:vertical{
+    background: #4D5D79;
+    min-height: 20px;
+    border-radius: 4px;
+}
+/**end********T型报价中间列先档位价combobox下拉列表的滚动条样式****************/
+
+QPushButton#primaryButton {
+    background:#1A222E;
+    color:#B9CAE5;
+    border:1px solid #354054;
+}
+QPushButton#primaryButton:hover {
+    background:#113657; 
+    color:#FFFFFF;
+    border:1px solid #008DFF;
+}
+QPushButton#primaryButton:disabled {
+    background:#2F3541; 
+    color:#838EA0;
+	border:1px solid #475061;
+}
+
+
+QTableView#AdvancedOpenList {
+	background: #171B25;   
+	border:1px solid #191E29;
+}
+QTableView#AdvancedOpenList::item{
+	border:1px solid #191E29;
+}
+
+QLabel#dupLabel {
+    color:#FF2E3D;
+}
+QLabel#strageRedTipLbl
+{
+    color:#FF2E3D;
+}
+
+#btnStopOrder
+{
+   background: #39424F;
+   boder:#000000;
+   color:#FFFFFF;
+}
+#btnStopOrder
+{
+   background: #39424F;
+   boder:#000000;
+   color:#FFFFFF;
+}
+
+#contentText
+{
+   background: #161A22;
+   boder:none;
+   color:#B9CAE5;
+}
+
+#lblTitle
+{
+   color:#FFFFFF;
+   background:#1E2634;
+}
+
+#orderTip
+{
+   color:#FFFFFF;
+   background: #171B25; 
+}
+
+#SquareProgressBar {
+    border-radius: none;
+    border: none;
+    text-align: center; /* 文本居中 */
+    background-color: #303847;
+	color: #FFFFFF;
+}
+#SquareProgressBar::chunk {
+    border-radius: none;
+    background-color: #008DFF; /* 进度颜色 */
+}
+
+QToolTip {
+    leading-trim: none;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FFFFFF;
+    background-color: #2B60A7;
+    border: 1px solid #2B60A7;
+}
+
+#ProfitParamDlg{
+    background-color:#171B25;
+}
+#ProfitParamDlg QLabel{
+	leading-trim: NONE;
+	letter-spacing: 0%;
+	vertical-align: middle;
+	background-color: #171B25;
+	color:#FFFFFF;
+}
+#ProfitParamDlgTitle{
+	leading-trim: NONE;
+	letter-spacing: 0%;
+	vertical-align: middle;
+	background-color: #1E2634;
+	color:#FFFFFF;
+}
+
+#ParameterBtn{
+    color: #B9CAE5;
+    background-color: transparent;
+    text-align: center;
+}
+#ParameterBtn:disabled{
+    color:#4F545B;
+    background-color: transparent;
+}
+
+/****************** 默认tabBar *******************/
+#CQLTabBar{
+    background-color:#191F2C;
+}
+
+#CQLTabBarSubBar {
+    background-color: #191F2C;
+    border: none;
+    padding-top: 3px;
+}
+
+/* 关键：清除 tab bar 自带的底部高亮 */
+#CQLTabBarSubBar::tab {
+    margin: 3px 3px 0 3px;
+    padding: 0px;                  /* 清除默认内边距 */
+
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #B9CAE5;
+    background-color:#161B27;
+    border: 1px solid #3C4C69;
+    border-radius: 2px;
+}
+
+#CQLTabBarSubBar::tab:selected {
+    color: #FFFFFF;
+    background-color:#113657;
+    border: 1px solid #259DFF;
+}
+
+#CQLTabBarSubBar::tab:selected:hover {
+    background-color: #113657;
+}
+
+#CQLTabBarSubBar::tab:hover {
+    background-color: #161B27;
+    border: 1px solid #259DFF;
+}
+
+#CQLTabBarSubBar::tab:first {
+    margin-left: 6px;
+}
+
+#CQLTabBarSubBar QToolButton {
+    background: #1B212B !important;
+}
+#CQLTabBarSubBar QToolButton[accessibleName="Scroll Left"] {
+    image: url(:/Res/Skin/Res/icon_tabBarToolLeft.png);
+}
+#CQLTabBarSubBar QToolButton[accessibleName="Scroll Left"]:hover {
+    image: url(:/Res/Skin/Res/icon_tabBarToolLeftHover.png);
+}
+#CQLTabBarSubBar QToolButton[accessibleName="Scroll Right"] {
+    image: url(:/Res/Skin/Res/icon_tabBarToolRight.png);
+}
+#CQLTabBarSubBar QToolButton[accessibleName="Scroll Right"]:hover {
+    image: url(:/Res/Skin/Res/icon_tabBarToolRightHover.png);
+}
+/****************** 默认tabBar *******************/
+
+
+/*begin****将代码中的静态样式属性移到qss当前文件中来******/
+/*begin****将代码中的静态样式属性移到qss当前文件中来******/
+/*begin****将代码中的静态样式属性移到qss当前文件中来******/
+#CQlPageTabObjEx
+{
+	border-top: 1px solid red;
+    border-right: 1px solid red;
+    border-bottom: 1px solid red;
+    background-color: #000000;
+}
+
+#sheetBlock_tableView,#sheetStatus_tableView, #sheetIndexSet_tableView, #warnSetDlg_tableView
+{
+	border: 1px solid #D7D7DA;
+}
+
+/* 基础样式：所有相关按钮共用 */
+QPushButton#sheetStatus_pushButton_1,
+QPushButton#sheetStatus_pushButton_2,
+QPushButton#sheetStatus_pushButton_3,
+QPushButton#sheetStatus_pushButton_4 {
+    letter-spacing: normal;
+    background-color: #EDEDED;
+}
+/* 悬停状态*/
+QPushButton#sheetStatus_pushButton_1:hover,
+QPushButton#sheetStatus_pushButton_2:hover,
+QPushButton#sheetStatus_pushButton_3:hover,
+QPushButton#sheetStatus_pushButton_4:hover {
+    color: #FFFFFF;
+    background-color: #2DB43A; 
+}
+/* --- 状态 1: direction = 0 (正常/未选中) --- */
+QPushButton#sheetStatus_pushButton_1[property="direction"][property-value="0"], 
+QPushButton#sheetStatus_pushButton_1[direction="0"],
+QPushButton#sheetStatus_pushButton_2[direction="0"],
+QPushButton#sheetStatus_pushButton_3[direction="0"],
+QPushButton#sheetStatus_pushButton_4[direction="0"] {
+    color: #55555B;
+    background-color: #EDEDED;
+    background-image: none;
+}
+/* 正常状态的 Hover (绿色背景) */
+QPushButton#sheetStatus_pushButton_1[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_2[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_3[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_4[direction="0"]:hover {
+    color: #FFFFFF;
+    background-color: #2DB43A;
+}
+/* --- 状态 2: direction = 1 (选中/删除模式) --- */
+QPushButton#sheetStatus_pushButton_1[direction="1"],
+QPushButton#sheetStatus_pushButton_2[direction="1"],
+QPushButton#sheetStatus_pushButton_3[direction="1"],
+QPushButton#sheetStatus_pushButton_4[direction="1"] {
+    color: #808080;
+    background-color: #EDEDED;
+	border: none;
+}
+/* 删除模式的 Hover (红色背景 + 变色图标) */
+QPushButton#sheetStatus_pushButton_1[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_2[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_3[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_4[direction="1"]:hover {
+    color: #FFFFFF;
+    background-color: #FC5454;
+    background-image: url(:/Res/Skin/Res/icon_leftArrow_hover.png);
+}
+/* 禁用状态 (针对第3、4个按钮可能存在的禁用情况) */
+QPushButton#sheetStatus_pushButton_3:disabled,
+QPushButton#sheetStatus_pushButton_4:disabled {
+    color: #AAAAAA;
+    background-color: #EDEDED; /* 保持背景或按需修改 */
+}
+
+
+QPushButton#warnSetDlg_btn_4[isStart="1"]{
+	color: #FFFFFF;
+	background: #FC5454;
+}
+QPushButton#warnSetDlg_btn_4[isStart="0"]{
+	color: #FFFFFF;
+	background: #4694E7;
+}
+
+QLineEdit#edtSetValue1,#edtSetValue2,#edtSetValue3,#edtSetValue4
+edtSetValue5,#edtSetValue6,#edtSetValue7,#edtSetValue8{
+	border: 1px solid gray;
+	background: white;
+	color: #000000;
+}
+
+QTableView#tblIndex
+{
+	border: 1px solid #D7D7DA; /*设置边框为灰色*/
+	background-color: #FFFFFF;
+}
+
+QPlainTextEdit#edtDescript{
+	border: 1px solid #D7D7DA; /* 设置边框为灰色*/
+	background-color: #FFFFFF;
+}
+
+QPushButton#LoginCloseBtn:pressed,
+QPushButton#LoginLoginBtn:pressed{
+	border: none;
+}
+QPushButton#CLoginMixDlg_SetBtn{
+	border: none;
+}
+QDialog#CLoginMixDlg{
+	background-color:white;
+}
+
+QMenu#KMenu {
+    background-color: #FFFFFF;
+    border: 1px solid #DCDCDC;
+}
+/* 菜单项基础样式 */
+QMenu#KMenu::item {
+    background-color: transparent;
+}
+/* 菜单项：鼠标悬停/选中状态 */
+QMenu#KMenu::item:selected {
+    background-color: #D3E6F8;
+    color: #067CEA;
+}
+/* 菜单项：禁用状态 */
+QMenu#KMenu::item:disabled {
+    color: #888888;
+    background-color: transparent;
+}
+
+QLineEdit#LoginEditPass{
+	color: #747474;
+	background-color:#F0F5F9;
+}
+
+QLabel#MessageBoxTitleCenter {
+    color: #333333;
+	background-color: #FFFFFF;
+	text-align: center;
+	text-transform: none;
+}
+QLabel#MessageBoxTitleLeft {
+    background-color: #FFFFFF;
+    border: none;
+    color: #333333;
+	text-align: left;
+	text-transform: none;
+}
+QFrame#TitleLine{
+	background-color: #B7B8BC;
+	margin:0;
+}
+QDialog#SrvTestDlg{
+	background-color: #F0F0F0;
+}
+
+QTabWidget#TabWidget {
+    background-color: #F0F0F0;
+}
+QTabWidget#TabWidget QTabBar::tab {
+    background-color: transparent;
+    color: #9E9E9E;
+    border: none;
+}
+QTabWidget#TabWidget QTabBar::tab:selected {
+    background-color: #D3E6F8;
+    color: #067CEA;
+}
+/* 鼠标悬停状态 (Hover) - 仅在未选中时生效，因为:selected 优先级更高 */
+QTabWidget#TabWidget QTabBar::tab:hover:!selected {
+    background-color: #F0F0F0;
+    color: #067CEA;
+}
+
+
+QTreeView#srvTreeView {
+    border: 1px solid #D8D8D8;
+    letter-spacing: 0px;
+    box-sizing: border-box;
+}
+QTreeView#srvTreeView QHeaderView::section {
+    background-color: #D8D8D8;
+    color: #55555B;
+    border: 1px solid #D8D8D8;
+    text-align: center;
+    /* 移除无效属性 */
+    /* letter-spacing: 0px; box-sizing: border-box; line-height: normal; */
+}
+QTreeView#srvTreeView::item {
+    background-color: transparent;
+    color: #55555B;
+	box-sizing: border-box;
+    border: 1px solid #D8D8D8;
+}
+/* 有子节点的项 (一级目录/父节点) */
+QTreeView#srvTreeView::item:has-children {
+    background-color: #EAEAEA;
+    color: #55555B;
+	line-height: normal;
+    /* 继承父级的 border，如果需要不同可以重写 */
+    border: 1px solid #D8D8D8; 
+}
+/* 指示器 (Indicator) */
+QTreeView#srvTreeView::indicator:checked {
+    color: red; 
+}
+
+
+QLabel#NoticeLabel{
+    letter-spacing: 0px;
+    color: #067CEA;
+}
+
+QPushButton#BtnStartTest, QPushButton#BtnUseCheck{
+    color: #55555B;
+    background-color: #FFFFFF; 
+    border: none;
+}
+QPushButton#CloseWorkCloseButton{
+	border: none;
+	background-color: transparent;
+	padding: 0px;
+}
+
+QWidget#TitleBarWidget{
+	background-color: #D7D7DA;
+	color: #55555B;
+}
+QWidget#CenterWidget{
+	background-color: #FFFFFF;
+	color: #424244;
+}
+
+QDialog[clientType="1"] QFrame {
+    border: none;
+    border-radius: 0px;
+}
+
+QDialog#SpecFunUrlDlg{
+	border: none;
+}
+
+ColumnMenuWidget QFrame[isDivider="true"] {
+    background-color: #e0e0e0;
+}
+
+
+QPushButton#hqmaxBtn[windowState="normal"]
+{
+	background-repeat: no-repeat;
+	background-position: center;
+    background-image: url(:/Res/Skin/Res/maxBtn.svg);
+	background-color: transparent;
+}
+QPushButton#hqmaxBtn[windowState="normal"]:hover
+{
+    background-image: url(:/Res/Skin/Res/maxBtn_hover.svg);
+	background-color: #195EA3;
+}
+QPushButton#hqmaxBtn[windowState="maximized"]:pressed
+{
+    background-image: url(:/Res/Skin/Res/normal_hover.svg);
+	background-color: #195EA3;
+}
+
+QPushButton#hqmaxBtn[windowState="maximized"]
+{
+	background-repeat: no-repeat;
+	background-position: center;
+    background-image: url(:/Res/Skin/Res/normal.svg);
+	background-color: transparent;
+}
+QPushButton#hqmaxBtn[windowState="maximized"]:hover
+{
+    background-image: url(:/Res/Skin/Res/normal_hover.svg);
+    background-color: #195EA3;
+}
+QPushButton#hqmaxBtn[windowState="maximized"]:pressed
+{
+    background-image: url(:/Res/Skin/Res/normal_hover.svg);
+	background-color: #195EA3;
+}
+
+
+QMainWindow#MainFrame QFrame {
+    border: none;
+}
+
+QMenu#AccountMenu::item{
+	border: none;
+}
+QMenu#AccountMenu::item:selected,
+QMenu#AccountMenu::item:hover {
+    background-color: #b8d8fc;
+}
+
+QFrame#dotLine{
+	border: 1px dashed #4694E7;
+}
+QFrame#RptMenu_vSeparator{
+	background-color: #191F2C;
+	
+	border-left: 0px solid #3C4C69;
+	border-top: 0px solid #3C4C69;
+	border-right: 0px solid #3C4C69;
+	border-bottom: 0px solid #3C4C69;
+}
+
+QFrame#PageTab_spacer[btntype="0"]{
+	background-color: #000000;
+}
+QFrame#PageTab_spacer[btntype="1"]{
+	background-color: #3C4C69;
+}
+QFrame#PageTab_spacer[btntype="2"],QFrame#TopEventView_spacer[btntype="2"]{
+	background-color: #161A24;
+}
+QFrame#PageTab_spacer[btntype="3"]{
+	background-color: #3C4C69;
+}
+QFrame#PageTab_spacer[btntype="4"]{
+	background-color: #526890;
+}
+
+QLabel#spinWaveLab{
+	color:#FFFFFF;
+}
+
+QHeaderView#TradeTableView_HeaderView::section{
+    background-color: #161A22;
+    border: 1px solid #191E29;
+    color: #BAC9E5;
+    margin: 0px;
+}
+
+BlockListItemWidget#blockItem{
+	background:#171B25;
+}
+QLabel#blockItemLabel {
+    color: #B9CAE5;
+}
+QLabel#blockItemLabel:hover {
+    color: #FFFFFF;
+}
+QLabel#blockItemLabel:selected {
+    color: #FFFFFF;
+}
+
+QToolButton#opBtn {
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    
+    /* 移除点击后的虚线框 */
+    outline: none;
+}
+
+
+QTableView#SelfStkCfgTable{
+	background:#191F2C;
+	border:none;
+}
+
+QTableView#SelfStkCfgTable QHeaderView {
+    background: #111620;
+    border: 1px solid #191F2C;
+    border-bottom: none;
+}
+
+QTableView#SelfStkCfgTable QHeaderView::section{
+	background:#111620;
+	color:#70819C;
+	border:none;
+}
+
+QLabel#emptyTableLabel{
+	color: #B9CAE5;
+}
+
+BlockManagerDialog#BlockManagerDialog{
+	background-color: transparent;
+    border: none;
+}
+
+/*自绘的，这里没用*/
+BlockManagerDialog#BlockManagerDialog #titleBar{
+    background-color: #1B222E;
+    border: none;
+}
+BlockManagerDialog#BlockManagerDialog #titleText {
+    color: #B9CAE5;
+}
+BlockManagerDialog#BlockManagerDialog #paneTitle{
+    color: #EBF3FF;
+}
+BlockManagerDialog#BlockManagerDialog #topSelfButton{
+    background:#1A222E;
+    color: #B9CAE5;
+    border:1px solid #354054;
+    padding:0px;
+}
+BlockManagerDialog#BlockManagerDialog #topSelfButton:hover{
+	background:#113657; 
+    border: 1px solid #008DFF;
+    color: #FFFFFF;
+}
+BlockManagerDialog#BlockManagerDialog QListWidget#blockList{
+    background-color: #191F2C;
+    border: none;
+}
+BlockManagerDialog#BlockManagerDialog QListWidget#blockList::item:selected{
+    background-color: #195EA3;
+    color: #FFFFFF;
+    border: 1px solid #195EA3;
+}
+BlockManagerDialog#BlockManagerDialog QListWidget#blockList::item:selected:hover{
+    background-color: #195EA3;
+    color: #FFFFFF;
+    border: 1px solid #195EA3;
+}
+/* 列表项 - 仅悬停状态 */
+BlockManagerDialog#BlockManagerDialog QListWidget#blockList::item:hover{
+    background: #303E57;
+}
+
+QDialog#BlockManagerDialog QHeaderView::section{
+    background-color: #0D0F14;
+    color: #B9CAE5;
+    border: none;
+}
+
+QPushButton#HideBtn{
+	background: #292F39;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-image:url(:/Res/Skin/Res/hide.svg);
+	
+	border-top: 1px solid #526890;
+	border-bottom: 1px solid #526890;
+	border-left: none;
+	border-right: none;
+}
+QPushButton#HideBtn:hover{
+	background-image:url(:/Res/Skin/Res/hide_hover.svg);
+}
+
+QPushButton#mixHideBtn {
+    border-top: 1px solid #526890;
+	border-bottom: 1px solid #526890;
+	border-left: none;
+	border-right: none;
+	
+    background-color: #191F2C;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* 这里的话是资源选择器，就是qss提供图标资源，在代码里面进行解析使用QIcon解决失真*/
+#mixHideBtnAsset[viewState="viewspread"] {
+    image: url(:/Res/Skin/Res/hide.svg);
+}
+
+#mixHideBtnAsset[viewState="viewspread"]:hover {
+    image: url(:/Res/Skin/Res/hide_hover.svg);
+}
+
+#mixHideBtnAsset[viewState="no_viewspread"] {
+    image: url(:/Res/Skin/Res/show.svg);
+}
+
+#mixHideBtnAsset[viewState="no_viewspread"]:hover {
+    image: url(:/Res/Skin/Res/show_hover.svg);
+}
+
+QLineEdit#CountingLineEdit
+{
+    background-color: #14151C;   /* 背景色 */
+    color: #ffffff;              /* 字体颜色 */
+    border-left: 1px solid #2568AB;
+    border-top: 1px solid #2568AB;
+    border-bottom: 1px solid #2568AB;
+    selection-background-color: #195EA3; /* 选中文本背景色 */
+    selection-color: #ffffff;            /* 选中文本字体颜色 */
+    padding-bottom:2px;
+}
+
+QPushButton#InputApplyButton
+{
+    border: 1px solid #2568AB;
+    background-color: transparent;
+    background-image: url(:/Res/Skin/Res/gou.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+QLabel#innerCountLabel{
+	color:#a3a3a9;
+	padding:0px;
+}
+QLabel#innerCountLabel[status="normal"]{
+    color: #a3a3a9;
+}
+QLabel#innerCountLabel[status="overlimit"]{
+    color: #ff6666;
+}
+
+QDialog#CQLProgressDlg{
+	background:#171B25;
+}
+
+
+QLabel#CustomNameDialog_nameLabel
+{
+    color: #B9CAE5;
+}
+QLineEdit#CustomNameDialog_inputEdit
+{
+    background-color: #14151C;
+    border: 1px solid #2568AB;
+    color: #FFFFFF;
+}
+/*不生效,代码里写*/
+QLineEdit#CustomNameDialog_inputEdit::placeholder
+{
+    color: #545C6A;
+}
+
+QLineEdit#CustomNameDialog_inputEdit:focus
+{
+    border: 1px solid #2568AB;
+}
+QLabel#CustomNameDialog_innerCountLabel
+{
+    color: #B9CAE5;
+}
+
+
+QTableView#PortfolioHedgingList_TableView{
+    border: 1px solid #191E29;
+    background-color: #181A20;
+    gridline-color: #191E29; 
+}
+
+QTableView#PortfolioHedgingList_TableView::item{
+    border-bottom: 1px solid #191E29;
+    border-right: 1px solid #191E29;
+    color: #B9CAE5;
+}
+QTableView#PortfolioHedgingList_TableView::item:last{
+    border-right: none;
+	border-bottom: none;
+}
+QTableView#PortfolioHedgingList_TableView::item:row-last {
+    border-bottom: none;
+}
+QTableView#PortfolioHedgingList_TableView::item:column-last {
+    border-right: none;
+}
+QTableView#PortfolioHedgingList_TableView::item:selected {
+    background-color: transparent;
+}
+QTableView#PortfolioHedgingList_TableView QHeaderView::section {
+    background-color: #1A1F28;
+    color: #FFFFFF;
+    border: 1px solid #191E29;
+}
+QTableView#PortfolioHedgingList_TableView QHeaderView::section:first {
+    border-left: 0px solid #191E29;
+}
+
+QMenu#TopEventView_menu {
+    background-color: #0F131C;
+    border:1px solid #2568AB;
+}
+QMenu#TopEventView_menu::item {
+    background-color: transparent;
+    color: #B9CAE5;
+    margin:2px;
+    padding:2px 5px;
+    padding-right:20px;
+}
+QMenu#TopEventView_menu::item:selected {
+    background-color: #195EA3;
+    color: white;
+    border:1px sloid #195EA3;
+    border-radius: 2px;
+}
+QMenu#TopEventView_menu::separator {
+    background: #1E4D7B;
+    margin: 0px;     /* 上右下左间距 */
+}
+
+
+QFrame#CalendarCombinationDlg_Line
+{
+	background-color: #2568AB;
+}
+
+QLabel#CalendarCtrlLabel
+{
+	background: #86909C;
+}
+
+QGroupBox#CalendarCtrlGroupBox
+{
+	border: 1px solid #B7B8BC;
+}
+
+QPushButton#messageButton
+{
+	background-color: transparent;
+	border: none;
+}
+QPushButton#iconButton
+{
+	background-color: transparent;
+}
+
+QPushButton#confirmButton, QPushButton#cancelButton,
+QPushButton#OkButton, QPushButton#CancelButton
+{
+	background-color: #161B27;
+	color: #B9CAE5;
+	border: 1px solid #3C4C69;
+}
+
+QPushButton#confirmButton:hover, QPushButton#cancelButton:hover,
+QPushButton#OkButton:hover, QPushButton#CancelButton:hover
+{
+	background-color: #113657;
+	color: #FFFFFF;
+	border: 1px solid #259DFF;
+}
+
+QWidget#H_spaceWidget
+{
+	background: #181A20;
+}
+
+QPushButton#TopLabel_icon_rightzhankaishouqi_Button
+{
+	border: none;
+    background:#0D0E16;
+}
+
+QLabel#TopLabel_icon_rightzhankaishouqi_LabelLeft
+{
+	padding:0px;
+	border:0px;
+	margin:0px;
+	color:white;
+    background-color:#0D0E16;
+	text-align: left;
+}
+QLabel#TopLabel_icon_rightzhankaishouqi_LabelRight
+{
+	padding:0px;
+	border:0px;
+	margin:0px;
+	color:white;
+	text-align: left;
+	background:#0D0E16;
+}
+
+QPushButton#RightLabel_LeftButton, QPushButton#RightLabel_RightButton
+{
+	border: none;
+    background:#0D0E16;
+}
+QLabel#RightLabel_LabelLeft,QLabel#RightLabel_LabelRight
+{
+	padding:0px;
+	border:0px;
+	margin:0px;
+    background:#0D0E16;
+}
+
+
+QLabel#HqRptTitle{
+    background:#191F2C;
+    border-top:1px solid #000000;
+    border-bottom:1px solid #000000;
+}
+
+
+
+QHeaderView#StockHHeader::section{
+	background: #111620;
+	border-left:1px solid #191E29;
+	border-bottom:1px solid #191E29;
+	border-top:none;
+	border-right:none;
+	color: #B9CAE5;
+	outline: none;
+	padding:0px;
+}
+
+QPushButton#plusRowBtn{
+	background:transparent;
+	border:none;
+}
+
+QLabel#emptyTextLabel{
+	color: #586178;
+	background: transparent;
+}
+
+QTableView#VixTalbeView{
+    background:#181A20;
+    selection-background-color:#195EA3;
+    margin:0px;
+}
+
+QTableView#VixTalbeView::item{
+	border-right:1px solid #191E29;
+}
+
+QHeaderView#VixHHeader{
+	background: #25262A;
+}
+QHeaderView#VixHHeader::section{
+	background: #181A20;
+	border-left:1px solid #191E29;
+	border-bottom:1px solid #191E29;
+	border-top:none;
+	border-right:none;
+	color: #B7B8BC;
+	outline: none;
+	padding:0px;
+}
+
+QTableView#CommodityDetailTableView, QTableView#CommodityInfoTableView{
+	background-color: #0D0E16;
+	border-bottom: 0px solid #E5E6EB;
+	border: none;
+}
+
+QTableView#CommodityDetailTableView QHeaderView#HorHeader::section{
+	background-color: #0D0E16;
+	color: #B9CAE5;
+	border: none;
+}
+
+QDialog#commodityRightView{
+	border-left: 1px solid #526890;
+}
+
+QMenu#objectcombox_contextMenu::item{
+	border: none;
+}
+QMenu#objectcombox_contextMenu::item:selected{
+	background-color: #b8d8fc;
+}
+
+QPushButton#rptArrowBtn{
+	border: 0px solid;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+QPushButton#rptArrowBtn[showmode="right"] {
+    background-image: url(:/Res/Skin/Res/right.svg);
+}
+QPushButton#rptArrowBtn[showmode="right"]:hover {
+    background-image: url(:/Res/Skin/Res/right_hover.svg);
+}
+QPushButton#rptArrowBtn[showmode="left"] {
+    background-image: url(:/Res/Skin/Res/left.svg);
+}
+QPushButton#rptArrowBtn[showmode="left"]:hover {
+    background-image: url(:/Res/Skin/Res/left_hover.svg);
+}
+
+QFrame#titleDivider{
+    background: #1E4D7B;
+	margin: 0;
+}
+
+QLineEdit#SelfSearchDlg_LineEdit{
+	background-color:#141A25;
+    border:1px solid #2568AB;
+    color:#FFFFFF;
+}
+
+QWidget#customtitleBar{
+	background-color:#1B222E;
+    border-bottom: 1px solid #2568AB;
+}
+QLabel#titleText{
+	color:#B9CAE5;
+	border:none;
+}
+
+QWidget#EmptyOverlay,QWidget#EmptyContent{
+	background:transparent;
+}
+
+QPushButton#EmptyAddBtn{
+	border:none;
+	background:transparent;
+    icon:url(:/Res/Skin/Res/border_add.svg);
+}
+QPushButton#EmptyAddBtn:hover{
+    icon:url(:/Res/Skin/Res/border_add_blue.svg);
+}
+
+
+QDialog#SymbolSelector{
+	background-color: #0F131C;
+    border:1px solid #2568AB;
+    border-radius:2px;
+}
+QLabel#SymbolSelector_titleLabel{
+	color:#B9CAE5;
+}
+QLabel#SymbolSelector_searchLabel{
+    background:transparent;
+	color: #B9CAE5;
+}
+QLineEdit#SymbolSelector_searchBox{
+	background-color: #14151C;
+	color: #B9CAE5;
+	border: 1px solid #2568AB;
+}
+
+QLineEdit#SymbolSelector_searchBox:focus{
+	background-color: #14151C;
+	color: #B9CAE5;
+	border: 1px solid #2568AB;
+}
+
+QWidget#SymbolSelector_separator{
+	background-color: #2568AB;
+}
+
+QTreeWidget#SymbolSelector_leftTree{
+    border: 1px solid #212837; 
+    background-color:#121722;
+}
+QTreeWidget#SymbolSelector_leftTree::item{
+    background-color: #161B27; 
+    border: 1px solid #273143; 
+    color: #B9CAE5; 
+}
+QTreeWidget#SymbolSelector_leftTree::item:selected{
+    background-color: #113657; 
+    border:1px solid #259DFF;
+    color: #FFFFFF; 
+}
+
+QTreeWidget#SymbolSelector_leftTree::item:hover{
+    color: #FFFFFF; 
+}
+
+QTreeWidget#SymbolSelector_leftTree::item:selected:focus{
+    border:1px solid #259DFF;
+}
+
+QListWidget#SymbolSelector_rightList{
+    border: 1px solid #212837; 
+    background-color:#121722;
+}
+QListWidget#SymbolSelector_rightList::item{
+    background-color: #161B27; 
+    border: 1px solid #273143; 
+    color: #B9CAE5; 
+}
+QListWidget#SymbolSelector_rightList::item::hover{
+   color: #FFFFFF; 
+}
+QListWidget#SymbolSelector_rightList::item:selected{
+    background-color: #113657; 
+    border:1px solid #259DFF;
+    color: #FFFFFF; 
+}
+QMenu#CQ_TrendView_Menu::item{
+	border: none;
+}
+QMenu#CQ_TrendView_Menu::item:selected{
+	background-color: #b8d8fc;
+}
+QDialog#WebDlg{
+	border: none;
+}
+/*end****将代码中的静态样式属性移到qss当前文件中来******/
+/*end****将代码中的静态样式属性移到qss当前文件中来******/
+/*end****将代码中的静态样式属性移到qss当前文件中来******/
+
+/*右下角水平滚动条和垂直滚动条交汇处的正方形区域*/
+/*和工滚动条的背景色保持一致*/
+QTableView#StockHqTable::corner,
+QTableView#HqTableView_Put::corner,
+QTableView#SelfStockTable::corner,
+QTableView#SearchTable::corner,
+QTableView#ConnectStatDlgTableView::corner,
+QTableView#PutHqTableView::corner,
+QTableView#sheetBlock_tableView::corner,
+QTableView#sheetStatus_tableView::corner,
+QTableView#sheetIndexSet_tableView::corner,
+QTableView#warnSetDlg_tableView::corner,
+QTableView#tblIndex::corner,
+QTableView#SelfStkCfgTable::corner, 
+QTableView#PortfolioHedgingList_TableView::corner,
+QTableView#VixTalbeView::corner,
+QTableView#CommodityDetailTableView::corner,
+QTableView#CommodityInfoTableView::corner
+{
+    background: #0F141D;
+}
+
+QHeaderView#detailHeader::section{
+  background-color: #111219;
+  color: #70819C;
+  border: none;
+}
+
+#AdvTacInputEdit {
+    background-color: #14151C;
+    border: 1px solid #2568AB;
+	border-radius: 2px;
+    color: #FFFFFF;
+}
+#AdvTacInputEdit:focus{
+    border: 1px solid #2568AB;
+}
+
+QDialog#AdvTacSaveDlg #inputEdit {
+    background-color: #14151C;
+    border: 1px solid #2568AB;
+    color: #FFFFFF;
+}
+QDialog#AdvTacSaveDlg #inputEdit:focus{
+    border: 1px solid #2568AB;
+}
+QDialog#AdvTacSaveDlg QLabel#innerCountLabel{
+    color: #545C6A;
+}
+
+QDialog#AdvTacOptSelDlg QLabel#AdvTacOptSelTip {
+    color:#B9CAE5;
+}
+
+/* begin 2090 dark.qss 补齐块：底部指数栏 / 指数设置 / 右键指数菜单 / 弹窗与表格深色样式 */
+#commonCombobox
+{
+	qproperty-alignment: center;
+	background: #161B27;
+    color: #B9CAE5;
+    border: 1px solid #3C4C69;
+	border-radius: 2px;
+    outline: none;
+}
+#commonCombobox:disabled
+{
+	background: #2E3135;
+	color: #949494;
+}
+#commonCombobox::drop-down
+{
+	subcontrol-origin: content;
+    subcontrol-position: center right;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+#commonCombobox QAbstractItemView
+{
+    background: #0F131C;
+	color: #BAC9E5;
+	selection-background-color: #0074D2;
+    selection-color: #FFFFFF;
+	outline: none;
+}
+#commonCombobox QAbstractItemView::item:hover
+{
+	background: #0074D2;
+	color: #FFFFFF;
+}
+#commonCombobox QAbstractItemView::item:selected
+{
+	background: #0074D2;
+	color: #FFFFFF;
+}
+
+QDialog#commonPopDlg
+{
+	border-radius: 2px;
+}
+#commonPopDlgTitle
+{
+	border-bottom: 1px solid #2568AB;
+}
+#DrawToolManagetitleBar
+{
+    background-color: #1E2634;
+	border-bottom: none;
+}
+QTableView#DrawToolManageTableView
+{
+	border-bottom: 1px solid #2568AB;
+	gridline-color: #2F434C;
+}
+QTableView#DrawToolManageTableView::section
+{
+    border-bottom: 1px solid #2F434C;
+}
+QTableView#DrawToolManageTableView QHeaderView::section
+{
+    border-right: 1px solid #2F434C;
+    border-bottom: 1px solid #20232C;
+}
+#titleBar
+{
+    background-color: #1E2634;
+    border-bottom: 1px solid #2568AB;
+    border-right: 1px solid #2568AB;
+}
+#aboutDlg_frame_2
+{
+    background-color: #171B25;
+}
+#primaryDlg
+{
+    background-color: #171B25;
+}
+#moreTitleBtn
+{
+    color: #B9CAE5;
+    text-align: center;
+    text-transform: none;
+	background: transparent;
+	border: none;
+}
+#moreTitleBtn:hover
+{
+	color: #43A9FF;
+}
+#moreTitleBtn:checked
+{
+    color: #43A9FF;
+}
+#moreTitleBtn:menu-indicator
+{
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+	subcontrol-position: right center;
+}
+
+#commonComboboxEx
+{
+    qproperty-alignment: center;
+    background: #161B27;
+    color: #B9CAE5;
+    border: 1px solid #3C4C69;
+    outline: none;
+}
+QComboBox#sheetStatus_comboBox
+{
+    qproperty-alignment: center;
+    background: #161B27;
+    color: #B9CAE5;
+    border: 1px solid #3C4C69;
+    outline: none;
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+#commonComboboxEx::down-arrow,
+QComboBox#sheetStatus_comboBox::down-arrow
+{
+    subcontrol-origin: content;
+    subcontrol-position: center right;
+    border: none;
+    outline: none;
+    background: transparent;
+    image: url(:/Res/Skin/Res/down-arrow.svg);
+}
+#commonComboboxEx::down-arrow:hover,
+QComboBox#sheetStatus_comboBox::down-arrow:hover
+{
+    subcontrol-origin: content;
+    subcontrol-position: center right;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+#commonComboboxEx::drop-down,
+QComboBox#sheetStatus_comboBox::drop-down
+{
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    border: none;
+    background: transparent;
+}
+#commonComboboxEx::drop-down:pressed,
+QComboBox#sheetStatus_comboBox::drop-down:pressed
+{
+    border: none;
+    background: transparent;
+}
+#commonComboboxEx QAbstractItemView,
+QComboBox#sheetStatus_comboBox QAbstractItemView
+{
+    color: #B9CAE5;
+    background-color: #0F131C;
+    border: 1px solid #2568AB;
+    border-radius: 2px;
+    selection-background-color: #195EA3;
+    selection-color: #FFFFFF;
+    outline: none;
+    padding: 2px;
+}
+QComboBox#sheetStatus_comboBox QAbstractItemView
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+#commonComboboxEx QAbstractItemView::item,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item
+{
+    alignment: center;
+    border-radius: 2px;
+}
+QComboBox#sheetStatus_comboBox QAbstractItemView::item
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+#commonComboboxEx QAbstractItemView::item:hover,
+#commonComboboxEx QAbstractItemView::item:selected,
+#commonComboboxEx QAbstractItemView::item:selected:active,
+#commonComboboxEx QAbstractItemView::item:selected:!active,
+#commonComboboxEx QAbstractItemView::item:selected:focus,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:hover,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:selected,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:selected:active,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:selected:!active,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:selected:focus
+{
+	background: #195EA3;
+	color: #FFFFFF;
+	border-radius: 2px;
+}
+
+QMenu#StatusIndexMenu,
+QMenu#StatusIndexEntryMenu
+{
+	margin: 0px;
+	padding: 0px;
+	border: 1px solid #2568AB;
+	background: #0F141D;
+}
+QWidget#StatusIndexMenuWidget
+{
+	background: #0F141D;
+}
+QWidget#StatusIndexEntryMenuWidget
+{
+	background: #0F141D;
+}
+QPushButton#StatusIndexMenuOptionButton,
+QPushButton#StatusIndexOtherButton
+{
+	color: #C8D2E0;
+	background: transparent;
+	border: none;
+	text-align: left;
+}
+QPushButton#StatusIndexMenuOptionButton:hover,
+QPushButton#StatusIndexOtherButton:hover
+{
+	color: #FFFFFF;
+	background: #195EA3;
+}
+QWidget#StatusIndexMenuDivider
+{
+	background: #2568AB;
+}
+
+QDialog#StatusBarIndexSetDialog
+{
+	background: #0F141D;
+	color: #C8D2E0;
+	border: 1px solid #2568AB;
+	border-top-left-radius: 1px;
+	border-top-right-radius: 1px;
+}
+QWidget#CSheetStatusBarIndexSet
+{
+	background: #0F141D;
+	color: #C8D2E0;
+}
+QWidget#StatusIndexTitleBar
+{
+	background: #1B222E;
+	border: none;
+}
+QFrame#StatusIndexTitleBottomLine
+{
+	background: #2568AB;
+	border: none;
+}
+QLabel#StatusIndexTitleLabel
+{
+	color: #C8D2E0;
+}
+QLabel#StatusIndexMaxCountTip
+{
+	color: #FFFFFF;
+	background: #FF3D3D;
+	background-color: #FF3D3D;
+	border: 1px solid #FF3D3D;
+}
+QPushButton#StatusIndexTitleCloseBtn
+{
+	border: 0px solid;
+	background: transparent;
+	background-position: center;
+	background-repeat: no-repeat;
+	image: url(:/Res/Skin/Res/closeBtn.svg);
+}
+QPushButton#StatusIndexTitleCloseBtn:hover
+{
+	background: transparent;
+	border-radius: 2px;
+	image: url(:/Res/Skin/Res/closeBtn_hover.svg);
+}
+QWidget#CSheetStatusBarIndexSet QLabel
+{
+	color: #C8D2E0;
+	background: transparent;
+}
+QWidget#CSheetStatusBarIndexSet QLineEdit,
+QWidget#CSheetStatusBarIndexSet QComboBox
+{
+	color: #C8D2E0;
+	background: #111927;
+	border: 1px solid #253043;
+	selection-color: #FFFFFF;
+	selection-background-color: #1976C9;
+}
+QWidget#CSheetStatusBarIndexSet QLineEdit#sheetStatus_lineEdit
+{
+	background: #111927;
+	border: 1px solid #3C4C69;
+	border-radius: 2px;
+}
+QWidget#CSheetStatusBarIndexSet QLabel#sheetStatus_label_2,
+QWidget#CSheetStatusBarIndexSet QLabel#sheetStatus_label_3,
+QWidget#CSheetStatusBarIndexSet QLineEdit#sheetStatus_lineEdit
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+}
+QWidget#CSheetStatusBarIndexSet QLabel#sheetStatus_label,
+QWidget#CSheetStatusBarIndexSet QLabel#sheetStatus_label_4
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+}
+QFrame#StatusIndexBottomSeparatorLine
+{
+	background: rgba(37, 104, 171, 128);
+	border: none;
+}
+QComboBox#sheetStatus_comboBox QLineEdit
+{
+	color: #B9CAE5;
+	background: #161B27;
+	border: none;
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QWidget#CSheetStatusBarIndexSet QLineEdit#sheetStatusComboLineEdit
+{
+	color: #B9CAE5;
+	background: #161B27;
+	border: none;
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QAbstractItemView#sheetStatusComboPopupView,
+QAbstractItemView#sheetStatusComboPopupView::item
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QAbstractItemView#sheetStatusComboPopupView::item
+{
+    height: 28px;
+}
+#sheetBlock_tableView,#sheetStatus_tableView,#sheetStatus_tableView_1,#sheetStatus_tableView_2,#sheetStatus_tableView_3,#sheetStatus_tableView_4,#sheetIndexSet_tableView,#warnSetDlg_tableView
+{
+	border: 1px solid #253043;
+	background: #191F2C;
+	selection-background-color: #303E57;
+	selection-color: #FFFFFF;
+}
+QWidget#CSheetStatusBarIndexSet QTableView#sheetStatus_tableView_1,
+QWidget#CSheetStatusBarIndexSet QTableView#sheetStatus_tableView_2,
+QWidget#CSheetStatusBarIndexSet QTableView#sheetStatus_tableView_3,
+QWidget#CSheetStatusBarIndexSet QTableView#sheetStatus_tableView_4
+{
+	background: #191F2C;
+	border: 1px solid #253043;
+	border-radius: 2px;
+	selection-background-color: #303E57;
+	selection-color: #FFFFFF;
+	outline: none;
+}
+QTableView#sheetStatus_tableView
+{
+	background-color: #191F2C;
+	border: 1px solid #253043;
+	border-radius: 2px;
+	outline: none;
+}
+QTableView#sheetStatus_tableView::item,
+QTableView#sheetStatus_tableView_1::item,
+QTableView#sheetStatus_tableView_2::item,
+QTableView#sheetStatus_tableView_3::item,
+QTableView#sheetStatus_tableView_4::item
+{
+	color: #FFCC8E;
+	background: transparent;
+	border: none;
+	outline: none;
+}
+QTableView#sheetStatus_tableView::item:hover,
+QTableView#sheetStatus_tableView_1::item:hover,
+QTableView#sheetStatus_tableView_2::item:hover,
+QTableView#sheetStatus_tableView_3::item:hover,
+QTableView#sheetStatus_tableView_4::item:hover
+{
+	color: #FFFFFF;
+	background: #195EA3;
+	border-radius: 2px;
+}
+QTableView#sheetStatus_tableView::item:selected,
+QTableView#sheetStatus_tableView::item:selected:active,
+QTableView#sheetStatus_tableView::item:selected:!active,
+QTableView#sheetStatus_tableView::item:selected:focus,
+QTableView#sheetStatus_tableView_1::item:selected,
+QTableView#sheetStatus_tableView_1::item:selected:active,
+QTableView#sheetStatus_tableView_1::item:selected:!active,
+QTableView#sheetStatus_tableView_1::item:selected:focus,
+QTableView#sheetStatus_tableView_2::item:selected,
+QTableView#sheetStatus_tableView_2::item:selected:active,
+QTableView#sheetStatus_tableView_2::item:selected:!active,
+QTableView#sheetStatus_tableView_2::item:selected:focus,
+QTableView#sheetStatus_tableView_3::item:selected,
+QTableView#sheetStatus_tableView_3::item:selected:active,
+QTableView#sheetStatus_tableView_3::item:selected:!active,
+QTableView#sheetStatus_tableView_3::item:selected:focus,
+QTableView#sheetStatus_tableView_4::item:selected,
+QTableView#sheetStatus_tableView_4::item:selected:active,
+QTableView#sheetStatus_tableView_4::item:selected:!active,
+QTableView#sheetStatus_tableView_4::item:selected:focus
+{
+	color: #FFFFFF;
+	background: #303E57;
+	border-radius: 2px;
+	outline: none;
+}
+QTableView#sheetStatus_tableView::item:selected:hover,
+QTableView#sheetStatus_tableView_1::item:selected:hover,
+QTableView#sheetStatus_tableView_2::item:selected:hover,
+QTableView#sheetStatus_tableView_3::item:selected:hover,
+QTableView#sheetStatus_tableView_4::item:selected:hover
+{
+	color: #FFFFFF;
+	background: #303E57;
+	border-radius: 2px;
+	outline: none;
+}
+QPushButton#sheetStatusOperationButton,
+QPushButton#sheetStatusOperationButton:hover,
+QPushButton#sheetStatusOperationButton:pressed
+{
+	border: none;
+	background: transparent;
+	padding: 0px;
+	margin: 0px;
+}
+QPushButton#sheetStatus_pushButton_1,
+QPushButton#sheetStatus_pushButton_2,
+QPushButton#sheetStatus_pushButton_3,
+QPushButton#sheetStatus_pushButton_4
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	letter-spacing: normal;
+	color: #C8D2E0;
+	border: 1px solid #3C4C69;
+    background-color: #121B2A;
+}
+QPushButton#sheetStatus_pushButton_1:hover,
+QPushButton#sheetStatus_pushButton_2:hover,
+QPushButton#sheetStatus_pushButton_3:hover,
+QPushButton#sheetStatus_pushButton_4:hover
+{
+    color: #FFFFFF;
+    background-color: #1D5D91;
+}
+QPushButton#sheetStatus_pushButton_1[property="direction"][property-value="0"],
+QPushButton#sheetStatus_pushButton_1[direction="0"],
+QPushButton#sheetStatus_pushButton_2[direction="0"],
+QPushButton#sheetStatus_pushButton_3[direction="0"],
+QPushButton#sheetStatus_pushButton_4[direction="0"]
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	color: #C8D2E0;
+	background-color: #121B2A;
+    background-image: none;
+}
+QPushButton#sheetStatus_pushButton_1[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_2[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_3[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_4[direction="0"]:hover
+{
+    color: #FFFFFF;
+    background-color: #1D5D91;
+}
+QPushButton#sheetStatus_pushButton_1[direction="1"],
+QPushButton#sheetStatus_pushButton_2[direction="1"],
+QPushButton#sheetStatus_pushButton_3[direction="1"],
+QPushButton#sheetStatus_pushButton_4[direction="1"]
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	color: #7F8FA4;
+	background-color: #121B2A;
+	border: 1px solid #253043;
+}
+QPushButton#sheetStatus_pushButton_1[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_2[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_3[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_4[direction="1"]:hover
+{
+    color: #FFFFFF;
+    background-color: #FC5454;
+    background-image: url(:/Res/Skin/Res/icon_leftArrow_hover.png);
+}
+QPushButton#sheetStatus_pushButton_3:disabled,
+QPushButton#sheetStatus_pushButton_4:disabled
+{
+    color: #566173;
+    background-color: #121B2A;
+}
+QPushButton#StatusIndexRestoreBtn,
+QPushButton#StatusIndexCancelBtn,
+QPushButton#StatusIndexApplyBtn
+{
+	color: #C8D2E0;
+	background: #161B27;
+	border: 1px solid #3C4C69;
+	border-radius: 2px;
+}
+QPushButton#StatusIndexRestoreBtn:hover,
+QPushButton#StatusIndexCancelBtn:hover,
+QPushButton#StatusIndexApplyBtn:hover,
+QPushButton#StatusIndexRestoreBtn:pressed,
+QPushButton#StatusIndexCancelBtn:pressed,
+QPushButton#StatusIndexApplyBtn:pressed
+{
+	color: #FFFFFF;
+	background: #113657;
+	border: 1px solid #259DFF;
+}
+
+QDialog#customNameDialog
+{
+	background-color: transparent;
+}
+QDialog#customNameDialog #borderFrame
+{
+    background-color: #0F131C;
+    border: 1px solid #2568AB;
+}
+QDialog#customNameDialog #titleBar
+{
+    background-color: #1B222E;
+    border: none;
+    border-bottom: 1px solid #2568AB;
+}
+QDialog#customNameDialog #titleLabel
+{
+    color: #B9CAE5;
+    background: #1B222E;
+}
+QDialog#customNameDialog #nameLabel
+{
+    color: #B9CAE5;
+}
+QDialog#customNameDialog #inputEdit
+{
+    background-color: #14151C;
+    border: 1px solid #2568AB;
+    color: #FFFFFF;
+}
+#inputEdit::placeholder
+{
+    color: #545C6A;
+}
+QDialog#customNameDialog #inputEdit:focus
+{
+    border: 1px solid #2568AB;
+}
+QDialog#customNameDialog QLabel#innerCountLabel
+{
+    color: #B9CAE5;
+}
+QDialog#AdvTacSaveDlg
+{
+    background: #0F131C;
+}
+QDialog#AdvTacSaveDlg #inputEdit
+{
+    background-color: #14151C;
+    border: 1px solid #2568AB;
+    color: #FFFFFF;
+}
+QDialog#AdvTacSaveDlg #inputEdit:focus
+{
+    border: 1px solid #2568AB;
+}
+QDialog#AdvTacSaveDlg QLabel#innerCountLabel
+{
+    color: #545C6A;
+}
+/* end 2090 dark.qss 补齐块 */

@@ -1,0 +1,2640 @@
+﻿/**begin**通用类型***********************************/
+
+QPushButton#primaryButtonEx
+{
+    padding:6px 20px; 
+    border-radius:2px;
+}
+QPushButton#primaryButtonEx:hover
+{
+}
+QPushButton#primaryButtonEx:disabled
+{
+}
+
+/*begin*通用下拉框（高度、宽度等代码中另行按需设置）*/
+QComboBox#commonComboboxEx
+{
+	border-radius: 2px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 14px;
+}
+QComboBox#sheetStatus_comboBox
+{
+	border-radius: 2px 2px 2px 2px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QComboBox#sheetStatus_comboBox QLineEdit
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+#commonComboboxEx::down-arrow,
+QComboBox#sheetStatus_comboBox::down-arrow
+{
+    width: 12px;
+    height: 12px;
+	margin-right: 5px; 
+}
+#commonComboboxEx::down-arrow:hover,
+QComboBox#sheetStatus_comboBox::down-arrow:hover
+{
+    width: 12px;
+    height: 12px;
+}
+/* 添加下拉按钮区域样式，确保整个区域无边框 */
+#commonComboboxEx::drop-down,
+QComboBox#sheetStatus_comboBox::drop-down
+{
+    width: 25px;
+}
+#commonComboboxEx QAbstractItemView,
+QComboBox#sheetStatus_comboBox QAbstractItemView
+{
+	border: 1px solid #2568AB;
+    padding-left: 2px;
+    padding-right: 2px;
+	border-radius: 2px;
+}
+#commonComboboxEx QAbstractItemView::item {
+    font-size: 14px; 
+   
+}
+QComboBox#sheetStatus_comboBox QAbstractItemView,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QComboBox#sheetStatus_comboBox QAbstractItemView::item
+{
+    height: 28px;
+}
+#commonComboboxEx QAbstractItemView::item:selected,
+#commonComboboxEx QAbstractItemView::item:selected:active,
+#commonComboboxEx QAbstractItemView::item:selected:!active,
+#commonComboboxEx QAbstractItemView::item:selected:focus,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:hover,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:selected,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:selected:active,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:selected:!active,
+QComboBox#sheetStatus_comboBox QAbstractItemView::item:selected:focus
+{
+	border-radius: 2px;
+}
+
+QMenu#StatusIndexMenu,
+QWidget#StatusIndexMenuWidget
+{
+	min-width: 120px;
+	max-width: 120px;
+	min-height: 315px;
+	max-height: 315px;
+}
+QMenu#StatusIndexEntryMenu,
+QWidget#StatusIndexEntryMenuWidget
+{
+	min-width: 138px;
+	max-width: 138px;
+	min-height: 34px;
+	max-height: 34px;
+}
+QPushButton#StatusIndexMenuOptionButton,
+QPushButton#StatusIndexOtherButton
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	min-width: 114px;
+	max-width: 114px;
+	min-height: 28px;
+	max-height: 28px;
+	padding: 0px;
+	padding-left: 7px;
+}
+QPushButton#StatusIndexMenuOptionButton
+{
+	qproperty-iconSize: 14px 14px;
+}
+QWidget#StatusIndexMenuDivider
+{
+	min-height: 1px;
+	max-height: 1px;
+}
+/*end*通用下拉框*/
+	
+
+/* 设置数字调节框*/
+#commonSpinBox
+{
+	font-size: 16px;
+    border-radius: 2px 2px 2px 2px;
+}
+
+#vSeparatorLine
+{
+    max-width: 1px;
+    min-width: 1px;
+}
+#hSeparatorLine
+{
+    max-height: 1px;
+    min-height: 1px;
+}
+
+/*begin*通用"弹窗对话框"（高度、宽度等代码中另行按需设置）*/
+QDialog#commonPopDlg_rounded /*圆角对话框*/
+{
+    border-radius: 2px;
+}
+QDialog#commonPopDlg_rounded #borderFrame
+{
+    border-radius: 2px;
+}
+
+#commonPopDlg_TitleLabel
+{
+	font-size: 18px;
+}
+QFrame#commonPopDlg_vSeparatorLine
+{
+    max-width: 1px;
+    min-width: 1px;
+}
+QFrame#commonPopDlg_hSeparatorLine
+{
+    max-height: 1px;
+    min-height: 1px;
+}
+/*end*通用"弹窗对话框"（高度、宽度等代码中另行按需设置）*/
+
+/**end**通用类型************************************/
+
+/**start*******balloon框************************/
+#balloon,#balloonToolWindow
+{
+	border-radius: 3px;
+}
+#balloonItem
+{
+    border-left: 1px solid #2568AB; 
+    background-color: transparent; /*使内容项背景透明，避免遮挡标题栏下边框*/   
+}
+#balloonTitileWgt
+{
+    border-bottom: 1px solid #2568AB;
+}
+/**end*******balloon框************************/
+
+/**begin*******网络状态框************************/
+#connectStatDlg {
+    width : 500px;
+    height : 500px;
+}
+#ConnectStatDlgTableView
+{
+    border-left: 1px solid #526890;
+    border-top: 1px solid #526890;
+    border-right: 1px solid #526890;
+    border-bottom: 1px solid #526890;
+}
+#ConnectStatDlgTableView QHeaderView::section {
+    padding-left: 10px;
+}
+#ConnectStatDlgCloseBtn
+{
+	border-radius: 2px 2px 2px 2px;
+	font-size: 14px;
+	line-height: 16px;
+}
+#ConnectStatDlgCloseBtn:hover
+{
+	border-radius: 2px 2px 2px 2px;
+}
+/**end*******网络状态框************************/
+
+/**begin*******智能键盘************************/
+#SMartKBDialog
+{
+    width : 348px;
+    height : 410px;
+}
+#SMartKBDialog #titleBar_border_ex
+{
+    height : 32px;
+    border:1px solid #2568AB;
+    border-bottom: 1px solid #2568AB;
+}
+#SMartKBDialog #contentWgt
+{
+}
+#SMartKBDialog #edtHotItem
+{
+    width: 100%;
+    height: 28px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 16px;
+    font-weight: 400;
+}
+/**end*******智能键盘************************/
+
+/**begin**报表类型的表格***********************************/
+QTableView#StockHqTable{
+	font-size: 16px;
+}
+QTableView#StockHqTable::item{
+    padding:0px;
+    margin:0px;
+}
+
+/**end**报表类型的表格************************************/
+
+
+/**begin**自选股界面****************************************/
+QHeaderView#SelfRptHeader{
+	qproperty-defaultAlignment: AlignCenter;
+}
+QHeaderView#SelfRptHeader::section{
+    font-size: 14px;
+    font-weight: 400;  
+    margin: 0;             
+    border: none;
+    height:26px;
+    color:#70819C;
+}
+QLabel#Label_name{
+	font-size:16px;
+	font-weight:400;
+}
+QLabel#EmptyTipLbl{
+	font-size:14px;
+	font-weight:400;
+}
+/**end**自选股界面***************************************/
+
+
+/**begin**T型报价界面************************************/
+QDialog#QLReportTDialog
+{
+	font-size: 16px;
+}
+QTableView#HqTableView_Call::item, QTableView#HqTableView_Put::item{
+    padding: 2px;
+    margin: 0px;
+}
+/**end**T型报价界面*********************************/
+
+
+/*画线对话框*/
+
+#DrawToolManagerBtnContainer,#DrawButtonBottomArea
+{
+	border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+}
+#DrawEdit_OK,#DrawEdit_CANCEL,#DrawInputTextBtn_Ok,#DrawInputTextBtn_Cancel,#DrawToolManageDel,#DrawToolManageDelAll,#DrawToolManageEdit,#DrawToolManageClose
+{
+    border-radius: 2px;
+}
+#DrawInputTextEdit
+{
+	border: 1px solid #2F434C;
+}
+DrawToolManageTitleBar
+{
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+}
+
+/*名为DrawToolManageTableView对象的表格下的所有表头（包括水平和垂直）的每一个 section。*/
+QTableView#DrawToolManageTableView QHeaderView::section 
+{
+    padding-left: 3px; 
+}
+
+#DrawToolBtn_1:hover,#DrawToolBtn_2:hover,#DrawToolBtn_3:hover,#DrawToolBtn_4:hover,#DrawToolBtn_5:hover,#DrawToolBtn_6:hover,#DrawToolBtn_7:hover,#DrawToolBtn_8:hover,
+#DrawToolBtn_9:hover,#DrawToolBtn_10:hover,#DrawToolBtn_11:hover,#DrawToolBtn_12:hover,#DrawToolBtn_13:hover,#DrawToolBtn_14:hover,#DrawToolBtn_15:hover,#DrawToolBtn_16:hover,
+#DrawToolBtn_17:hover,#DrawToolBtn_18:hover,#DrawToolBtn_19:hover,#DrawToolBtn_20:hover,#DrawToolBtn_21:hover,#DrawToolBtn_22:hover,#DrawToolBtn_23:hover,#DrawToolBtn_24:hover,
+#DrawToolBtn_25:hover,#DrawToolBtn_26:hover,#DrawToolBtn_27:hover
+{
+	border: 1px solid #2F434C;
+}
+
+#CPopupWebDlg 
+{
+    border-radius: 2px;
+}
+#webmaxBtn {
+    background-size: 16px 16px;
+}
+#webminBtn {
+    background-size: 16px 16px;
+}
+#webrestoreBtn {
+    background-size: 16px 16px;
+}
+
+/* 消息中心 */
+#cautionDlg
+{
+	font-size: 16px;
+	font-weight: normal;
+	line-height: 16.38px;
+	letter-spacing: 0px;
+    border-radius: 2px;
+}
+#cautionDlgFrameTop
+{
+    min-height:30px;
+    max-height:30px;
+    border-radius: 2px;
+}
+#cautionDlgLabel
+{
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+#cautionRightDlg
+{
+    width:  645px;
+    height: 520px;
+    border-radius: 2px;
+}
+
+#cautionDlgTreeWidget
+{
+    min-width:80px;
+    max-width:80px;
+
+    font-size: 16px;
+    font-weight: 400;
+	font-weight: normal;
+	line-height: 100%;
+	letter-spacing: 0px;
+    boder:none;
+
+    border-radius: 2px;
+}
+#cautionDlgTreeWidget::item
+{
+    min-height: 30px;
+
+    font-size: 16px;
+    font-weight: 400;
+	font-weight: normal;
+	line-height: 100%;
+	letter-spacing: 0px;
+
+    margin-top: 10px;
+    margin-left: 15px;
+}
+
+/* 消息中心的期权 */
+#cautionOptionDlgTabBar{
+    width:630px;
+}
+
+#cautionOptionDlgTabBar::tab
+{
+    min-height:28px;
+    max-height:28px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+}
+/* 当前选中的 tab */
+#cautionOptionDlgTabBar::tab:selected
+{
+}
+#cautionOptionDlgTextEdit{
+    width:630px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    letter-spacing: 0%;
+	border:none;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+#cautionOptionDlgWebEngineView{
+    width: 630px;
+}
+/* 消息中心 */
+
+#QLLeftToolBar, #treeWidget{
+    border-radius: 0px 0px 0px 0px;
+    font-size: 14px;
+    font-weight: Regular;
+}
+#QLLeftToolBar::item{
+    height:30px;
+}
+#applyBtn,#renameBtn,#deleteBtn
+{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 40px;
+    font-style: normal;
+    border-radius: 2px 2px 2px 2px;
+    height: 30px;
+    width: 70px;
+}
+#srvTestListView
+{
+    font-size: 12px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0px;
+}
+
+#MenuDlg_TitleLabel
+{
+    font-size: 18px;
+	font-weight: 400;
+}
+
+#MenuDlg_BoxLabel
+{
+    font-size: 16px;
+	font-weight: Bold;
+}
+
+#MenuDlg_EditLabel
+{
+    font-size: 16px;
+	font-weight: 400;
+}
+
+#MenuDlg_Edit
+{
+    font-size: 16px;
+	font-weight: 400;
+}
+
+QListView#MenuSetListView_Left,
+QListView#MenuSetListView_Right,
+QListView#MenuSetListView_WtLeft,
+QListView#MenuSetListView_WtRight
+{
+    border-radius: 2px;
+    margin-left: 5px; 
+	font-size: 16px;
+	font-weight: 400;
+}
+QListView#MenuSetListView_Left::item,
+QListView#MenuSetListView_Right::item,
+QListView#MenuSetListView_WtLeft::item,
+QListView#MenuSetListView_WtRight::item
+{
+    border-radius: 2px;
+    margin: 2px;
+    font-size: 16px;
+	font-weight: 400;
+}
+
+#srvTestListView QHeaderView
+{
+    font-size: 12px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0px;
+}
+#LoginComBox
+{
+    font-size: 14px;
+    height:24px;
+    width:230px;
+}
+#LoginComBox::down-arrow
+{
+    width: 12px; /*下拉箭头的宽*/
+    height: 12px; /*下拉箭头的高*/
+    padding: 2px 3px 2px 3px;
+}
+/*qcombobox 右侧按钮区域*/
+#LoginComBox::drop-down
+{
+    width: 16px;
+    border-left-width: 0px;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    padding: 0px 0px 0px 0px;
+}
+#LoginComBox::down-arrow:on
+{
+    width: 12px;
+    height: 12px;
+    padding: 2px 3px 2px 3px;
+}
+#LoginSafeComBox
+{
+    font-size: 14px;
+    height:24px;
+    width:80px;
+}
+#LoginVerLabel
+{
+        font-size: 12px;
+        font-weight: normal;
+        line-height: normal;
+        letter-spacing: 0px;
+}
+#LoginQLTitle
+{
+        font-weight: 500;
+        line-height: normal;
+        letter-spacing: 0px;
+        font-size: 24px;
+}
+#LoginClickLabel
+{
+        font-size: 14px;
+        font-weight: normal;
+        line-height: normal;
+        letter-spacing: 0px;
+}
+#LoginEditPass
+{
+    font-size: 14px;
+    height:24px;
+    width:230px;
+    border-radius: 0px;
+}
+#LoginEditAcc
+{
+    font-size: 14px;
+    height:24px;
+    width:260px;
+}
+#LoginEditCheckCode
+{
+    font-size: 14px;
+    height:24px;
+    width:95px;
+}
+#LoginCheckBox
+{
+    font-size: 14px;
+    height:24px;
+}
+#LoginComboxAccWt
+{
+    font-size: 14px;
+    height:24px;
+    width:71px;
+    border-bottom: 2px solid #747474;
+}
+#LoginComboxAccWt QAbstractItemView
+{
+    border-radius: 2px 2px 2px 2px;
+    border: 0.5px solid #ACACAC;
+}  
+#LoginComboxAccPar QAbstractItemView
+{
+    border-radius: 2px 2px 2px 2px;
+    border: 0.5px solid #ACACAC;
+}
+#LoginComBox QAbstractItemView
+{
+    border-radius: 2px 2px 2px 2px;
+    border: 0.5px solid #ACACAC;
+}
+#LoginComboxAccPar
+{
+    font-size: 14px;
+    height:24px;
+    width:71px;
+    border-bottom: 2px solid #747474;
+}
+#LoginComboxAccWt::down-arrow
+{
+    width: 12px;
+    height: 12px;
+    padding: 2px 3px 2px 3px;
+}
+/*qcombobox 右侧按钮区域*/
+#LoginComboxAccWt::drop-down
+{
+    width: 16px;
+    border-left-width: 0px;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    padding: 0px 0px 0px 0px;
+}
+#LoginComboxAccWt::down-arrow:on
+{
+    width: 12px;
+    height: 12px;
+    padding: 2px 3px 2px 3px;
+}
+#LoginComboxAccPar::down-arrow
+{
+    width: 12px;
+    height: 12px;
+    padding: 2px 3px 2px 3px;
+}
+/*qcombobox 右侧按钮区域*/
+#LoginComboxAccPar::drop-down
+{
+    width: 16px;
+    border-left-width: 0px;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    padding: 0px 0px 0px 0px;
+}
+#LoginComboxAccPar::down-arrow:on
+{
+    width: 12px;
+    height: 12px;
+    padding: 2px 3px 2px 3px;
+}
+#LoginLabel
+{
+        font-size: 14px;
+        font-weight: normal;
+        line-height: normal;
+        letter-spacing: 0px;
+}
+#HqAndWtBtn
+{
+    font-size: 18px;
+}
+#HqAndWtBtn:hover
+{
+    font-weight: bold;
+}
+#HqAndWtBtn:checked
+{
+    font-weight: bold;
+    text-decoration: underline;
+}
+#HqWtBtn
+{
+}
+#okBtn
+{
+border-radius: 2px 2px 2px 2px;
+}
+#cancelBtn
+{
+border-radius: 2px 2px 2px 2px;
+}
+#OptionHQBtn{
+    width: 10px;
+    height: 70px;
+}
+#mutilScreenBtn {
+	width: 20px;
+	height: 20px;
+}
+#settingsBtn {
+	width: 20px;
+	height: 20px;
+}
+#verionBtn {
+	width: 20px;
+	height: 20px;
+}
+#accountBtn
+{
+	width: 20px;
+	height: 20px;
+}
+#warningBtn {
+	width: 20px;
+	height: 20px;
+}
+
+/*标题栏*/
+#titleBar_border
+{
+	border-radius: 2px 2px 0px 0px;
+}
+#titleBar_btm_border
+{
+	border-bottom: 1px solid #1E4D7B;
+}
+/*弹窗标题*/
+#titleName
+{
+    padding-left: 4px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* 进度条容器 */
+#commonProgressBar {
+    height: 10px;
+}
+/* 进度条填充部分 */
+#commonProgressBar::chunk {
+}
+#bkfxProgressBar {
+    height: 14px;
+}
+/* 右侧文本标签的样式 */
+#bkfxProgressText {
+    font-size:16px;
+}
+#closeBtnHQ,#smartKBCloseBtn,#OptStatisticsSetCloseBtn,#cautionDlgCloseBtn
+{
+    margin:0px;
+    padding:0px;
+}
+#HeaderMenu {
+	padding: 4px 0;
+}
+#HeaderMenu::item {
+    font-size: 16px;
+    font-weight: 400;
+	padding: 4px 14px;
+    border-radius:2px;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+#msgCenterBtn {
+    background-size: 16px 16px;
+}
+
+
+#hanburgBtn {
+    background-size: 16px 16px;
+}
+#minBtn {
+    background-size: 16px 16px;
+}
+#hqmaxBtn {
+    background-size: 16px 16px;
+}
+#restoreBtn {
+    background-size: 16px 16px;
+}
+#pageTab
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#pageTab_no_border
+{
+    border-radius: 0px 0px 0px 0px;
+}
+#pageTab_top_btm_border
+{
+    border-radius: 0px 0px 0px 0px;
+}
+#TabBtnPf
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    font-style: normal;
+	padding: 5px 5px 5px 5px;
+}
+#commodityMix
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#webDlg
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#TabBtn
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    font-style: normal;
+	padding: 5px 10px 5px 10px;
+}
+#TabBtnOfOne
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    font-style: normal;
+	padding: 5px 10px 5px 10px;
+}
+#TabLabel
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    font-style: normal;
+	padding: 5px 10px 5px 10px;
+	margin-top: 1px;
+	margin-bottom: 1px;
+}
+#NewsBtn
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    font-style: normal;
+	padding: 5px 10px 5px 10px;
+}
+#TabBtnEx
+{
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 14px;
+	font-style: normal;
+	
+	padding-left: 9px;
+    padding-right: 9px;
+}
+#TabBtnEx:checked
+{
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 14px;
+	font-style: normal;
+}
+#TabBtnEx:hover
+{
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 14px;
+	font-style: normal;
+}
+#aboutDlg
+{
+	font-size: 16px;
+	font-weight: normal;
+	letter-spacing: 0px;
+    border-radius: 2px;
+}
+#aboutDlg_frame
+{
+    border-radius: 2px;
+}
+#aboutDlg_frame_2
+{
+    border-radius: 0 0 2px 2px;
+}
+#aboutOkBtn
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    font-style: normal;
+}
+
+#aboutTitle
+{
+    font-weight: 400;
+    font-size: 18px;
+    font-style: normal;
+    text-transform: none;
+}
+
+#aboutTitle1
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    font-style: normal;
+	padding: 4px 8px;
+}
+
+#dialogTitle
+{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    font-style: normal;
+}
+#qsTitleLabel
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 40px;
+    font-style: normal;
+	padding: 4px 8px;
+}
+#copyRightLabel,#versionLabel
+{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 40px;
+    font-style: normal;
+	padding: 4px 8px;
+}
+#TopTitleFdBtn
+{
+    width: 20px;
+    height: 20px;
+}
+#TopTitleFdBtn:hover
+{
+    width: 20px;
+    height: 20px;
+}
+#TopTitleSxBtn
+{
+    width: 20px;
+    height: 20px;
+}
+#TopTitleSxBtn:hover
+{
+    width: 20px;
+    height: 20px;
+}
+QPushButton#TopTitleSwitchBtn
+{
+    width: 14px;
+    height: 14px;
+}
+#TopTitleSwitchBtnRight
+{
+    width: 14px;
+    height: 14px;
+}
+#TopTitleRightBtn
+{
+    font-weight: 400;
+    font-size: 12px;
+}
+#TopTitleBtn
+{
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    font-style: normal;
+	padding-left: 6px;
+    padding-right: 6px;
+    Padding-top: 2px;
+    padding-bottom: 2px;
+}
+#TopTitleBtn:checked
+{
+}
+#TopTitleBtn:hover
+{
+}
+#TopTitleBtn:checked:hover
+{
+}
+#TopTitleBtn:disabled
+{
+}
+#rptBtn_first
+{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    font-style: normal;
+	border-top-left-radius: 2px;
+	border-bottom-left-radius: 2px;
+	padding-left: 9px;
+    padding-right: 9px;
+    Padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+#rptBtn_first:checked
+{
+    border-radius: 2px;
+}
+
+#rptBtn_first:hover
+{
+	border-radius: 2px;
+}
+
+#rptBtn_first:checked:hover
+{
+	 border-radius: 2px;
+}
+#rptBtn_end
+{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    font-style: normal;
+	border-top-right-radius: 2px;
+	border-bottom-right-radius: 2px;
+	padding-left: 9px;
+    padding-right: 9px;
+    Padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+#rptBtn_end:checked
+{
+	 border-radius: 2px;
+}
+
+#rptBtn_end:hover
+{
+	border-radius: 2px;
+}
+
+#rptBtn_end:checked:hover
+{
+	 border-radius: 2px;
+}
+#rptBtn
+{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    font-style: normal;
+	border-radius: 0px;
+	padding-left: 9px;
+    padding-right: 9px;
+    Padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+#rptBtn:checked
+{
+	border-radius: 2px;
+}
+
+#rptBtn:hover
+{
+    border-radius: 2px;    
+}
+
+#rptBtn:checked:hover
+{
+	 border-radius: 2px;
+}
+
+#monthBtn
+{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    font-style: Medium;
+	border-radius: 2px;
+	padding-left: 9px;
+    padding-right: 9px;
+    Padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+#rptFontBtn
+{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+	padding-left: 2px;
+    font-style: normal;
+    padding-right: 2px;
+}
+#vixMonLabel
+{
+	font-weight: 400;
+	font-size: 16px;
+	font-style: normal;
+}
+#vixMonLabel2
+{
+	font-weight: 400;
+	font-size: 16px;
+	font-style: normal;
+}
+/**begin*******标题栏区域************************/
+/*标题栏区域背景色*/
+#header
+{
+	border-radius: 0px 0px 0px 0px;
+}
+/*标题栏区域：顶层菜单区域的按键*/
+#firstTitleBtn
+{
+    font-weight: normal;
+    font-size: 16px;
+	line-height: 100%;
+	padding: 0px; /*不要小看它，不加的话，（Release版本）pressed时文本会下坠*/
+}
+/*Bold 在某些电脑上会有白影，先去掉。*/
+/*#firstTitleBtn:checked*/
+/*{*/
+/*    font-weight: Bold;*/
+/*}*/
+
+/*标题栏区域：二级菜单区域的按键*/
+#secondTitleBtn
+{
+    font-weight: 400;
+    font-size: 16px;
+	line-height: 100%;
+    font-style: Regular;
+	padding: 0px; /*不要小看它，不加的话，（Release版本）pressed时文本会下坠*/
+}
+/*标题栏区域：三级菜单区域的按键*/
+#thirdTitleBtn
+{
+	height: 24px;
+    font-weight: 400;
+    font-size: 14px;
+	line-height: 100%;
+    font-style: Regular;
+	border-radius: 2px;
+	padding: 0px; /*不要小看它，不加的话，（Release版本）pressed时文本会下坠*/
+}
+#moreTitleBtn
+{
+    font-weight: 400;
+    font-size: 14px;
+	line-height: 100%;
+    font-style: Regular;
+	padding: 0px; /*不要小看它，不加的话，（Release版本）pressed时文本会下坠*/
+}
+
+/**end*******标题栏区域************************/
+#rptMenu
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#commodityTitle
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#CQLStatusBar
+{
+	font-size: 12px;
+}
+#CQLIndexBar
+{
+	font-size: 12px;
+}
+#exchComboBoxList
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#exchComboBoxList::item
+{
+	font-size: 14px;
+	line-height: 16px;
+	font-style: normal;
+}
+#exchComboBoxList::item:selected
+{
+	font-size: 14px;
+	line-height: 16px;
+	font-style: normal;
+}
+#exchComboBoxList::item:hover
+{
+	font-size: 14px;
+	line-height: 16px;
+	font-style: normal;
+}
+
+#profitBtn
+{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    font-style: normal;
+	border-radius: 2px;
+	padding-left: 9px;
+    padding-right: 9px;
+    Padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+#profitBtn:checked
+{
+    border-radius: 2px;
+}
+
+#profitBtn:hover
+{
+	border-radius: 2px;
+}
+
+#profitBtn:checked:hover
+{
+	 border-radius: 2px;
+}
+
+#vixStatisticsPanel
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#profitChartView,#profitChartList,#statisticsGraph,#statisticsList,#statisticsGraphPanel,#portfolioHedgingView,#portfolioHedgingList,#portfolioHedgingCondition,#portfolioHedgingGraph,#portfolioHedgingTradeWnd
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#commonDivider_v
+{
+	border: 1px solid #526890;
+}
+#commonDivider_h
+{
+	border: 1px solid #526890;
+}
+#pageTabDivider_h
+{
+	border: 2px solid #000000;
+}
+#blackDivider
+{
+	border: 1px solid #000000;
+}
+#vixStatisticsPanel_ViewUp
+{
+	border-radius: 0px 0px 0px 0px;
+}
+#objectComboxLine
+{
+	font-size: 14px;
+	Padding-left: 5px;
+	Padding-right: 0px;
+    Padding-top: 2px;
+    padding-bottom: 2px;
+	border-radius:2px;
+}
+#defaultDateEditHQ
+{
+    font-size: 14px;
+    line-height: 24px;
+}
+#leftYearBtn {
+    background-size: 12px 12px;
+}
+#leftMonthBtn {
+    background-size: 12px 12px;
+}
+#rightYearBtn {
+    background-size: 12px 12px;
+}
+#rightMonthBtn {
+    background-size: 12px 12px;
+}
+#calendarBtn {
+    width:24px;
+    height:24px;
+    background-size: 16px 16px;
+    margin-left: 0px;
+}
+#calendarCtrlHQ
+{
+	border-radius: 2px 2px 2px 2px;
+}
+#calendarCombinationDlgHQ
+{
+    min-width:280px;
+    min-height:260px;
+    border-radius: 2px 2px 4px 2px;
+}
+#calendarWidget
+{
+	border: 1px solid #1E4D7B;
+}
+/*对象名为calendarWidget的内部所有 QTableView 的 所有 QHeaderView（包括水平表头 :horizontal 和垂直表头 :vertical）的每一个 section。*/
+#calendarWidget QTableView QHeaderView::section {
+	font-size: 14px;
+	line-height: 22px;
+}
+#calendarWidget QHeaderView::section {
+	font-size: 14px;
+	line-height: 22px;
+}
+#calendarDateEdit
+{
+    font-size: 14px;
+    line-height: 22px;
+}
+#commonBtnHQ
+{
+	border-radius: 2px 2px 2px 2px;
+	font-size: 16px;
+    margin:0px;
+}
+#commonBtnHQ:hover
+{
+	border-radius: 2px 2px 2px 2px;
+}
+#commonBtnOKHQ
+{
+	border-radius: 2px 2px 2px 2px;
+	font-size: 16px;
+	line-height: 16px;
+}
+#commonBtnCancelHQ
+{
+	border-radius: 2px 2px 2px 2px;
+	font-size: 16px;
+	line-height: 16px;
+}
+#commonCheckBox
+{
+    font-size: 16px;
+}
+#commonCheckBox::indicator
+{
+    width:14px;
+    height:14px;
+}
+/*按钮的文字大小和颜色*/
+#commonRBtn
+{
+    font-size: 16px;
+}
+#commonRBtn::indicator
+{
+    width: 14px;
+    height: 14px;
+}
+#commonlbl
+{
+	font-size: 16px;
+}
+#commonlbl_white
+{
+	font-size: 16px;
+}
+	
+#commonComboboxEx
+{
+	border-radius: 2px 2px 2px 2px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 14px; 
+}
+#commonComboboxEx::down-arrow
+{
+    width: 12px;
+    height: 12px;
+	margin-right: 5px; 
+}
+#commonComboboxEx::down-arrow:hover
+{
+    width: 12px;
+    height: 12px;
+}
+/* 添加下拉按钮区域样式，确保整个区域无边框 */
+#commonComboboxEx::drop-down 
+{
+    width: 25px;
+}
+#commonComboboxEx QAbstractItemView 
+{
+	border: 1px solid #2568AB;
+    padding-left: 2px;
+    padding-right: 2px;
+	border-radius: 2px;
+}
+#commonComboboxEx QAbstractItemView::item {
+    font-size: 14px; 
+}
+
+#commonComboboxEx QAbstractItemView::item:hover
+{
+	border-radius: 2px;
+}
+#commonComboboxEx QAbstractItemView::item:selected 
+{
+	border-radius: 2px;
+}
+
+#calendartopWidget
+{
+	border-bottom:1px solid #2568AB;
+}
+
+#commodityMmp,#commodityInfo,#commodityDetail,#commodityOptPrice,
+#commodityOptIndex,#commodityFina,#commoditySmallPrice,#commoditySmallTrend
+{
+	font-size: 16px;
+	font-weight: normal;
+	letter-spacing: 0px;
+	
+    background: #0D0E16;
+	border:0px solid #526890;
+	
+}
+#staticTitle
+{
+	font-size: 14px;
+	font-weight: normal;
+	letter-spacing: 0px;
+	
+    background: #0D0E16;
+	border-bottom: 0px solid #292F39; 
+}
+#staticTitleWithBorder
+{
+	font-size: 14px;
+	font-weight: normal;
+	letter-spacing: 0px;
+	
+    background: #111219;
+	border-top: 1px solid #292F39; 
+	border-bottom: 1px solid #292F39; 
+}
+#commodityIndexDetail
+{
+	font-size: 16px;
+	font-weight: normal;
+	letter-spacing: 0px;
+	
+    background: #111219;
+	border-bottom:0px solid #E5E6EB;
+	border:0px solid #E5E6EB;
+
+}
+#multiScreen
+{
+	background: #323337;
+}
+#multiScreen_titleLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+}
+#planLineEidt
+{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 22px;
+	background-color: #434448;
+	border:none;
+}
+QTreeWidget#planTreeWidget {
+    border: none;
+}
+/* 设置 QTreeWidget 的表头样式 */
+QTreeWidget#planTreeWidget QHeaderView::section {
+    border: none;
+}
+/* 设置 QTreeWidget 的项样式 */
+QTreeWidget#planTreeWidge::item {
+    border: none;
+	font-size: 50px;
+}
+QTreeWidget#pPlanTreeWidget::item:selected {
+    font-weight: bold;
+}
+QCheckBox#AutoEnableCheckBox::indicator
+{
+    width: 16px;
+    height: 16px;
+}
+QCheckBox#AutoEnableCheckBox
+{
+    font-size: 18px;
+}
+#optStatisticsSetDlg
+{
+	font-size: 14px;
+	font-weight: normal;
+	letter-spacing: 0px;
+	
+	border-radius: 2px;
+	opacity: 1;
+	
+	border: 1px solid #1E4D7B;
+}
+#moreInfoBtn {
+    background-size: 16px 16px;
+}
+#rightViewLabel
+{
+	font-size: 14px;
+	font-weight: normal;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+#stockInfoTitle
+{
+	font-size: 18px;
+	font-weight: bold;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+
+#stockInfoTitle2
+{
+	font-size: 16px;
+	font-weight: normal;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+
+#biddingLabel
+{
+	font-size: 16px;
+	font-weight: normal;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+#rightViewNow
+{
+	font-size: 18px;
+	font-weight: bold;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+#rightViewDelta
+{
+	font-size: 16px;
+	font-weight: normal;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+#addUserSelect
+{
+	width: 44px;
+	height: 20px;
+
+	font-size: 14px;
+	font-weight: normal;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+#optPriceMode
+{
+    font-size: 14px;
+    line-height: 16px;
+}
+
+#OptStatisticsSetTitle
+{
+    font-size: 14px;
+}
+#OptStatisticsSetGroup
+{
+    font-size: 16px;
+    border: 0px solid #1A1F28;
+	margin-top: 15px;
+	margin-left: 15px; 
+	padding-top: 20px;
+}
+#statisticsSetRadioBtn
+{
+    font-size: 14px;
+}
+
+#orderPanel
+{
+	border-radius: 2px;
+}
+/* 设置分组框*/
+#quoteComboBox
+{
+	font-size: 12px;
+    border-radius: 2px 2px 2px 2px;
+}
+/* 设置分组框->下拉框*/
+#quoteComboBox QAbstractItemView
+{
+    padding: 5px;
+}
+/* 设置分组框->下拉框->选中状态*/
+#quoteComboBox QAbstractItemView::item:selected
+{
+    padding: 5px;
+}
+/* 设置分组框->下拉框->选中状态*/
+#quoteComboBox QAbstractItemView::item:hover
+{
+    padding: 5px;
+}
+
+#buyOpenBtn
+{
+    font-size: 12px;
+	border-radius: 2px;
+}
+#sellOpenBtn
+{
+    font-size: 12px;
+	border-radius: 2px;
+}
+#buyCloseBtn
+{
+    font-size: 12px;
+	border-radius: 2px;
+}
+#sellCloseBtn
+{
+    font-size: 12px;
+	border-radius: 2px;
+}
+#MmpTableView
+{
+	border: 0px solid;
+}
+/***************自选股相关*****************/
+QTableView#SelfStockTable {
+        font-size: 16px;
+		border:none;
+}
+QTableView#SelfStockTable::item{
+        border:none;
+        margin:0px;
+}
+QTableView#SearchTable {
+    border:none;
+    outline:0;
+}
+QTableView#SearchTable::item {
+    font-size:16px;
+    border:none;
+}
+
+QMenu#SelfStkMenu, QMenu#ReportTViewMenu, QMenu#moreMenu
+{
+    font-size:16px;
+}
+QMenu#SelfStkMenu::separator, QMenu#ReportTViewMenu::separator, QMenu#moreMenu::separator
+{
+    height: 1px;
+    margin: 0px;
+}
+
+#QLMsgBoxDlg,#QBasePopDlg
+{
+	border-radius: 2px 2px 2px 2px;
+}
+QDialog#QLMsgBoxDlg QLabel#mainText
+{
+	font-size: 16px;
+}
+QDialog#QLMsgBoxDlg QLabel#subText
+{
+	font-size: 14px;
+}
+
+/*begin**************超级策略相关***************/
+
+#AdvancedStrategyPanel
+{
+	min-width: 196px;
+    max-width: 196px;
+}
+
+/* 单个 tab 的默认状态 */
+#AdvancedTabWidget QTabBar::tab
+{
+	min-width: 97px;
+    max-width: 97px;
+	height: 28px;
+	line-height: 100%;
+	font-size: 16px;
+	padding: 0px; /*不要小看它，不加的话，pressed时文本会下坠*/
+}
+
+QScrollArea#AdvancedStrategy_ScrollArea, QScrollArea#ReportTDialog_ScrollArea
+{
+	border:none;
+}
+/*系统策略子按键*/
+QPushButton#AdvancedStrategyButton
+{
+	height: 24px;
+	font-size: 16px;
+	line-height: 100%;
+	padding: 0px; /*不要小看它，不加的话，（Release版本）pressed时文本会下坠*/
+}
+/*系统策略组标签*/
+#AdvancedStrategyCategoryLabel
+{
+	min-height: 32px;
+	max-height: 32px;
+	font-size: 16px;
+}
+#OptReportTDialog
+{
+}
+#OptAdvancedReportTDialog
+{
+}
+#TViewTopMonthCombox
+{
+	min-width: 172px;
+	max-width: 172px;
+	min-height: 28px;
+	max-height: 28px;
+	padding-left: 5px;
+	padding-right: 5px;
+	font-size: 16px; 
+}
+#TViewTopMonthCombox QAbstractItemView
+{
+	padding-left: 2px;
+    padding-right: 2px;
+}
+#TViewTopMonthCombox QAbstractItemView::item
+{
+    font-size: 16px; 
+}
+
+#TViewLHeader,#TViewRHeader,#TViewMHeader
+{
+    font-size:14px;
+}
+
+#TViewLHeader::section,#TViewRHeader::section
+{
+	height: 21px;
+    padding:0px 2px 0px 2px;
+    margin:0px;
+	line-height: 100%;
+}
+#AdvancedTViewLHeader::section,#AdvancedTViewRHeader::section
+{
+	height: 30px;
+    padding:0px 4px 0px 4px;
+    margin:0px;
+	line-height: 100%;
+}
+#TViewMHeader::section
+{
+	height: 21px;
+    padding:0px 2px 0px 2px;
+    margin:0px;
+	line-height: 100%;
+}
+#AdvancedTViewMHeader::section
+{
+	height: 30px;
+    padding:0px;
+    margin:0px;
+	line-height: 100%;
+}
+
+/*end**************超级策略相关***************/
+#TestDlgFont
+{
+    font-size: 16px;
+    line-height: normal;
+    letter-spacing: 0px;
+}
+#titleWidget
+{
+}
+#primaryDlg
+{
+    border: 1px solid #1E4D7B;
+    border-radius: 2px;
+}
+#BtnOk
+{
+	border-radius: 2px 2px 2px 2px;
+	border: 1px;
+}
+#BtnCancel
+{
+    border-radius: 2px 2px 2px 2px;
+	border: 1px;
+}
+#AdvSavTacLabel1
+{
+	font-size: 16px;
+}
+#AdvSavTacLabel2
+{
+	font-size: 14px;
+}
+
+#TradelblFont
+{
+	font-size: 16px;
+}
+#TradeLblTitle
+{
+	font-size: 18px;
+}
+#TradelblTip
+{
+	font-size: 16px;
+	border-bottom:1px solid #FF0000;
+}
+#TradeDialog
+{
+}
+
+/**begin********T型报价中间列先档位价combobox下拉列表的本体样式****************/
+QComboBox#TReportCombobox{
+    padding-left: 5px;
+    padding-right: 19px;
+    font-size: 14px;
+}
+QComboBox#TReportCombobox::drop-down{
+    width: 0;
+}
+QComboBox#TReportCombobox::down-arrow {
+    width: 0;
+    height: 0;
+}
+/**end********T型报价中间列先档位价combobox下拉列表的本体样式****************/
+/**begin********T型报价中间列先档位价combobox下拉列表的下拉视图****************/
+QListView#TReportPopupView {
+    border-radius: 2px;
+    font-size: 14px;
+}
+QListView#TReportPopupView::item {
+    padding: 8px 8px;
+    margin:2px;
+    border: none;
+}
+QListView#TReportPopupView::item:selected,
+QListView#TReportPopupView::item:hover,
+QListView#TReportPopupView::item:focus {
+    border-radius: 2px;
+    margin: 1px; 
+}
+/**end********T型报价中间列先档位价combobox下拉列表的下拉视图****************/
+
+QPushButton#primaryButton {
+    border-radius:2px;
+    font-size:16px;
+}
+QTableView#AdvancedOpenList {
+	font-size: 16px;
+	border:1px solid #191E29;
+}
+QTableView#AdvancedOpenList::item{
+	font-size: 16px;
+	border:1px solid #191E29;
+}
+QLabel#dupLabel {
+    font-size:14px;
+}
+QLabel#strageRedTipLbl
+{
+    font-size:14px;
+}
+#btnStopOrder
+{
+   font-size: 14px;
+}
+#btnStopOrder
+{
+   font-size: 14px;
+}
+#contentText
+{
+   font-size: 14px;
+}
+#lblTitle
+{
+   font-size: 14px;
+}
+#orderTip
+{
+   font-size: 14px;
+}
+#SquareProgressBar {
+    height: 10px;
+    font-size: 12px;
+}
+QToolTip {
+    max-height:20px;
+    font-size: 12px;
+    border-radius: 2px;
+}
+#ProfitParamDlg QLabel{
+	font-size: 18px;
+	line-height: 100%;
+	letter-spacing: 0%;
+}
+#ProfitParamDlgTitle{
+	font-size: 18px;
+	line-height: 100%;
+	letter-spacing: 0%;
+}
+#ParameterBtn{
+    border-radius: 2px;
+    padding-left: 1px; 
+}
+
+QPushButton#InputApplyButton
+{
+    border-right: 1px solid #2568AB;
+    border-top: 1px solid #2568AB;
+    border-bottom: 1px solid #2568AB;
+}
+
+/****************** 默认tabBar *******************/
+#CQLTabBar{
+    height:30px;
+}
+#CQLTabBarSubBar{
+    height:24px;
+    border: none;
+    border-bottom: none;
+}
+#CQLTabBarSubBar::tab {
+    height:24px;
+    line-height:24px;
+    margin-right:1px;
+    font-size: 14px;
+}
+
+#CQLTabBarSubBar::tab:first {
+    margin-left: 6px;
+}
+/****************** 默认tabBar *******************/
+/*begin****将代码中的静态样式属性移到qss当前文件中来******/
+/*begin****将代码中的静态样式属性移到qss当前文件中来******/
+/*begin****将代码中的静态样式属性移到qss当前文件中来******/
+#CQlPageTabObjEx
+{
+	border-top: 1px solid red;
+    border-right: 1px solid red;
+    border-bottom: 1px solid red;
+}
+QDialog#StatusBarIndexSetDialog
+{
+	min-width: 648px;
+	max-width: 648px;
+	min-height: 598px;
+	max-height: 598px;
+}
+QWidget#StatusIndexTitleBar
+{
+	min-width: 646px;
+	max-width: 646px;
+	min-height: 34px;
+	max-height: 34px;
+}
+QFrame#StatusIndexTitleBottomLine,
+QFrame#StatusIndexBottomSeparatorLine
+{
+	min-width: 646px;
+	max-width: 646px;
+	min-height: 1px;
+	max-height: 1px;
+}
+QLabel#StatusIndexTitleLabel
+{
+	font-family: "Microsoft YaHei";
+	font-size: 18px;
+}
+QLabel#StatusIndexMaxCountTip
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	font-weight: 400;
+	min-width: 207px;
+	max-width: 207px;
+	min-height: 28px;
+	max-height: 28px;
+	border-radius: 2px;
+	padding: 0px;
+}
+QPushButton#StatusIndexTitleCloseBtn
+{
+	min-width: 32px;
+	max-width: 32px;
+	min-height: 32px;
+	max-height: 32px;
+	background-size: 32px 32px;
+}
+QWidget#CSheetStatusBarIndexSet QLabel,
+QWidget#CSheetStatusBarIndexSet QLineEdit,
+QWidget#CSheetStatusBarIndexSet QComboBox,
+QWidget#CSheetStatusBarIndexSet QPushButton
+{
+	font-family: "Microsoft YaHei";
+	font-size: 12px;
+}
+QWidget#CSheetStatusBarIndexSet QComboBox
+{
+	min-height: 22px;
+	max-height: 22px;
+}
+QComboBox#sheetStatus_comboBox
+{
+	min-width: 244px;
+	max-width: 244px;
+	min-height: 28px;
+	max-height: 28px;
+}
+QWidget#CSheetStatusBarIndexSet QComboBox#sheetStatus_comboBox,
+QWidget#CSheetStatusBarIndexSet QLineEdit#sheetStatusComboLineEdit,
+QAbstractItemView#sheetStatusComboPopupView,
+QAbstractItemView#sheetStatusComboPopupView::item
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QAbstractItemView#sheetStatusComboPopupView::item
+{
+    height: 28px;
+}
+QWidget#CSheetStatusBarIndexSet QLineEdit#sheetStatus_lineEdit
+{
+	min-width: 64px;
+	max-width: 64px;
+	min-height: 18px;
+	max-height: 18px;
+	border-radius: 2px;
+}
+QWidget#CSheetStatusBarIndexSet QLabel#sheetStatus_label_2,
+QWidget#CSheetStatusBarIndexSet QLabel#sheetStatus_label_3,
+QWidget#CSheetStatusBarIndexSet QLineEdit#sheetStatus_lineEdit
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+}
+QWidget#CSheetStatusBarIndexSet QLabel#sheetStatus_label,
+QWidget#CSheetStatusBarIndexSet QLabel#sheetStatus_label_4
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+}
+#sheetBlock_tableView,#sheetStatus_tableView,#sheetStatus_tableView_1,#sheetStatus_tableView_2,#sheetStatus_tableView_3,#sheetStatus_tableView_4,#sheetIndexSet_tableView,#warnSetDlg_tableView
+{
+	border: 1px solid #253043;
+}
+QTableView#sheetStatus_tableView
+{
+	min-width: 244px;
+	max-width: 244px;
+	min-height: 380px;
+	max-height: 380px;
+	border-radius: 2px;
+}
+QTableView#sheetStatus_tableView_1,
+QTableView#sheetStatus_tableView_2,
+QTableView#sheetStatus_tableView_3,
+QTableView#sheetStatus_tableView_4
+{
+	min-width: 244px;
+	max-width: 244px;
+	min-height: 92px;
+	max-height: 92px;
+	border-radius: 2px;
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QTableView#sheetStatus_tableView
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QTableView#sheetStatus_tableView::item
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QTableView#sheetStatus_tableView_1::item,
+QTableView#sheetStatus_tableView_2::item,
+QTableView#sheetStatus_tableView_3::item,
+QTableView#sheetStatus_tableView_4::item
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+}
+QPushButton#sheetStatusOperationButton
+{
+	min-width: 14px;
+	max-width: 14px;
+	min-height: 14px;
+	max-height: 14px;
+}
+/* 基础样式：所有相关按钮共用 */
+QPushButton#sheetStatus_pushButton_1,
+QPushButton#sheetStatus_pushButton_2,
+QPushButton#sheetStatus_pushButton_3,
+QPushButton#sheetStatus_pushButton_4 {
+    min-width: 80px;
+	max-width: 80px;
+	min-height: 28px;
+	max-height: 28px;
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: normal;
+    border-radius: 2px;
+}
+/* 悬停状态*/
+QPushButton#sheetStatus_pushButton_1:hover,
+QPushButton#sheetStatus_pushButton_2:hover,
+QPushButton#sheetStatus_pushButton_3:hover,
+QPushButton#sheetStatus_pushButton_4:hover {
+}
+/* --- 状态 1: direction = 0 (正常/未选中) --- */
+QPushButton#sheetStatus_pushButton_1[property="direction"][property-value="0"], 
+QPushButton#sheetStatus_pushButton_1[direction="0"],
+QPushButton#sheetStatus_pushButton_2[direction="0"],
+QPushButton#sheetStatus_pushButton_3[direction="0"],
+QPushButton#sheetStatus_pushButton_4[direction="0"] {
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: normal;
+}
+/* 正常状态的 Hover (绿色背景) */
+QPushButton#sheetStatus_pushButton_1[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_2[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_3[direction="0"]:hover,
+QPushButton#sheetStatus_pushButton_4[direction="0"]:hover {
+}
+/* --- 状态 2: direction = 1 (选中/删除模式) --- */
+QPushButton#sheetStatus_pushButton_1[direction="1"],
+QPushButton#sheetStatus_pushButton_2[direction="1"],
+QPushButton#sheetStatus_pushButton_3[direction="1"],
+QPushButton#sheetStatus_pushButton_4[direction="1"] {
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 500;
+	border: none;
+}
+/* 删除模式的 Hover (红色背景 + 变色图标) */
+QPushButton#sheetStatus_pushButton_1[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_2[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_3[direction="1"]:hover,
+QPushButton#sheetStatus_pushButton_4[direction="1"]:hover {
+}
+/* 禁用状态 (针对第3、4个按钮可能存在的禁用情况) */
+QPushButton#sheetStatus_pushButton_3:disabled,
+QPushButton#sheetStatus_pushButton_4:disabled {
+}
+QPushButton#StatusIndexRestoreBtn,
+QPushButton#StatusIndexCancelBtn,
+QPushButton#StatusIndexApplyBtn
+{
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	min-width: 80px;
+	max-width: 80px;
+	min-height: 28px;
+	max-height: 28px;
+	border-radius: 2px;
+}
+QLineEdit#edtSetValue1,#edtSetValue2,#edtSetValue3,#edtSetValue4
+edtSetValue5,#edtSetValue6,#edtSetValue7,#edtSetValue8{
+	border: 1px solid gray;
+}
+QTableView#tblIndex
+{
+	border: 1px solid #D7D7DA;
+}
+
+QPlainTextEdit#edtDescript{
+	border: 1px solid #D7D7DA;
+}
+QPushButton#LoginCloseBtn:pressed,
+QPushButton#LoginLoginBtn:pressed{
+	border: none;
+}
+QPushButton#CLoginMixDlg_SetBtn{
+	border: none;
+}
+QMenu#KMenu {
+    border: 1px solid #DCDCDC;
+    border-radius: 4px;
+    padding: 5px;
+}
+/* 菜单项基础样式 */
+QMenu#KMenu::item {
+    padding: 5px 20px;
+    min-height: 20px;
+}
+/* 菜单项：鼠标悬停/选中状态 */
+QMenu#KMenu::item:selected {
+}
+/* 菜单项：禁用状态 */
+QMenu#KMenu::item:disabled {
+}
+QLabel#MessageBoxTitleCenter {
+    font-size: 14px;
+    min-height: 16px;
+}
+QLabel#MessageBoxTitleLeft {
+    min-height: 30px;
+    font-size: 14px;
+    line-height: 16px;
+}
+QFrame#TitleLine{
+	margin:0;
+}
+QTabWidget#TabWidget {
+}
+QTabWidget#TabWidget QTabBar::tab {
+    font-size: 14px;
+    padding: 10px;
+}
+QTabWidget#TabWidget QTabBar::tab:selected {
+}
+/* 鼠标悬停状态 (Hover) - 仅在未选中时生效，因为:selected 优先级更高 */
+QTabWidget#TabWidget QTabBar::tab:hover:!selected {
+}
+QTreeView#srvTreeView {
+    border: 1px solid #D8D8D8;
+    letter-spacing: 0px;
+}
+QTreeView#srvTreeView QHeaderView::section {
+    font-size: 14px;
+    border: 1px solid #D8D8D8;
+}
+QTreeView#srvTreeView::item {
+    font-size: 12px;
+    border: 1px solid #D8D8D8;
+}
+/* 有子节点的项 (一级目录/父节点) */
+QTreeView#srvTreeView::item:has-children {
+    font-size: 12px;
+    border: 1px solid #D8D8D8; 
+}
+QLabel#NoticeLabel{
+	font-size: 14px;
+}
+QPushButton#BtnStartTest, QPushButton#BtnUseCheck{
+	font-size: 12px;
+    padding: 6px 10px;  
+}
+QPushButton#CloseWorkCloseButton{
+	padding: 0px;
+}
+QWidget#TitleBarWidget{
+	font-size: 16px;
+	line-height: normal;
+}
+QWidget#CenterWidget{
+	font-size: 14px;
+	line-height: 26px;
+}
+QDialog[clientType="1"] QFrame {
+    border: none;
+    border-radius: 0px;
+}
+QDialog#SpecFunUrlDlg{
+	border: none;
+}
+ColumnMenuWidget QFrame[isDivider="true"] {
+    max-width: 1px;
+    min-width: 1px;
+}
+QPushButton#hqmaxBtn {
+    border: 0px solid transparent;
+}
+QMainWindow#MainFrame{
+	border: none;
+}
+QMenu#AccountMenu::item{
+	padding: 2px 10px 2px 10px;
+	border: none;
+}
+QFrame#dotLine{
+	border: 1px dashed #4694E7;
+}
+
+QFrame#RptMenu_vSeparator{
+	border-left: 0px solid #3C4C69;
+	border-top: 0px solid #3C4C69;
+	border-right: 0px solid #3C4C69;
+	border-bottom: 0px solid #3C4C69;
+}
+QFrame#PageTab_spacer[btntype="0"]{
+}
+QFrame#PageTab_spacer[btntype="1"]{
+}
+QFrame#PageTab_spacer[btntype="2"],QFrame#TopEventView_spacer[btntype="2"]{
+}
+QFrame#PageTab_spacer[btntype="3"]{
+}
+QFrame#PageTab_spacer[btntype="4"]{
+}
+QLabel#spinWaveLab{
+}
+
+QHeaderView#TradeTableView_HeaderView::section{
+	font-size: 16px;
+    height: 35px;
+    border: 1px solid #191E29;
+    padding: 0px 2px 0px 2px;
+    margin: 0px;
+}
+BlockListItemWidget#blockItem{
+}
+QLabel#blockItemLabel {
+    font-size: 16px;
+}
+QToolButton#opBtn {
+    padding: 0px;
+    outline: none;
+}
+QTableView#SelfStkCfgTable{
+	font-size:16px;
+	border:none;
+    padding:0px;
+}
+QTableView#SelfStkCfgTable QHeaderView::section{
+	padding:4px;
+    padding-left:12px;
+	border:none;
+	font-size:16px;
+}
+QLabel#emptyTableLabel{
+	font-size:16px;
+}
+BlockManagerDialog#BlockManagerDialog{
+    border: none;
+}
+BlockManagerDialog#BlockManagerDialog #titleBar{
+    border: none;
+}
+BlockManagerDialog#BlockManagerDialog #titleText {
+    font-size: 18px;
+}
+BlockManagerDialog#BlockManagerDialog #paneTitle{
+    font-size: 16px;
+    margin:0px;
+    padding:0px;
+}
+BlockManagerDialog#BlockManagerDialog #topSelfButton{
+    border-radius: 2px;
+    font-size: 16px;
+}
+BlockManagerDialog#BlockManagerDialog #topSelfButton:hover{
+    border-radius: 2px;
+}
+BlockManagerDialog#BlockManagerDialog QListWidget#blockList{
+    border: none;
+    margin:0px;
+}
+
+QDialog#BlockManagerDialog QHeaderView::section{
+    padding: 4px;
+    border: none;
+    font-size: 16px;
+}
+QPushButton#HideBtn{
+	width: 16px;height: 16px;
+	border-top: 1px solid #526890;
+	border-bottom: 1px solid #526890;
+	border-left: none;
+	border-right: none;
+}
+QPushButton#mixHideBtn {
+    width:28px;
+    height:28px;
+    background-size: 16px 16px;
+}
+QLabel#innerCountLabel{
+	font-size:16px;
+	padding:0px;
+}
+QLabel#innerCountLabel[status="normal"]{
+	font-size:16px;
+}
+QLabel#innerCountLabel[status="overlimit"]{
+	font-size:16px;
+}
+
+
+QLabel#CustomNameDialog_nameLabel
+{
+    font-size: 16px;
+    margin:0px;
+    max-height:28px;
+    min-height:28px;
+}
+QLineEdit#CustomNameDialog_inputEdit
+{
+    max-height:28px;
+    min-height:28px;
+    border-radius: 2px;
+    padding: 0px;
+    margin:0px;
+    font-size: 16px;
+}
+
+QLabel#CustomNameDialog_innerCountLabel
+{
+    font-size: 16px;
+}
+QTableView#PortfolioHedgingList_TableView{
+    border: 1px solid #191E29;
+    gridline-color: #191E29; 
+    font-size: 16px;
+}
+QTableView#PortfolioHedgingList_TableView::item{
+    border-bottom: 1px solid #191E29;
+    border-right: 1px solid #191E29;
+    padding: 4px;
+}
+QTableView#PortfolioHedgingList_TableView::item:last{
+    border-right: none;
+	border-bottom: none;
+}
+QTableView#PortfolioHedgingList_TableView::item:row-last {
+    border-bottom: none;
+}
+QTableView#PortfolioHedgingList_TableView::item:column-last {
+    border-right: none;
+}
+QTableView#PortfolioHedgingList_TableView QHeaderView::section {
+    border: 1px solid #191E29;
+    padding: 8px;
+    font-size: 18px;
+}
+QTableView#PortfolioHedgingList_TableView QHeaderView::section:first {
+    border-left: 0px solid #191E29;
+}
+QMenu#TopEventView_menu {
+    border-radius:2px;
+}
+QFrame#CalendarCombinationDlg_Line{
+	margin:0;
+}
+QGroupBox#CalendarCtrlGroupBox{
+	border-radius: 2px 2px 2px 2px;
+}
+QPushButton#messageButton{
+	border: none;
+}
+QPushButton#iconButton{
+}
+
+QPushButton#OkButton,QPushButton#CancelButton
+{
+	border-radius: 2px;
+	font-size: 16px;
+}
+
+QPushButton#confirmButton, QPushButton#cancelButton
+{
+	padding:2px;
+	border-radius: 2px;
+	font-size: 16px;
+}
+
+QPushButton#TopLabel_icon_rightzhankaishouqi_Button
+{
+	margin:5px;
+}
+QLabel#TopLabel_icon_rightzhankaishouqi_LabelLeft{
+	padding:0px;
+	border:0px;
+	margin:0px;
+	padding-left:5px;
+}
+QLabel#TopLabel_icon_rightzhankaishouqi_LabelRight{
+	padding:0px;
+	border:0px;
+	margin:0px;
+}
+QPushButton#RightLabel_LeftButton, QPushButton#RightLabel_RightButton{
+	margin:5px;
+}
+QLabel#RightLabel_LabelLeft{
+	padding:0px;
+	margin:0px;
+	padding-left:7px;
+	padding-right:12px;
+}
+QLabel#RightLabel_LabelRight{
+	padding:0px;
+	margin:0px;
+	padding-left:7px;
+	padding-right:12px;
+}
+QLabel#HqRptTitle{
+	min-width: 400px;
+    max-height: 30px;
+    min-height:30px;
+    font-size:16px;
+    line-height:24px;
+    border-top:1px solid #000000;
+    border-bottom:1px solid #000000;
+    margin-top:1px;
+}
+QHeaderView#StockHHeader::section{
+	min-height: 24px;
+	max-height: 24px;
+	border-left:1px solid #191E29;
+	border-bottom:1px solid #191E29;
+	border-top:none;
+	border-right:none;
+	font-size: 14px;
+	line-height: 16px;
+	padding:0px;
+}
+
+QLabel#emptyTextLabel{
+	font-size: 16px;
+}
+QTableView#VixTalbeView{
+    font-size: 16px;
+    margin:0px;
+}
+QTableView#VixTalbeView::item{
+	border-right:1px solid #191E29;
+}
+QHeaderView#VixHHeader::section{
+	height: 26px;
+	border-left:1px solid #191E29;
+	border-bottom:1px solid #191E29;
+	border-top:none;
+	border-right:none;
+	font-size: 14px;
+	line-height: 16px;
+	padding:0px;
+}
+QTableView#CommodityDetailTableView, QTableView#CommodityInfoTableView{
+	border-bottom: 0px solid #E5E6EB;
+	border: none;
+}
+QTableView#CommodityDetailTableView QHeaderView#HorHeader::section{
+	border: none;
+	font-size: 12px;
+}
+QDialog#commodityRightView{
+	border-left: 1px solid #526890;
+}
+QMenu#objectcombox_contextMenu::item{
+	padding: 2px 10px 2px 10px;
+	border: none;
+}
+QPushButton#rptArrowBtn{
+    background-size: 16px 16px;
+}
+QFrame#titleDivider{
+	height: 1px;
+	margin: 0;
+}
+QLineEdit#SelfSearchDlg_LineEdit{
+    border-radius:2px;
+    padding-left:8px;
+}
+QWidget#customtitleBar{
+    border-bottom: 1px solid #4D5D79;
+}
+QLabel#titleText{
+	font-size:18px;
+	border:none;
+}
+QPushButton#EmptyAddBtn{
+	border:none;
+}
+QDialog#SymbolSelector{
+}
+QLabel#SymbolSelector_titleLabel{
+	font-size: 18px;
+	margin:5px;
+    padding:0px;
+}
+QLabel#SymbolSelector_searchLabel{
+	margin:2px 0px 0px 5px;
+	font-size: 16px;
+}
+QLineEdit#SymbolSelector_searchBox{
+    font-size: 16px;
+	border-radius: 2px;
+    padding-left: 8px;
+	margin:2px 5px 0px 2px;
+}
+QWidget#SymbolSelector_separator{
+	margin:0px;
+    padding:0px;
+}
+
+QTreeWidget#SymbolSelector_leftTree{
+    padding-top:11px;
+    border-radius: 2px; 
+    margin:0px;
+    margin-right:13px;
+    font-size: 16px;
+}
+QTreeWidget#SymbolSelector_leftTree::item{
+    border-radius: 2px;
+    margin:0px 11px 11px 11px;  /*不要随便改，会影响点击判断*/
+    height:28px;
+}
+
+QListWidget#SymbolSelector_rightList{
+    border-radius: 2px; 
+    margin:0px;
+    font-size: 16px;
+    padding-top:11px;
+}
+QListWidget#SymbolSelector_rightList::item{
+    border-radius: 2px;
+    margin:0px 11px 11px 11px;
+    text-align:center;
+    height:28px;
+}
+
+QMenu#CQ_TrendView_Menu::item{
+	padding: 2px 10px 2px 10px;
+	border: none;
+}
+QDialog#WebDlg{
+	border: none;
+}
+/*end****将代码中的静态样式属性移到qss当前文件中来******/
+/*end****将代码中的静态样式属性移到qss当前文件中来******/
+/*end****将代码中的静态样式属性移到qss当前文件中来******/

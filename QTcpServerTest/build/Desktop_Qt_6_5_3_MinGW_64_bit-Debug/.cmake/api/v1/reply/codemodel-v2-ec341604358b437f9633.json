@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d963286904202c185b2a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "QTcpServerTest",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "QTcpServerTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QTcpServerTest-Debug-a7e868ee4fc02ab891eb.json",
+					"name" : "QTcpServerTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "QTcpServerTest_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QTcpServerTest_autogen-Debug-c1d7feb375d4aef14b3c.json",
+					"name" : "QTcpServerTest_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "QTcpServerTest_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QTcpServerTest_autogen_timestamp_deps-Debug-4d9e2adcef691d6ee497.json",
+					"name" : "QTcpServerTest_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/Code/Qt/QTcpServerTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug",
+		"source" : "E:/Code/Qt/QTcpServerTest"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

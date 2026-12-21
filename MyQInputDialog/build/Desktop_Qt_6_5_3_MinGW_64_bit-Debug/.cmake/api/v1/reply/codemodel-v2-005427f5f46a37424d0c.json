@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-ca53b1129ecaa870db71.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "MyQInputDialog",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "MyQInputDialog::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MyQInputDialog-Debug-9323a57283438e8c3b40.json",
+					"name" : "MyQInputDialog",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "MyQInputDialog_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MyQInputDialog_autogen-Debug-d6a2b98661a98a61a6d9.json",
+					"name" : "MyQInputDialog_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "MyQInputDialog_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MyQInputDialog_autogen_timestamp_deps-Debug-641619e2422008c102bb.json",
+					"name" : "MyQInputDialog_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/Code/Qt/MyQInputDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug",
+		"source" : "E:/Code/Qt/MyQInputDialog"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

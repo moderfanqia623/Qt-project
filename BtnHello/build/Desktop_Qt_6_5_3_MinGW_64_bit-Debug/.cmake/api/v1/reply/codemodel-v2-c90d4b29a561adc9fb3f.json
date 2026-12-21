@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-8c76921184231a663500.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "BtnHello",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "BtnHello::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-BtnHello-Debug-ddb6552ece6ddf34a442.json",
+					"name" : "BtnHello",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "BtnHello_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-BtnHello_autogen-Debug-06ac8fb81dd7f7ef2cb3.json",
+					"name" : "BtnHello_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "BtnHello_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-BtnHello_autogen_timestamp_deps-Debug-bbd444217984e1f59753.json",
+					"name" : "BtnHello_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/Code/Qt/BtnHello/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug",
+		"source" : "E:/Code/Qt/BtnHello"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

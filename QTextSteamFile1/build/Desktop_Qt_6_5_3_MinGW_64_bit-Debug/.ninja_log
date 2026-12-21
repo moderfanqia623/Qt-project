@@ -1,0 +1,20 @@
+# ninja log v6
+8	528	8030390913144671	QTextSteamFile1_autogen/timestamp	c7d2cd816c200e6e
+8	528	8030390913144671	QTextSteamFile1_autogen/mocs_compilation.cpp	c7d2cd816c200e6e
+8	528	8030390913144671	E:/Code/Qt/QTextSteamFile1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QTextSteamFile1_autogen/timestamp	c7d2cd816c200e6e
+8	528	8030390913144671	E:/Code/Qt/QTextSteamFile1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QTextSteamFile1_autogen/mocs_compilation.cpp	c7d2cd816c200e6e
+530	718	8030390914584773	CMakeFiles/QTextSteamFile1.dir/QTextSteamFile1_autogen/mocs_compilation.cpp.obj	e9d1116b307f5cc
+563	1720	8030390914904420	CMakeFiles/QTextSteamFile1.dir/main.cpp.obj	33019f0e45191271
+1722	1984	8030390926502718	QTextSteamFile1.exe	9aa3c9cdd11a406d
+13	369	8030392805353445	QTextSteamFile1_autogen/timestamp	c7d2cd816c200e6e
+13	369	8030392805353445	QTextSteamFile1_autogen/mocs_compilation.cpp	c7d2cd816c200e6e
+13	369	8030392805353445	E:/Code/Qt/QTextSteamFile1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QTextSteamFile1_autogen/timestamp	c7d2cd816c200e6e
+13	369	8030392805353445	E:/Code/Qt/QTextSteamFile1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QTextSteamFile1_autogen/mocs_compilation.cpp	c7d2cd816c200e6e
+370	1525	8030392808924486	CMakeFiles/QTextSteamFile1.dir/main.cpp.obj	33019f0e45191271
+1525	1795	8030392820472446	QTextSteamFile1.exe	9aa3c9cdd11a406d
+13	386	8030463987737333	QTextSteamFile1_autogen/timestamp	c7d2cd816c200e6e
+13	386	8030463987737333	QTextSteamFile1_autogen/mocs_compilation.cpp	c7d2cd816c200e6e
+13	386	8030463987737333	E:/Code/Qt/QTextSteamFile1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QTextSteamFile1_autogen/timestamp	c7d2cd816c200e6e
+13	386	8030463987737333	E:/Code/Qt/QTextSteamFile1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QTextSteamFile1_autogen/mocs_compilation.cpp	c7d2cd816c200e6e
+387	1648	8030463991370285	CMakeFiles/QTextSteamFile1.dir/main.cpp.obj	33019f0e45191271
+1648	2114	8030464003984029	QTextSteamFile1.exe	9aa3c9cdd11a406d

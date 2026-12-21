@@ -1,0 +1,15 @@
+# ninja log v6
+11	1175	8023501212340987	MyQFontDialog_autogen/timestamp	4c4c45fd1a42b9c7
+11	1175	8023501212340987	MyQFontDialog_autogen/mocs_compilation.cpp	4c4c45fd1a42b9c7
+11	1175	8023501212340987	E:/Code/Qt/MyQFontDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQFontDialog_autogen/timestamp	4c4c45fd1a42b9c7
+11	1175	8023501212340987	E:/Code/Qt/MyQFontDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQFontDialog_autogen/mocs_compilation.cpp	4c4c45fd1a42b9c7
+1180	2592	8023501214588062	CMakeFiles/MyQFontDialog.dir/MyQFontDialog_autogen/mocs_compilation.cpp.obj	a8e35df0aa5c5eaf
+1270	2680	8023501215474202	CMakeFiles/MyQFontDialog.dir/dialog.cpp.obj	b03a378ddf9a238b
+1225	2724	8023501215035262	CMakeFiles/MyQFontDialog.dir/main.cpp.obj	ed042a640061e5c6
+2724	3069	8023501230019366	MyQFontDialog.exe	5dab0c640082f044
+17	421	8023503024983184	MyQFontDialog_autogen/timestamp	4c4c45fd1a42b9c7
+17	421	8023503024983184	MyQFontDialog_autogen/mocs_compilation.cpp	4c4c45fd1a42b9c7
+17	421	8023503024983184	E:/Code/Qt/MyQFontDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQFontDialog_autogen/timestamp	4c4c45fd1a42b9c7
+17	421	8023503024983184	E:/Code/Qt/MyQFontDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQFontDialog_autogen/mocs_compilation.cpp	4c4c45fd1a42b9c7
+422	1736	8023503029028519	CMakeFiles/MyQFontDialog.dir/dialog.cpp.obj	b03a378ddf9a238b
+1736	2049	8023503042173467	MyQFontDialog.exe	5dab0c640082f044

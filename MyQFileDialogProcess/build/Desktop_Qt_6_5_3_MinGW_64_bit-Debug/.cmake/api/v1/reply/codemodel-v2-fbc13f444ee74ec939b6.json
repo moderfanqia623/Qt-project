@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-71083eb4298fbbab9952.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "MyQFileDialogProcess",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "MyQFileDialogProcess::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MyQFileDialogProcess-Debug-3c0f1242b1ee2266ca2f.json",
+					"name" : "MyQFileDialogProcess",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "MyQFileDialogProcess_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MyQFileDialogProcess_autogen-Debug-4252497ec2f99f4140e0.json",
+					"name" : "MyQFileDialogProcess_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "MyQFileDialogProcess_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MyQFileDialogProcess_autogen_timestamp_deps-Debug-8bde5d8eaa32ffacce69.json",
+					"name" : "MyQFileDialogProcess_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/Code/Qt/MyQFileDialogProcess/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug",
+		"source" : "E:/Code/Qt/MyQFileDialogProcess"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

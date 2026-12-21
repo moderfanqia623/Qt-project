@@ -1,0 +1,26 @@
+# ninja log v6
+7	516	8039936399218251	QMutexTest_autogen/timestamp	2645a49323cd248a
+7	516	8039936399218251	QMutexTest_autogen/mocs_compilation.cpp	2645a49323cd248a
+7	516	8039936399218251	E:/Code/Qt/QMutexTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QMutexTest_autogen/timestamp	2645a49323cd248a
+7	516	8039936399218251	E:/Code/Qt/QMutexTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QMutexTest_autogen/mocs_compilation.cpp	2645a49323cd248a
+518	692	8039936400697554	CMakeFiles/QMutexTest.dir/QMutexTest_autogen/mocs_compilation.cpp.obj	b741e0e66b445e07
+550	1740	8039936401009682	CMakeFiles/QMutexTest.dir/main.cpp.obj	815e2dda30b8b7d1
+1742	2043	8039936412930077	QMutexTest.exe	ce852c3f38f2c25c
+13	366	8039939069061322	QMutexTest_autogen/timestamp	2645a49323cd248a
+13	366	8039939069061322	QMutexTest_autogen/mocs_compilation.cpp	2645a49323cd248a
+13	366	8039939069061322	E:/Code/Qt/QMutexTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QMutexTest_autogen/timestamp	2645a49323cd248a
+13	366	8039939069061322	E:/Code/Qt/QMutexTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QMutexTest_autogen/mocs_compilation.cpp	2645a49323cd248a
+368	1580	8039939072604671	CMakeFiles/QMutexTest.dir/main.cpp.obj	815e2dda30b8b7d1
+1580	1851	8039939084725347	QMutexTest.exe	ce852c3f38f2c25c
+12	366	8039939405064681	QMutexTest_autogen/timestamp	2645a49323cd248a
+12	366	8039939405064681	QMutexTest_autogen/mocs_compilation.cpp	2645a49323cd248a
+12	366	8039939405064681	E:/Code/Qt/QMutexTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QMutexTest_autogen/timestamp	2645a49323cd248a
+12	366	8039939405064681	E:/Code/Qt/QMutexTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QMutexTest_autogen/mocs_compilation.cpp	2645a49323cd248a
+368	1529	8039939408635497	CMakeFiles/QMutexTest.dir/main.cpp.obj	815e2dda30b8b7d1
+1529	1801	8039939420256435	QMutexTest.exe	ce852c3f38f2c25c
+13	352	8039943255206791	QMutexTest_autogen/timestamp	2645a49323cd248a
+13	352	8039943255206791	QMutexTest_autogen/mocs_compilation.cpp	2645a49323cd248a
+13	352	8039943255206791	E:/Code/Qt/QMutexTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QMutexTest_autogen/timestamp	2645a49323cd248a
+13	352	8039943255206791	E:/Code/Qt/QMutexTest/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/QMutexTest_autogen/mocs_compilation.cpp	2645a49323cd248a
+353	1507	8039943258621641	CMakeFiles/QMutexTest.dir/main.cpp.obj	815e2dda30b8b7d1
+1507	1777	8039943270157771	QMutexTest.exe	ce852c3f38f2c25c

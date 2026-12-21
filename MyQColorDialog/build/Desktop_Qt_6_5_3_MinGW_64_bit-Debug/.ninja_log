@@ -1,0 +1,21 @@
+# ninja log v6
+15	1080	8023488505861553	MyQColorDialog_autogen/timestamp	c37aefe33a7debcb
+15	1080	8023488505861553	MyQColorDialog_autogen/mocs_compilation.cpp	c37aefe33a7debcb
+15	1080	8023488505861553	E:/Code/Qt/MyQColorDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQColorDialog_autogen/timestamp	c37aefe33a7debcb
+15	1080	8023488505861553	E:/Code/Qt/MyQColorDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQColorDialog_autogen/mocs_compilation.cpp	c37aefe33a7debcb
+1085	2538	8023488507647289	CMakeFiles/MyQColorDialog.dir/MyQColorDialog_autogen/mocs_compilation.cpp.obj	e792017b145bfaea
+1174	2556	8023488508527677	CMakeFiles/MyQColorDialog.dir/dialog.cpp.obj	b67c07253fb19a4a
+1128	2567	8023488508062574	CMakeFiles/MyQColorDialog.dir/main.cpp.obj	996617ced07e09e2
+2568	2897	8023488522465305	MyQColorDialog.exe	c8a26aa61bfe8616
+18	402	8023494054918622	MyQColorDialog_autogen/timestamp	c37aefe33a7debcb
+18	402	8023494054918622	MyQColorDialog_autogen/mocs_compilation.cpp	c37aefe33a7debcb
+18	402	8023494054918622	E:/Code/Qt/MyQColorDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQColorDialog_autogen/timestamp	c37aefe33a7debcb
+18	402	8023494054918622	E:/Code/Qt/MyQColorDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQColorDialog_autogen/mocs_compilation.cpp	c37aefe33a7debcb
+403	1622	8023494058767210	CMakeFiles/MyQColorDialog.dir/dialog.cpp.obj	b67c07253fb19a4a
+1622	1934	8023494070961925	MyQColorDialog.exe	c8a26aa61bfe8616
+17	424	8023495034167554	MyQColorDialog_autogen/timestamp	c37aefe33a7debcb
+17	424	8023495034167554	MyQColorDialog_autogen/mocs_compilation.cpp	c37aefe33a7debcb
+17	424	8023495034167554	E:/Code/Qt/MyQColorDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQColorDialog_autogen/timestamp	c37aefe33a7debcb
+17	424	8023495034167554	E:/Code/Qt/MyQColorDialog/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/MyQColorDialog_autogen/mocs_compilation.cpp	c37aefe33a7debcb
+425	1653	8023495038245651	CMakeFiles/MyQColorDialog.dir/dialog.cpp.obj	b67c07253fb19a4a
+1654	1995	8023495050530676	MyQColorDialog.exe	c8a26aa61bfe8616
