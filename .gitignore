@@ -18,6 +18,7 @@ object_script.*.Debug
 /.qmake.stash
 *.pro.user
 *.pro.user.*
+.qtcreator/
 *.qbs.user
 *.qbs.user.*
 *.moc
