@@ -212,6 +212,8 @@ void MainWidget::sendHeartbeat()
     obj.insert("host", m_hostName);
     obj.insert("ip", m_localIp);
     obj.insert("port", m_tcpServer ? int(m_tcpServer->serverPort()) : 0);
+
+    sendUdpBroadcast(obj);
 }
 
 // 清理超时未心跳的离线用户
@@ -542,7 +544,7 @@ void MainWidget::closeEvent(QCloseEvent *event)
         m_sendSocket->deleteLater();
         m_sendSocket = nullptr;
     }
-    if(m_sendSocket)
+    if(m_sendFile)
     {
         m_sendFile->close();
         delete m_sendFile;
@@ -626,7 +628,7 @@ void MainWidget::on_pushButton_SendFile_clicked()
         QByteArray headerBytes = QJsonDocument(header).toJson(QJsonDocument::Compact) + "\n";
         m_sendSocket->write(headerBytes);
 
-        m_sendBytesRemaning = fi.size();
+        m_sendBytesRemaining = fi.size();
         // 开始分块发送文件内容
         sendNextFileChunk();
 
@@ -634,7 +636,7 @@ void MainWidget::on_pushButton_SendFile_clicked()
     });
 
     connect(m_sendSocket, &QTcpSocket::bytesWritten, this, [this](qint64) {
-        if(m_sendBytesRemaning > 0)
+        if(m_sendBytesRemaining > 0)
         {
             sendNextFileChunk();
         }
@@ -665,7 +667,7 @@ void MainWidget::on_pushButton_SendFile_clicked()
             delete m_sendFile;
             m_sendFile = nullptr;
         }
-        m_sendBytesRemaning = 0;
+        m_sendBytesRemaining = 0;
     });
 
     m_sendSocket->connectToHost(target.ip, target.tcpPort);
@@ -677,14 +679,14 @@ void MainWidget::sendNextFileChunk()
     if(!m_sendSocket || !m_sendFile || !m_sendFile->isOpen()) return;
 
     const qint64 chunkSize = 64 * 1024; // 每次最多发送64KB
-    qint64 toRead = qMin(chunkSize, m_sendBytesRemaning);
+    qint64 toRead = qMin(chunkSize, m_sendBytesRemaining);
     if(toRead <= 0) return;
 
     QByteArray chunk = m_sendFile->read(toRead);
     if(chunk.isEmpty()) return;
 
     m_sendSocket->write(chunk);
-    m_sendBytesRemaning -= chunk.size();
+    m_sendBytesRemaining -= chunk.size();
 }
 
 // 接收TCP文件连接

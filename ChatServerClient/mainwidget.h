@@ -124,7 +124,7 @@ private:
     // 发送端的文件发送状态
     QFile *m_sendFile = nullptr;
     QTcpSocket *m_sendSocket = nullptr;
-    qint64 m_sendBytesRemaning = 0;
+    qint64 m_sendBytesRemaining = 0;
 
     // 接收端文件接收状态
     struct RecvState
