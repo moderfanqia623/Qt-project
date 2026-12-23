@@ -374,20 +374,55 @@ void MainWidget::updateUserListUI()
 // 向聊天栏显示聊天消息
 void MainWidget::appendChatMsg(const QString &sender, const QString &time, const QString &htmlContent, bool isSelf)
 {
-    // QTextEdit::toHtml()返回的是完整HTML文档  用QTextDocumentFragment提取正文片段
-    QString fragment = QTextDocumentFragment::fromHtml(htmlContent).toHtml();
+    // // QTextEdit::toHtml()返回的是完整HTML文档  用QTextDocumentFragment提取正文片段
+    // QString fragment = QTextDocumentFragment::fromHtml(htmlContent).toHtml();
+
+    // QString prefix;
+    // if(isSelf)
+    // {
+    //     prefix = QString("<b>[我 %1]</b><br>").arg(time);
+    // }
+    // else
+    // {
+    //     prefix = QString("<b>[%1 %2]</b><br>").arg(sender.toHtmlEscaped(), time);
+    // }
+
+    // ui->textBrowser_PrintMsg->append(prefix + fragment + "<br>");
+
+    QTextBrowser *browser = ui->textBrowser_PrintMsg;
+    QTextCursor cursor(browser->document());
+    cursor.movePosition(QTextCursor::End);
+
+    // 如果文档已经有内容，换新段落
+    if(!browser->document()->isEmpty())
+    {
+        cursor.insertBlock();
+    }
+
+    // 1. 插入发送人与时间前缀（加粗）
+    QTextCharFormat prefixFormat;
+    prefixFormat.setFontWeight(QFont::Bold);
 
     QString prefix;
     if(isSelf)
     {
-        prefix = QString("<b>[我 %1]</b><br>").arg(time);
+        prefix = QString("[我 %1]").arg(time);
     }
     else
     {
-        prefix = QString("<b>[%1 %2]</b><br>").arg(sender.toHtmlEscaped(), time);
+        prefix = QString("[%1 %2]").arg(sender, time);
     }
+    cursor.insertText(prefix, prefixFormat);
 
-    ui->textBrowser_PrintMsg->append(prefix + fragment + "<br>");
+    // 2. 换行后插入正文片段
+    cursor.insertBlock();
+
+    // fromHtml 可以直接解析 QTextEdit::toHtml() 生成的完整 HTML 文档并提取为富文本片段
+    QTextDocumentFragment fragment = QTextDocumentFragment::fromHtml(htmlContent);
+    cursor.insertFragment(fragment);
+
+    // 3. 滚动到底部
+    browser->ensureCursorVisible();
 }
 
 // 向聊天栏显示系统提示消息

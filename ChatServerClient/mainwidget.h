@@ -11,6 +11,7 @@
 #include <QFileDialog>
 #include <QFile>
 #include <QTextStream>
+#include <QTextCursor>
 
 #include <QUdpSocket>
 #include <QTcpSocket>
