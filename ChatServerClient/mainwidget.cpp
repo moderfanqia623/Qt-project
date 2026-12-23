@@ -199,7 +199,33 @@ void MainWidget::sendUdpBroadcast(const QJsonObject &obj)
 {
     if(!m_udpSocket) return;
     QByteArray data = QJsonDocument(obj).toJson(QJsonDocument::Compact);
+
+    // 先发一份全局广播
     m_udpSocket->writeDatagram(data, QHostAddress::Broadcast, UDP_PORT);
+
+    // 对每个活跃的网卡的子网广播地址都发一份 防止数据包发不出去或被过滤
+    const QList<QNetworkInterface> interfaces = QNetworkInterface::allInterfaces();
+    for(const QNetworkInterface &iface : interfaces)
+    {
+        if(!(iface.flags() & QNetworkInterface::IsUp) ||
+            !(iface.flags() & QNetworkInterface::IsRunning) ||
+            (iface.flags() & QNetworkInterface::IsLoopBack))
+            continue;
+
+        const QList<QNetworkAddressEntry> entries = iface.addressEntries();
+        for(const QNetworkAddressEntry &entry : entries)
+        {
+            QHostAddress addr = entry.ip();
+            if(addr.protocol() != QAbstractSocket::IPv4Protocol || addr.isLoopback())
+                continue;
+
+            QHostAddress bcast = entry.broadcast();
+            if(!bcast.isNull())
+            {
+                m_udpSocket->writeDatagram(data, bcast, UDP_PORT);
+            }
+        }
+    }
 }
 
 // 发送心跳包
