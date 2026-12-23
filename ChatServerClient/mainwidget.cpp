@@ -801,7 +801,7 @@ void MainWidget::onTcpNewConnection()
                 int count = 1;
                 while(QFile::exists(savePath))
                 {
-                    savePath = QString("%1%2_%3.%4").arg(saveDir, baseName).arg(count++).arg(suffix);
+                    savePath = QString("%1/%2_%3.%4").arg(saveDir, baseName).arg(count++).arg(suffix);
                 }
 
                 st->file->setFileName(savePath);
